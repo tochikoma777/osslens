@@ -1,0 +1,253 @@
+{
+  "cache": {
+    "evidence": {
+      "radix": [
+        {
+          "file": "modules/vector-sets/README.md",
+          "line": 260,
+          "snippet": "The command time complexity is O(1) to seek to the element (considering the element would be of reasonable size), since "
+        }
+      ]
+    },
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": true
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "NOASSERTION",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": [
+      "amd"
+    ]
+  },
+  "identity": {
+    "age_days": 6461,
+    "analyzed_at": "2026-11-28T11:52:24Z",
+    "channel": "classic",
+    "commit": "15d19442c4cd02add8763c858b19d549684eada9",
+    "created_at": "2009-03-21T22:32:25Z",
+    "repo": "redis/redis"
+  },
+  "lang": {
+    "shares": {
+      "C": 0.6536,
+      "C++": 0.0004,
+      "JavaScript": 0.0001,
+      "Makefile": 0.0031,
+      "Python": 0.017,
+      "Ruby": 0.0015,
+      "Shell": 0.0068,
+      "Smarty": 0.0001,
+      "Tcl": 0.3175
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 659,
+    "commits_90d": 206,
+    "contributors": 381,
+    "forks": 24976,
+    "last_commit": "2026-11-27T10:14:15Z",
+    "open_issues": 3157,
+    "release_count_365d": 58,
+    "stars": 77666,
+    "top10_share": 0.7707,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.5671,
+    "days_since_commit": 1,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "15d19442c4cd02add8763c858b19d549684eada9",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "947c87732c7ec6382a64ac7c637bea474b6aa478f22dcf3d8091bb6ca8bb531d"
+      },
+      {
+        "path": "deps/README.md",
+        "sha256": "a9ebd0e0a23cb1befe5154dca66c97127d4952a0339dac7b717414fa7f99bc1f"
+      },
+      {
+        "path": "deps/croaring/README.md",
+        "sha256": "c397ee24abaeca4197d0c63ec40e41ea56cf3b78f5205d7bcfba485d268fe513"
+      },
+      {
+        "path": "deps/fpconv/README.md",
+        "sha256": "0069949f9cec723fbed824abc300e51218f8a6e36e0d1f3bccab9f61d472759c"
+      },
+      {
+        "path": "deps/hdr_histogram/README.md",
+        "sha256": "f83a98151f0b398cf3920c67985534a2b362b3fcbf3140e142e92bfe252dab1d"
+      },
+      {
+        "path": "deps/hiredis/README.md",
+        "sha256": "f90a1560f27503436495defad7807d880188bf63519dc216bbd1ade918926dd5"
+      },
+      {
+        "path": "deps/jemalloc/msvc/ReadMe.txt",
+        "sha256": "a9b1d3a925c4e3f3be14aef2a7fedd2eae05d14576349f0452aaa2d456533a89"
+      },
+      {
+        "path": "deps/jemalloc/src/ctl.c",
+        "sha256": "feae29fc9452f3f40b1774d8e123621a407bb164dcc314f5378196918d9a0d31"
+      },
+      {
+        "path": "deps/tre/README.md",
+        "sha256": "e13231beecb44a7bdc398c563f8e31a45f80514e22946772d415464573d0f7b1"
+      },
+      {
+        "path": "deps/xxhash/build/make/README.md",
+        "sha256": "40020322f569613ebae123de433684528af2c61033e8ba2ce34ff75bce403948"
+      },
+      {
+        "path": "modules/README.md",
+        "sha256": "4f28ba5ed327d42aaa13974c3ab063fd898fcbd18f382555724085691cfb0a95"
+      },
+      {
+        "path": "modules/vector-sets/README.md",
+        "sha256": "6af4318648f498a5b2f3513f5b55368d42595aa7ca534ca0abf1a0690e92fdb6"
+      },
+      {
+        "path": "modules/vector-sets/examples/cli-tool/README.md",
+        "sha256": "ae6b2c9e51cc048202524f319c9ef019740f6f53a829da82396c69cca7325e64"
+      },
+      {
+        "path": "modules/vector-sets/examples/cli-tool/cli.py",
+        "sha256": "3ad6d5e49850461a0561bc5b8a6021f2aa8db7e4a0dc8502814db25d664adcbe"
+      },
+      {
+        "path": "src/commands/README.md",
+        "sha256": "59f17fb5bda9a497d884a92db26d3ad0a5ce4863b4c8640a6bf51c32f0789955"
+      },
+      {
+        "path": "src/pqsort.h",
+        "sha256": "321753ff28a030c2c3d4c1aa583b13e569169b6a923af46bea69d52946bd7bd3"
+      },
+      {
+        "path": "src/t_set.c",
+        "sha256": "9eac55136e7b1d646dc70aaffb55b798ce9084ad1ef9257fe21cf49acfe99b7c"
+      },
+      {
+        "path": "tests/README.md",
+        "sha256": "bb85618666bca66e144f2c2c151b89166f49fae7cadc3009a3e5e6f1b3d88801"
+      },
+      {
+        "path": "utils/graphs/commits-over-time/README.md",
+        "sha256": "62fe414d516811b31d80a8ad30adc5d721f4030d47a8f44896e9fb21b1addaac"
+      },
+      {
+        "path": "utils/srandmember/README.md",
+        "sha256": "668869421ef497ff33f7263880457e618363a41d9898751e649026d3b742f82e"
+      }
+    ],
+    "tarball_sha256": "0b70408eb815ab5778ee34a145a1a80f8862e1c9a1da1cf20831c183eddb293e"
+  },
+  "structure": {
+    "bytes": 25362243,
+    "entrypoints": [
+      "modules/vector-sets/examples/cli-tool/cli.py"
+    ],
+    "files": 1961,
+    "loc_total": null,
+    "max_depth": 7,
+    "monorepo": false,
+    "top_modules": [
+      {
+        "bytes": 10888155,
+        "files": 717,
+        "path": "src"
+      },
+      {
+        "bytes": 7562012,
+        "files": 769,
+        "path": "deps"
+      },
+      {
+        "bytes": 5633315,
+        "files": 312,
+        "path": "tests"
+      },
+      {
+        "bytes": 633543,
+        "files": 69,
+        "path": "modules"
+      },
+      {
+        "bytes": 319438,
+        "files": 21,
+        "path": "."
+      },
+      {
+        "bytes": 110283,
+        "files": 40,
+        "path": "utils"
+      },
+      {
+        "bytes": 96569,
+        "files": 16,
+        "path": ".github"
+      },
+      {
+        "bytes": 77728,
+        "files": 13,
+        "path": "scripts"
+      },
+      {
+        "bytes": 36705,
+        "files": 2,
+        "path": "tools"
+      },
+      {
+        "bytes": 2698,
+        "files": 1,
+        "path": "docker"
+      },
+      {
+        "bytes": 1797,
+        "files": 1,
+        "path": ".config"
+      }
+    ]
+  }
+}
