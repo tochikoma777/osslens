@@ -1,0 +1,398 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "MIT",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 4937,
+    "analyzed_at": "2026-11-29T12:00:07Z",
+    "channel": "classic",
+    "commit": "edae846a9a17442c00429f2b15375afbfa0376c9",
+    "created_at": "2013-05-24T16:15:54Z",
+    "repo": "react/react"
+  },
+  "lang": {
+    "shares": {
+      "CSS": 0.0084,
+      "CoffeeScript": 0.0016,
+      "HTML": 0.0102,
+      "JavaScript": 0.4844,
+      "Rust": 0.2653,
+      "Shell": 0.0014,
+      "TypeScript": 0.2287
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 603,
+    "commits_90d": 155,
+    "contributors": 409,
+    "forks": 51898,
+    "last_commit": "2026-11-25T17:49:58Z",
+    "open_issues": 1641,
+    "release_count_365d": 31,
+    "stars": 252923,
+    "top10_share": 0.6299,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.1062,
+    "days_since_commit": 4,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "edae846a9a17442c00429f2b15375afbfa0376c9",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "9b6ac13cb03c06ae5643376cebd8d0e6cbae7ec0dd30a5cdc443a93160c348eb"
+      },
+      {
+        "path": "compiler/packages/babel-plugin-react-compiler/docs/passes/README.md",
+        "sha256": "a3b738233351ac1fa4e65e635d8cb29d7f8eb23a7adb8748a215afad5f1d51d0"
+      },
+      {
+        "path": "compiler/packages/snap/src/sprout/README.md",
+        "sha256": "f90dc5ec7c90d0372777943348c83344e725b2c41d98d13ed5828307296f7aa9"
+      },
+      {
+        "path": "fixtures/dom/src/components/fixtures/text-inputs/README.md",
+        "sha256": "10e45b6870201fe2c21833ce82150d7057caee11c36c841e3cad3fd2b8f23c3c"
+      },
+      {
+        "path": "fixtures/flight-ssr-bench/README.md",
+        "sha256": "eb8feefc1eac73943c5f472607a3a86eb633a3833b38a4c0072de796ea188044"
+      },
+      {
+        "path": "fixtures/nesting/README.md",
+        "sha256": "b54701028766cde9eab5cb5ce7da22a75ca36a06314e3b4f811ac99f7cc34673"
+      },
+      {
+        "path": "fixtures/owner-stacks/README.md",
+        "sha256": "20e75db14a0355dbc0e1124d5145b0e17a4253e60ed896b94229c7a3afee7660"
+      },
+      {
+        "path": "packages/dom-event-testing-library/README.md",
+        "sha256": "15c058e5df306404c35bc11b73bd778e47e6d30c6cd533a08f59094a266218df"
+      },
+      {
+        "path": "packages/eslint-plugin-react-hooks/README.md",
+        "sha256": "5cae32b66bf40e36d0324950fb7130a469cdc0c43c263c3d1bb09d2e8596439b"
+      },
+      {
+        "path": "packages/react-devtools-cdt-mcp/README.md",
+        "sha256": "3f30983043a7acbe335afc70ddd7132ff9e520ed6c491b6968ad4590504a49ce"
+      },
+      {
+        "path": "packages/react-devtools-cdt-mcp/fixtures/app/README.md",
+        "sha256": "8d961424e45e7040fbf6156eb31b5dc5784ba5ec26ce9e45d650b05cbec733d5"
+      },
+      {
+        "path": "packages/react-devtools-core/README.md",
+        "sha256": "e9748f7d88c3a4b3cfbb3bca3228d4b3fd872d43f8f2278958c9d242cb05d8b7"
+      },
+      {
+        "path": "packages/react-devtools-inline/README.md",
+        "sha256": "f91f84214c80146ed880d4e0a80b523f55464722756cb8e11d0787a7670190fa"
+      },
+      {
+        "path": "packages/react-devtools/README.md",
+        "sha256": "72c415336049b50976f73bda0182f080c6dd5cef694ce34afb06cb28fe2c8c4d"
+      },
+      {
+        "path": "packages/react-is/README.md",
+        "sha256": "6b0da973404ad1072055e38ee74d0b6d132fc142c1d1bb6fec6191c684724fa4"
+      },
+      {
+        "path": "packages/react-reconciler/README.md",
+        "sha256": "3772441012df8e5d3b6658cabeafea9cadb1d63772837bc51280edce0879ded9"
+      },
+      {
+        "path": "packages/react-server/README.md",
+        "sha256": "b92e2c1333b23ce0f2051a30580aabdf2ff5e67f13d3edfe4c789bbe39896055"
+      },
+      {
+        "path": "packages/react-test-renderer/README.md",
+        "sha256": "52c6503ddbbd1620a8e1926b5269f1879cd66796a3f26ea145c34b0065fe8b08"
+      },
+      {
+        "path": "packages/use-subscription/README.md",
+        "sha256": "1dfda75137c8943c11b4a6bdfbaa76c987685b8f5c3d37c4d720d2f83833d8f9"
+      },
+      {
+        "path": "scripts/release/README.md",
+        "sha256": "e89eebe189adfde3687619b14f935a5e288ce08ee619cec455c87c336fca3c37"
+      }
+    ],
+    "tarball_sha256": "dc2abf9e7bf6cb79ba628665e317142063b3c22de3034f156bd8b061c16f68a1"
+  },
+  "structure": {
+    "bytes": 40426372,
+    "entrypoints": [
+      "compiler/apps/playground/components/index.ts",
+      "compiler/apps/playground/hooks/index.ts",
+      "compiler/apps/playground/lib/stores/index.ts",
+      "compiler/packages/babel-plugin-react-compiler-rust/src/index.ts",
+      "compiler/packages/babel-plugin-react-compiler/src/Entrypoint/index.ts",
+      "compiler/packages/babel-plugin-react-compiler/src/HIR/index.ts",
+      "compiler/packages/babel-plugin-react-compiler/src/Inference/index.ts",
+      "compiler/packages/babel-plugin-react-compiler/src/Optimization/index.ts",
+      "compiler/packages/babel-plugin-react-compiler/src/ReactiveScopes/index.ts",
+      "compiler/packages/babel-plugin-react-compiler/src/SSA/index.ts",
+      "compiler/packages/babel-plugin-react-compiler/src/Transform/index.ts",
+      "compiler/packages/babel-plugin-react-compiler/src/TypeInference/index.ts",
+      "compiler/packages/babel-plugin-react-compiler/src/Validation/index.ts",
+      "compiler/packages/babel-plugin-react-compiler/src/index.ts",
+      "compiler/packages/eslint-plugin-react-compiler/src/index.ts",
+      "compiler/packages/react-compiler-healthcheck/src/index.ts",
+      "compiler/packages/react-compiler-runtime/src/index.ts",
+      "compiler/packages/react-forgive/server/src/compiler/index.ts",
+      "compiler/packages/react-forgive/server/src/index.ts",
+      "compiler/packages/react-mcp-server/src/compiler/index.ts",
+      "compiler/packages/react-mcp-server/src/index.ts",
+      "compiler/packages/snap/src/sprout/index.ts",
+      "fixtures/attribute-behavior/src/index.js",
+      "fixtures/concurrent/time-slicing/src/index.js",
+      "fixtures/dom/src/components/fixtures/buttons/index.js",
+      "fixtures/dom/src/components/fixtures/custom-elements/index.js",
+      "fixtures/dom/src/components/fixtures/date-inputs/index.js",
+      "fixtures/dom/src/components/fixtures/email-inputs/index.js",
+      "fixtures/dom/src/components/fixtures/error-handling/index.js",
+      "fixtures/dom/src/components/fixtures/event-pooling/index.js",
+      "fixtures/dom/src/components/fixtures/form-actions/index.js",
+      "fixtures/dom/src/components/fixtures/form-state/index.js",
+      "fixtures/dom/src/components/fixtures/fragment-refs/index.js",
+      "fixtures/dom/src/components/fixtures/hydration/index.js",
+      "fixtures/dom/src/components/fixtures/index.js",
+      "fixtures/dom/src/components/fixtures/input-change-events/index.js",
+      "fixtures/dom/src/components/fixtures/media-events/index.js",
+      "fixtures/dom/src/components/fixtures/mouse-events/index.js",
+      "fixtures/dom/src/components/fixtures/number-inputs/index.js",
+      "fixtures/dom/src/components/fixtures/password-inputs/index.js",
+      "fixtures/dom/src/components/fixtures/pointer-events/index.js",
+      "fixtures/dom/src/components/fixtures/progress/index.js",
+      "fixtures/dom/src/components/fixtures/range-inputs/index.js",
+      "fixtures/dom/src/components/fixtures/selection-events/index.js",
+      "fixtures/dom/src/components/fixtures/selects/index.js",
+      "fixtures/dom/src/components/fixtures/suspense/index.js",
+      "fixtures/dom/src/components/fixtures/text-inputs/index.js",
+      "fixtures/dom/src/components/fixtures/textareas/index.js",
+      "fixtures/dom/src/index.js",
+      "fixtures/eslint-v10/index.js",
+      "fixtures/eslint-v6/index.js",
+      "fixtures/eslint-v7/index.js",
+      "fixtures/eslint-v8/index.js",
+      "fixtures/eslint-v9/index.js",
+      "fixtures/expiration/src/index.js",
+      "fixtures/fiber-debugger/src/index.js",
+      "fixtures/fizz/src/index.js",
+      "fixtures/flight-esm/src/index.js",
+      "fixtures/flight/src/index.js",
+      "fixtures/nesting/src/index.js",
+      "fixtures/nesting/src/modern/index.js",
+      "fixtures/owner-stacks/src/index.js",
+      "fixtures/ssr/server/index.js",
+      "fixtures/ssr/src/index.js",
+      "fixtures/ssr2/src/index.js",
+      "fixtures/view-transition/server/index.js",
+      "fixtures/view-transition/src/index.js",
+      "packages/dom-event-testing-library/index.js",
+      "packages/eslint-plugin-react-hooks/index.js",
+      "packages/eslint-plugin-react-hooks/npm/index.js",
+      "packages/eslint-plugin-react-hooks/src/index.ts",
+      "packages/internal-test-utils/index.js",
+      "packages/jest-react/index.js",
+      "packages/jest-react/npm/index.js",
+      "packages/react-art/index.js",
+      "packages/react-art/npm/index.js",
+      "packages/react-cache/index.js",
+      "packages/react-cache/npm/index.js",
+      "packages/react-debug-tools/index.js",
+      "packages/react-debug-tools/npm/index.js",
+      "packages/react-devtools-cdt-mcp/fixtures/app/index.js",
+      "packages/react-devtools-cdt-mcp/src/index.js",
+      "packages/react-devtools-extensions/src/background/index.js",
+      "packages/react-devtools-extensions/src/main/index.js",
+      "packages/react-devtools-facade/index.js",
+      "packages/react-devtools-shared/src/backend/index.js",
+      "packages/react-devtools-shared/src/backend/utils/index.js",
+      "packages/react-devtools-shared/src/backend/views/Highlighter/index.js",
+      "packages/react-devtools-shared/src/backend/views/TraceUpdates/index.js",
+      "packages/react-devtools-shared/src/devtools/index.js",
+      "packages/react-devtools-shared/src/devtools/views/Components/NativeStyleEditor/index.js",
+      "packages/react-devtools-shared/src/devtools/views/ErrorBoundary/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/bundle/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/external/fb-sources-extended/index-map/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/external/fb-sources-extended/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/external/index-map/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/external/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/external/react-sources-extended/index-map/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/external/react-sources-extended/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/inline/fb-sources-extended/index-map/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/inline/fb-sources-extended/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/inline/index-map/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/inline/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/inline/react-sources-extended/index-map/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/inline/react-sources-extended/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/__compiled__/no-columns/index.js",
+      "packages/react-devtools-shared/src/hooks/__tests__/__source__/index.js",
+      "packages/react-devtools-shared/src/hooks/parseHookNames/index.js",
+      "packages/react-devtools-shell/src/app/ActivityTree/index.js",
+      "packages/react-devtools-shell/src/app/DeeplyNestedComponents/index.js",
+      "packages/react-devtools-shell/src/app/EditableProps/index.js",
+      "packages/react-devtools-shell/src/app/ElementTypes/index.js",
+      "packages/react-devtools-shell/src/app/ErrorBoundaries/index.js",
+      "packages/react-devtools-shell/src/app/Hydration/index.js",
+      "packages/react-devtools-shell/src/app/Iframe/index.js",
+      "packages/react-devtools-shell/src/app/InlineWarnings/index.js",
+      "packages/react-devtools-shell/src/app/InspectableElements/index.js",
+      "packages/react-devtools-shell/src/app/PartiallyStrictApp/index.js",
+      "packages/react-devtools-shell/src/app/ReactNativeWeb/index.js",
+      "packages/react-devtools-shell/src/app/SearchableTable/index.js",
+      "packages/react-devtools-shell/src/app/Segments/index.js",
+      "packages/react-devtools-shell/src/app/SuspenseTree/index.js",
+      "packages/react-devtools-shell/src/app/ToDoList/index.js",
+      "packages/react-devtools-shell/src/app/Toggle/index.js",
+      "packages/react-devtools-shell/src/app/TraceUpdatesTest/index.js",
+      "packages/react-devtools-shell/src/app/index.js",
+      "packages/react-devtools-shell/src/perf-regression/apps/index.js",
+      "packages/react-dom/index.js",
+      "packages/react-dom/npm/index.js",
+      "packages/react-is/index.js",
+      "packages/react-is/npm/index.js",
+      "packages/react-markup/index.js",
+      "packages/react-markup/npm/index.js",
+      "packages/react-noop-renderer/index.js",
+      "packages/react-noop-renderer/npm/index.js",
+      "packages/react-reconciler/index.js",
+      "packages/react-reconciler/npm/index.js",
+      "packages/react-server-dom-esm/index.js",
+      "packages/react-server-dom-esm/npm/index.js",
+      "packages/react-server-dom-parcel/index.js",
+      "packages/react-server-dom-parcel/npm/index.js",
+      "packages/react-server-dom-turbopack/index.js",
+      "packages/react-server-dom-turbopack/npm/index.js",
+      "packages/react-server-dom-unbundled/index.js",
+      "packages/react-server-dom-unbundled/npm/index.js",
+      "packages/react-server-dom-webpack/index.js",
+      "packages/react-server-dom-webpack/npm/index.js",
+      "packages/react-server/index.js",
+      "packages/react-server/npm/index.js",
+      "packages/react-suspense-test-utils/index.js",
+      "packages/react-suspense-test-utils/npm/index.js",
+      "packages/react-test-renderer/index.js",
+      "packages/react-test-renderer/npm/index.js",
+      "packages/react/index.js",
+      "packages/react/npm/index.js",
+      "packages/scheduler/index.js",
+      "packages/scheduler/npm/index.js",
+      "packages/use-subscription/index.js",
+      "packages/use-subscription/npm/index.js",
+      "packages/use-sync-external-store/index.js",
+      "packages/use-sync-external-store/npm/index.js",
+      "packages/use-sync-external-store/npm/shim/index.js",
+      "packages/use-sync-external-store/shim/index.js",
+      "scripts/eslint-rules/index.js",
+      "scripts/eslint/index.js",
+      "scripts/prettier/index.js",
+      "scripts/rollup/validate/index.js",
+      "scripts/tasks/generate-changelog/index.js"
+    ],
+    "files": 7280,
+    "loc_total": null,
+    "max_depth": 11,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 17454147,
+        "files": 2136,
+        "path": "packages"
+      },
+      {
+        "bytes": 11087079,
+        "files": 4303,
+        "path": "compiler"
+      },
+      {
+        "bytes": 9052798,
+        "files": 563,
+        "path": "fixtures"
+      },
+      {
+        "bytes": 1239495,
+        "files": 198,
+        "path": "scripts"
+      },
+      {
+        "bytes": 1065702,
+        "files": 27,
+        "path": "."
+      },
+      {
+        "bytes": 375131,
+        "files": 11,
+        "path": "flow-typed"
+      },
+      {
+        "bytes": 141144,
+        "files": 32,
+        "path": ".github"
+      },
+      {
+        "bytes": 10384,
+        "files": 9,
+        "path": ".claude"
+      },
+      {
+        "bytes": 492,
+        "files": 1,
+        "path": ".codesandbox"
+      }
+    ]
+  }
+}
