@@ -1,0 +1,249 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "Apache-2.0",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [
+      "cuda",
+      "hip"
+    ],
+    "lock_in_score": null,
+    "vendors": [
+      "amd",
+      "nvidia"
+    ]
+  },
+  "identity": {
+    "age_days": 1596,
+    "analyzed_at": "2026-11-30T13:49:43Z",
+    "channel": "classic",
+    "commit": "0f6efbf167c12cc60bec6c9b6fe5e3389bf45cb3",
+    "created_at": "2022-07-18T23:11:45Z",
+    "repo": "tracel-ai/burn"
+  },
+  "lang": {
+    "shares": {
+      "Python": 0.0038,
+      "RenderScript": 0.0,
+      "Rust": 0.9962
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {
+      "TP": [
+        {
+          "file": "crates/burn-shard/README.md",
+          "line": 3,
+          "snippet": "> Splits [Burn](https://github.com/tracel-ai/burn) tensors over several devices, for tensor parallelism"
+        }
+      ]
+    },
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": true
+    }
+  },
+  "scale": {
+    "commits_365d": 1517,
+    "commits_90d": 727,
+    "contributors": 370,
+    "forks": 1149,
+    "last_commit": "2026-11-30T12:14:54Z",
+    "open_issues": 224,
+    "release_count_365d": 19,
+    "stars": 16374,
+    "top10_share": 0.7126,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.2066,
+    "days_since_commit": 0,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "0f6efbf167c12cc60bec6c9b6fe5e3389bf45cb3",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "f2e29b82e5f8e5480d5da8e1b065acd26fe98c3baa92a961ee78ace023137627"
+      },
+      {
+        "path": "burn-book/src/advanced/backend-extension/README.md",
+        "sha256": "28c171e749c4a64786a14a0186f1bce698f0a0a06e5afe3f404f8a82c327cb89"
+      },
+      {
+        "path": "crates/burn-backend-extension/README.md",
+        "sha256": "3ff9b3ce8db868cd5b4dbea35a4257ccc70ac4987caec38d93e370c9e488f949"
+      },
+      {
+        "path": "crates/burn-backend-tests/README.md",
+        "sha256": "bf28c7eac08a2323f2658d2840ca19edc6ef5f07241937a7ed0eaf16c7450eb1"
+      },
+      {
+        "path": "crates/burn-capture/README.md",
+        "sha256": "3a6a64b3edde7c0b40a457fbd2e4a6273aeda7f67c1a3a4d0bbe37badb605032"
+      },
+      {
+        "path": "crates/burn-cpu/README.md",
+        "sha256": "ba2ab129f10cbfd66b713a6459c23c42d2d7fe24ea94c35c83f096a36ae6a7c5"
+      },
+      {
+        "path": "crates/burn-cubecl/README.md",
+        "sha256": "3db0d9f8d82d0feab5a8b70feff3b02d372dada9c9de461f4448542c3cd99f5b"
+      },
+      {
+        "path": "crates/burn-dispatch/README.md",
+        "sha256": "20db9998cb83f97fc23738e8eedb8a9200141a47553ed6e8c3e2ed8bbe318880"
+      },
+      {
+        "path": "crates/burn-flex/README.md",
+        "sha256": "3869bbd521a8751e86a89a5484c92cca9d51e40dd74cf1efc1bf8c552f7ddbbb"
+      },
+      {
+        "path": "crates/burn-pack/README.md",
+        "sha256": "e2f795b0d67a5a09424d8ca362172b792eb206c986c981bec416f9080cfcf2e4"
+      },
+      {
+        "path": "crates/burn-remote/README.md",
+        "sha256": "5bf573893c546c1925386375c4517953753d558521edd7faed9e4a307c200b81"
+      },
+      {
+        "path": "crates/burn-shard/README.md",
+        "sha256": "8b1a0a047ae85cf8372b923be717960a6369b7687f4895b896b177dda6f74f70"
+      },
+      {
+        "path": "crates/burn-store/README.md",
+        "sha256": "a13e9d944ac249676364b6861219042fa924e5b0d5d021ad419540ba588f8880"
+      },
+      {
+        "path": "crates/burn-tensor/README.md",
+        "sha256": "61813ad6c28f609aca35c92a96354bc375b40aa008a4ba6acacb7b2cd0eabe6e"
+      },
+      {
+        "path": "crates/burn-wgpu/README.md",
+        "sha256": "1bda33f0778b0861a913ed8c6a82720ae65c8c39e1a6749925fc2638e81e6264"
+      },
+      {
+        "path": "examples/import-model-weights/README.md",
+        "sha256": "a809545d45ca04a94302f1271e9cf866db9318f2e38b65f79e89f56d5e42ae62"
+      },
+      {
+        "path": "examples/mnist-inference-web/README.md",
+        "sha256": "a2a395e28f618340dd9e4c0ae2cde3bcd60ced9c4a0d7504568ca14ac36c1b19"
+      },
+      {
+        "path": "examples/remote-inference-web/README.md",
+        "sha256": "8f7f40c49024def3ba2240ba66398fd1374395433722f72514a26da160037aed"
+      },
+      {
+        "path": "examples/remote-mnist/README.md",
+        "sha256": "ab142bae583b88dc29ffce895cf6ae426c09ac0275db2dbb4c37b828c6e5a70f"
+      },
+      {
+        "path": "examples/text-classification/README.md",
+        "sha256": "4a341328da52048c1235bdca480a2f01a96e675536f7084c4aad86a90abb03b8"
+      }
+    ],
+    "tarball_sha256": "b36c9cc15a8ea517b3038c3bb0f5612c3046f29c535ee719c213bdb9855f53ee"
+  },
+  "structure": {
+    "bytes": 27589715,
+    "entrypoints": [
+      "crates/burn-instrument-report/src/main.rs",
+      "examples/mnist-inference-web/index.js",
+      "examples/remote-inference-web/index.js",
+      "xtask/src/main.rs"
+    ],
+    "files": 2494,
+    "loc_total": null,
+    "max_depth": 9,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 18043646,
+        "files": 2178,
+        "path": "crates"
+      },
+      {
+        "bytes": 5532050,
+        "files": 182,
+        "path": "examples"
+      },
+      {
+        "bytes": 2385010,
+        "files": 11,
+        "path": "assets"
+      },
+      {
+        "bytes": 730941,
+        "files": 50,
+        "path": "burn-book"
+      },
+      {
+        "bytes": 412928,
+        "files": 18,
+        "path": "."
+      },
+      {
+        "bytes": 362858,
+        "files": 24,
+        "path": "contributor-book"
+      },
+      {
+        "bytes": 62969,
+        "files": 18,
+        "path": ".github"
+      },
+      {
+        "bytes": 55476,
+        "files": 10,
+        "path": "xtask"
+      },
+      {
+        "bytes": 2557,
+        "files": 2,
+        "path": ".cargo"
+      },
+      {
+        "bytes": 1280,
+        "files": 1,
+        "path": "docs"
+      }
+    ]
+  }
+}
