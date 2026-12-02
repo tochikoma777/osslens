@@ -88,6 +88,7 @@
 | 20c90f393e9782ef | cluster-abstraction | inference | degraded | 1 |
 | 32a70b9b5b85fd8c | cluster-abstraction | inference | insufficient_samples | 0 |
 | 37af1a65da342b5f | cross-domain | <cross-domain> | insufficient_samples | 0 |
+| 3e5f6c63d0ca1752 | cluster-abstraction | inference | insufficient_samples | 0 |
 | 3f6e4c82e3b95f22 | cluster-abstraction | inference | insufficient_samples | 0 |
 | 4b05f04725a048f2 | cluster-abstraction | inference | insufficient_samples | 0 |
 | 55a45a623d70babb | cluster-abstraction | inference | insufficient_samples | 0 |
