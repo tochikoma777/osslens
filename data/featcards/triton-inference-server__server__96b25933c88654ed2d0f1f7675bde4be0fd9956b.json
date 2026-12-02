@@ -1,0 +1,266 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "BSD-3-Clause",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [
+      "cuda",
+      "triton"
+    ],
+    "lock_in_score": null,
+    "vendors": [
+      "nvidia"
+    ]
+  },
+  "identity": {
+    "age_days": 2981,
+    "analyzed_at": "2026-12-02T08:43:19Z",
+    "channel": "classic",
+    "commit": "96b25933c88654ed2d0f1f7675bde4be0fd9956b",
+    "created_at": "2018-10-04T21:10:30Z",
+    "repo": "triton-inference-server/server"
+  },
+  "lang": {
+    "shares": {
+      "C++": 0.1719,
+      "CMake": 0.0123,
+      "Dockerfile": 0.0002,
+      "Go Template": 0.0032,
+      "Java": 0.0113,
+      "Python": 0.5899,
+      "Shell": 0.2095,
+      "Standard ML": 0.0016
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {
+      "TP": [
+        {
+          "file": "docs/tutorials/Feature_Guide/Speculative_Decoding/README.md",
+          "line": 221,
+          "snippet": "- Enable tensor parallelism for target model only"
+        },
+        {
+          "file": "docs/tutorials/Feature_Guide/Speculative_Decoding/README.md",
+          "line": 271,
+          "snippet": "- Enable tensor parallelism for target model"
+        },
+        {
+          "file": "docs/tutorials/Feature_Guide/Speculative_Decoding/vLLM/README.md",
+          "line": 64,
+          "snippet": "- **`speculative_draft_tensor_parallel_size`**: Tensor parallelism size for draft model (optional)"
+        }
+      ]
+    },
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": true
+    }
+  },
+  "scale": {
+    "commits_365d": 245,
+    "commits_90d": 65,
+    "contributors": 146,
+    "forks": 1882,
+    "last_commit": "2026-11-30T20:54:27Z",
+    "open_issues": 905,
+    "release_count_365d": 12,
+    "stars": 11176,
+    "top10_share": 0.7618,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.1834,
+    "days_since_commit": 2,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "96b25933c88654ed2d0f1f7675bde4be0fd9956b",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "6bff1983bead5a376759d6bf631b2dfc6d99e3fade28a07a9c27d1de5fcc757d"
+      },
+      {
+        "path": "deploy/alibaba-cloud/README.md",
+        "sha256": "b6cb95790dda06f5370f2a95a1147972a3ba7e61beb8a56d2f98102382b14670"
+      },
+      {
+        "path": "deploy/aws/README.md",
+        "sha256": "d57ec1740835711f1196d99de177b7724bd2a6c157ad3019359dc5c659035a14"
+      },
+      {
+        "path": "deploy/fleetcommand/README.md",
+        "sha256": "1722524b1209ce1d01acb03f21bf17c80ffd2d09fe0333f364233ef40a4dde70"
+      },
+      {
+        "path": "deploy/gcp/README.md",
+        "sha256": "ef5957171cddc1125e9be3d473cfa07b280e95d3616a128d9ebfd530f52af248"
+      },
+      {
+        "path": "deploy/gke-marketplace-app/README.md",
+        "sha256": "03a36990278528e7ae571e63501dfb645f2b32886dbccc16a178a947e501b31f"
+      },
+      {
+        "path": "deploy/gke-marketplace-app/benchmark/README.md",
+        "sha256": "661f20c872bd999fd2aec6579ce77f20cb65b80374efca7024aaae21fe33446d"
+      },
+      {
+        "path": "deploy/gke-marketplace-app/trt-engine/README.md",
+        "sha256": "5cd7ff102f901fa8b3bed7fab11fc36d87b6d248d9ea6f5cc8ab49098b68da0f"
+      },
+      {
+        "path": "deploy/k8s-onprem/README.md",
+        "sha256": "18994e18771b0de2a1b4dae5b574dceef310cdcff27c37748189b0b857fed429"
+      },
+      {
+        "path": "deploy/mlflow-triton-plugin/README.md",
+        "sha256": "df80c0b14c4f0fff1ae16a3a77db17a7a38c31de3de27c5d222abf9ccee4b10e"
+      },
+      {
+        "path": "deploy/oci/README.md",
+        "sha256": "f13cd0c498189bc97e6f55d46049fad4174342e1c05c05a85fa3d9d229d136c1"
+      },
+      {
+        "path": "docs/README.md",
+        "sha256": "bce6c790f62a5191536b1432db8ee944286a04c447261fb15bff71adba4f0301"
+      },
+      {
+        "path": "docs/examples/jetson/README.md",
+        "sha256": "9deed506a78d6d6f9658f68814f6db5407e878713ccdbae80ec0e08725a8d716"
+      },
+      {
+        "path": "docs/examples/jetson/concurrency_and_dynamic_batching/README.md",
+        "sha256": "51ccc22f16b110d7ee5afd570773eacb9c7ec2c566577ef3c50fbba2df3eaf37"
+      },
+      {
+        "path": "docs/protocol/README.md",
+        "sha256": "64b18e92056779be586fbe10c8543784f28038a47110ae1f7e83648c4c5711e1"
+      },
+      {
+        "path": "docs/tutorials/Feature_Guide/Speculative_Decoding/README.md",
+        "sha256": "2d3566373f0bd1fbec2d6f7504e8c6b5d0a0219c4a13eb977451994abc282bf9"
+      },
+      {
+        "path": "docs/tutorials/Feature_Guide/Speculative_Decoding/vLLM/README.md",
+        "sha256": "8e820a2aa1c4554380a08b4ba9027a470667fcd40a9328fb807cc5bd7fd60ae8"
+      },
+      {
+        "path": "python/openai/README.md",
+        "sha256": "415c8cf5866cb8598ae6e79993b97a5333811454700e91a93fe0610b7e682d3a"
+      },
+      {
+        "path": "qa/L0_vllm_speculative_decoding/README.md",
+        "sha256": "2586691665f6a768a96861ed6cd1d88e423d5664dd9ab3e2a79436736904250a"
+      },
+      {
+        "path": "qa/common/README.md",
+        "sha256": "9abb79dc262b65e1fd7e0e5fc5655edeae5654bd7756a0ab9a4f655b8b1164a2"
+      }
+    ],
+    "tarball_sha256": "8a3286222ccf5e7b6d7c639d099795a8594d2b1bbf620ab8a57c1ff887ee96c3"
+  },
+  "structure": {
+    "bytes": 18631683,
+    "entrypoints": [
+      "python/openai/openai_frontend/main.py",
+      "src/main.cc"
+    ],
+    "files": 1757,
+    "loc_total": null,
+    "max_depth": 8,
+    "monorepo": false,
+    "top_modules": [
+      {
+        "bytes": 9385231,
+        "files": 1317,
+        "path": "qa"
+      },
+      {
+        "bytes": 3938454,
+        "files": 19,
+        "path": "."
+      },
+      {
+        "bytes": 1765423,
+        "files": 136,
+        "path": "docs"
+      },
+      {
+        "bytes": 1450968,
+        "files": 85,
+        "path": "deploy"
+      },
+      {
+        "bytes": 1360405,
+        "files": 95,
+        "path": "src"
+      },
+      {
+        "bytes": 513862,
+        "files": 59,
+        "path": "python"
+      },
+      {
+        "bytes": 126900,
+        "files": 20,
+        "path": "skills"
+      },
+      {
+        "bytes": 37244,
+        "files": 3,
+        "path": "tools"
+      },
+      {
+        "bytes": 27650,
+        "files": 4,
+        "path": "enhancements"
+      },
+      {
+        "bytes": 13044,
+        "files": 8,
+        "path": ".github"
+      },
+      {
+        "bytes": 12502,
+        "files": 11,
+        "path": "docker"
+      }
+    ]
+  }
+}
