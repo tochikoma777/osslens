@@ -1,0 +1,451 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "MIT",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 3401,
+    "analyzed_at": "2026-12-03T02:26:35Z",
+    "channel": "classic",
+    "commit": "6e13f415366651d45df6f6a4be9ff9fe15a52598",
+    "created_at": "2017-08-11T18:50:23Z",
+    "repo": "nrwl/nx"
+  },
+  "lang": {
+    "shares": {
+      "Astro": 0.0034,
+      "C#": 0.0041,
+      "CSS": 0.0011,
+      "Dockerfile": 0.0001,
+      "HTML": 0.0001,
+      "JavaScript": 0.0139,
+      "Kotlin": 0.0114,
+      "PowerShell": 0.0,
+      "Roff": 0.0636,
+      "Rust": 0.0696,
+      "Shell": 0.0009,
+      "TypeScript": 0.8318
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 2000,
+    "commits_90d": 752,
+    "contributors": 400,
+    "forks": 2970,
+    "last_commit": "2026-12-02T23:14:41Z",
+    "open_issues": 413,
+    "release_count_365d": 100,
+    "stars": 29506,
+    "top10_share": 0.7057,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.1414,
+    "days_since_commit": 1,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "6e13f415366651d45df6f6a4be9ff9fe15a52598",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "5403f80656e01752da1fd6e809da175a15123425bf307f30c5cc9c651898d8d7"
+      },
+      {
+        "path": "astro-docs/README.md",
+        "sha256": "b572714077287baf7f38ae5ea0ac33a186d152bd3256f90234e77b7481c9ed01"
+      },
+      {
+        "path": "astro-docs/src/components/interactive/README.md",
+        "sha256": "c554672d4aec60870d806dcacd9c44dfccb11f8f9788624a6fb35c417c765efa"
+      },
+      {
+        "path": "benchmarks/README.md",
+        "sha256": "e508d0d02ae2e0daf862977418304935f69600026a8d7a77983a8a3053879dd9"
+      },
+      {
+        "path": "e2e/dotnet/README.md",
+        "sha256": "9a1cc228068c30e23d5ebadfa47448cda20214df6afa77079ace2a8560dfe073"
+      },
+      {
+        "path": "examples/dotnet/basic/README.md",
+        "sha256": "73dea27978b07eb039a008df7dfb8ba22374f0827ab91dc675dc7671c8e8ed33"
+      },
+      {
+        "path": "examples/empty/README.md",
+        "sha256": "3f94d7f056f038e79e38fccb2e5e48d1a8fc3ce123b6c0a3051fdc33cbf3ba2e"
+      },
+      {
+        "path": "examples/react/basic/README.md",
+        "sha256": "a929f20ca1e9813f104b3e9c6dbf44ebd5be5bb056cfbce484e7fbc05b8b94c9"
+      },
+      {
+        "path": "examples/typescript/basic/README.md",
+        "sha256": "8d8a57987993d2457b6101a1f6b500d2a1c6a620c5453a91722dbf3464a7e112"
+      },
+      {
+        "path": "netlify/edge-functions/README.md",
+        "sha256": "171b744f244ae9388e309782dff5a8afba9d2cf7c896ace6dc06ca9ce8d522a9"
+      },
+      {
+        "path": "nx-dev/nx-dev/README.md",
+        "sha256": "e00233685659a4a53fd0bd00db85119bbfb8ae9f0e58257027dd0a4e17e97aca"
+      },
+      {
+        "path": "packages/angular-rspack/readme-template.md",
+        "sha256": "a5e0b7b3b03393e162f7120d98520ff1822e8010c48e22d0decc1b769ef3c588"
+      },
+      {
+        "path": "packages/create-nx-plugin/readme-template.md",
+        "sha256": "4950544626243db6d52030a217d217af54b96860fb40e62b9eabb732b21b27d0"
+      },
+      {
+        "path": "packages/dotnet/readme-template.md",
+        "sha256": "c2da08f33e1a6789377e8fbd741787b982288fa5b20f9cc349f8389238e4107b"
+      },
+      {
+        "path": "packages/gradle/project-graph/README.md",
+        "sha256": "90382230054b169ed7c5dc641a82a21cf86a76062d11fc7f407b8254336d6c5c"
+      },
+      {
+        "path": "packages/module-federation/readme-template.md",
+        "sha256": "f22dbda9c129ccdb6e50b3ae7baf092d4527497c6938bc16104577d70676aefb"
+      },
+      {
+        "path": "packages/nx/src/plugins/js/lock-file/__fixtures__/README.md",
+        "sha256": "55c42430dfff9091201455d1bd19bbb0090e588ad60c38af98b96695c9fa0daf"
+      },
+      {
+        "path": "packages/plugin/readme-template.md",
+        "sha256": "80aa5f6dd012bf3fa6bb55128363442dfc06e89a24145e04d2ab53f1ac4ae747"
+      },
+      {
+        "path": "packages/remix/readme-template.md",
+        "sha256": "d6347c8ef84f66a993c6d39bd602d0d5cd0d5ae09e3af428ef68d044e202a374"
+      },
+      {
+        "path": "tools/update-repos/README.md",
+        "sha256": "3728404d3812653a5bbe12b2c8ee02c3b560e36effaac31dd2adfcc1176919bb"
+      }
+    ],
+    "tarball_sha256": "4514c59cf764cd9ae91afdb7619df3bbe3fbd1d6ccd0ffb44c0b77ca80d174ce"
+  },
+  "structure": {
+    "bytes": 126027298,
+    "entrypoints": [
+      ".verdaccio/plugins/verdaccio-e2e-public-redirect/index.js",
+      "e2e/utils/index.ts",
+      "examples/typescript/basic/packages/greeter/src/index.ts",
+      "graph/client-e2e/src/plugins/index.js",
+      "graph/migrate/src/index.ts",
+      "graph/migrate/src/lib/components/index.ts",
+      "graph/project-details/src/index.ts",
+      "graph/shared/src/index.ts",
+      "graph/ui-code-block/src/index.ts",
+      "graph/ui-common/src/index.ts",
+      "graph/ui-common/src/lib/error-renderer/index.ts",
+      "graph/ui-common/src/lib/tooltips/index.ts",
+      "graph/ui-icons/src/index.ts",
+      "graph/ui-project-details/src/index.ts",
+      "graph/ui-render-config/src/index.ts",
+      "nx-dev/data-access-courses/src/index.ts",
+      "nx-dev/data-access-documents/node-only/index.ts",
+      "nx-dev/data-access-documents/src/index.ts",
+      "nx-dev/feature-ai/src/index.ts",
+      "nx-dev/feature-analytics/src/index.ts",
+      "nx-dev/feature-search/src/index.ts",
+      "nx-dev/models-document/src/index.ts",
+      "nx-dev/models-menu/src/index.ts",
+      "nx-dev/models-package/src/index.ts",
+      "nx-dev/ui-animations/src/index.ts",
+      "nx-dev/ui-blog/src/index.ts",
+      "nx-dev/ui-common/src/index.ts",
+      "nx-dev/ui-common/src/lib/video-player/index.ts",
+      "nx-dev/ui-courses/src/index.ts",
+      "nx-dev/ui-fence/src/index.ts",
+      "nx-dev/ui-icons/src/index.ts",
+      "nx-dev/ui-markdoc/src/index.ts",
+      "nx-dev/ui-primitives/src/index.ts",
+      "nx-dev/ui-references/src/index.ts",
+      "nx-dev/ui-theme/src/index.ts",
+      "nx-dev/ui-video-courses/src/index.ts",
+      "nx-dev/util-ai/src/index.ts",
+      "packages/angular-rspack-compiler/src/compilation/index.ts",
+      "packages/angular-rspack-compiler/src/index.ts",
+      "packages/angular-rspack-compiler/src/models/index.ts",
+      "packages/angular-rspack-compiler/src/utils/index.ts",
+      "packages/angular-rspack/src/lib/index.ts",
+      "packages/angular-rspack/src/lib/models/index.ts",
+      "packages/angular/index.ts",
+      "packages/angular/src/builders/dev-server/lib/index.ts",
+      "packages/angular/src/generators/application/lib/index.ts",
+      "packages/angular/src/generators/component/lib/index.ts",
+      "packages/angular/src/generators/directive/lib/index.ts",
+      "packages/angular/src/generators/library-secondary-entry-point/lib/index.ts",
+      "packages/angular/src/generators/move/lib/index.ts",
+      "packages/angular/src/generators/ng-add/migrators/builders/index.ts",
+      "packages/angular/src/generators/ng-add/migrators/index.ts",
+      "packages/angular/src/generators/ng-add/migrators/projects/index.ts",
+      "packages/angular/src/generators/ng-add/utilities/index.ts",
+      "packages/angular/src/generators/ngrx-feature-store/lib/index.ts",
+      "packages/angular/src/generators/ngrx-root-store/lib/index.ts",
+      "packages/angular/src/generators/pipe/lib/index.ts",
+      "packages/angular/src/generators/setup-ssr/lib/index.ts",
+      "packages/angular/src/generators/utils/index.ts",
+      "packages/angular/src/generators/web-worker/lib/index.ts",
+      "packages/angular/src/utils/index.ts",
+      "packages/conformance/src/index.ts",
+      "packages/conformance/src/rules/enforce-project-boundaries/index.ts",
+      "packages/conformance/testing/index.ts",
+      "packages/create-nx-workspace/bin/index.ts",
+      "packages/create-nx-workspace/index.ts",
+      "packages/cypress/index.ts",
+      "packages/detox/index.ts",
+      "packages/devkit/index.ts",
+      "packages/devkit/src/utils/async-iterable/index.ts",
+      "packages/docker/index.ts",
+      "packages/dotnet/src/index.ts",
+      "packages/esbuild/index.ts",
+      "packages/eslint-plugin/src/index.ts",
+      "packages/eslint/index.ts",
+      "packages/expo/index.ts",
+      "packages/express/index.ts",
+      "packages/gradle/index.ts",
+      "packages/jest/index.ts",
+      "packages/jest/preset/index.ts",
+      "packages/js/src/executors/tsc/lib/batch/index.ts",
+      "packages/js/src/executors/tsc/lib/index.ts",
+      "packages/js/src/index.ts",
+      "packages/js/src/utils/assets/index.ts",
+      "packages/js/src/utils/package-json/index.ts",
+      "packages/maven/src/index.ts",
+      "packages/module-federation/index.ts",
+      "packages/nest/index.ts",
+      "packages/nest/src/generators/application/lib/index.ts",
+      "packages/nest/src/generators/init/lib/index.ts",
+      "packages/nest/src/generators/library/lib/index.ts",
+      "packages/nest/src/generators/utils/index.ts",
+      "packages/next/index.ts",
+      "packages/node/index.ts",
+      "packages/node/src/generators/application/lib/index.ts",
+      "packages/nuxt/index.ts",
+      "packages/nx/release/changelog-renderer/index.ts",
+      "packages/nx/release/index.ts",
+      "packages/nx/src/analytics/index.ts",
+      "packages/nx/src/command-line/index.ts",
+      "packages/nx/src/command-line/init/implementation/angular/index.ts",
+      "packages/nx/src/command-line/migrate/run/index.ts",
+      "packages/nx/src/command-line/release/index.ts",
+      "packages/nx/src/command-line/show/show-target/index.ts",
+      "packages/nx/src/index.ts",
+      "packages/nx/src/native/index.js",
+      "packages/nx/src/plugins/js/index.ts",
+      "packages/nx/src/plugins/package-json/index.ts",
+      "packages/nx/src/project-graph/plugins/index.ts",
+      "packages/nx/src/project-graph/plugins/isolation/index.ts",
+      "packages/nx/src/utils/catalog/index.ts",
+      "packages/nx/src/utils/formatters/index.ts",
+      "packages/nx/src/utils/plugins/index.ts",
+      "packages/nx/src/utils/registry-config/index.ts",
+      "packages/nx/src/utils/yarn-syml/index.ts",
+      "packages/owners/src/index.ts",
+      "packages/owners/src/rules/ensure-owners/index.ts",
+      "packages/oxlint/index.ts",
+      "packages/oxlint/src/boundaries-plugin/index.ts",
+      "packages/oxlint/src/executors/lint/render/index.ts",
+      "packages/playwright/index.ts",
+      "packages/plugin/index.ts",
+      "packages/plugin/src/utils/testing-utils/index.ts",
+      "packages/react-native/index.ts",
+      "packages/react/index.ts",
+      "packages/react/plugins/component-testing/index.ts",
+      "packages/react/plugins/storybook/index.ts",
+      "packages/remix/index.ts",
+      "packages/remix/plugins/component-testing/index.ts",
+      "packages/rolldown/index.ts",
+      "packages/rollup/index.ts",
+      "packages/rollup/src/plugins/postcss/index.ts",
+      "packages/rollup/src/plugins/postcss/loaders/index.ts",
+      "packages/rollup/src/plugins/postcss/utils/index.ts",
+      "packages/rsbuild/index.ts",
+      "packages/rsbuild/src/generators/configuration/lib/index.ts",
+      "packages/rspack/src/generators/convert-to-inferred/utils/index.ts",
+      "packages/rspack/src/index.ts",
+      "packages/storybook/index.ts",
+      "packages/vite/index.ts",
+      "packages/vitest/index.ts",
+      "packages/vue/index.ts",
+      "packages/web/index.ts",
+      "packages/webpack/index.ts",
+      "packages/webpack/src/generators/convert-to-inferred/utils/index.ts",
+      "packages/workspace/index.ts",
+      "scripts/copy-built-package/index.ts",
+      "scripts/issues-scraper/index.ts",
+      "tools/eslint-rules/index.ts",
+      "tools/workspace-plugin/src/conformance-rules/codeblock-language/index.ts",
+      "tools/workspace-plugin/src/conformance-rules/env-vars-documented/index.ts",
+      "tools/workspace-plugin/src/conformance-rules/generator-template-assets/index.ts",
+      "tools/workspace-plugin/src/conformance-rules/headings-in-tabs/index.ts",
+      "tools/workspace-plugin/src/conformance-rules/migration-groups/index.ts",
+      "tools/workspace-plugin/src/conformance-rules/migration-markdown-assets/index.ts",
+      "tools/workspace-plugin/src/conformance-rules/no-ignored-tracked-files/index.ts",
+      "tools/workspace-plugin/src/conformance-rules/nx-package-group/index.ts",
+      "tools/workspace-plugin/src/conformance-rules/project-package-json/index.ts",
+      "tools/workspace-plugin/src/conformance-rules/relative-image-imports/index.ts",
+      "tools/workspace-plugin/src/conformance-rules/types-versions-exports-sync/index.ts",
+      "tools/workspace-plugin/src/index.ts"
+    ],
+    "files": 11021,
+    "loc_total": null,
+    "max_depth": 15,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 58292505,
+        "files": 1114,
+        "path": "astro-docs"
+      },
+      {
+        "bytes": 50678755,
+        "files": 6574,
+        "path": "packages"
+      },
+      {
+        "bytes": 3820162,
+        "files": 598,
+        "path": "nx-dev"
+      },
+      {
+        "bytes": 2545416,
+        "files": 47,
+        "path": "."
+      },
+      {
+        "bytes": 2128915,
+        "files": 310,
+        "path": "graph"
+      },
+      {
+        "bytes": 2056542,
+        "files": 445,
+        "path": "e2e"
+      },
+      {
+        "bytes": 1378381,
+        "files": 4,
+        "path": "assets"
+      },
+      {
+        "bytes": 1067528,
+        "files": 412,
+        "path": "examples"
+      },
+      {
+        "bytes": 1056823,
+        "files": 64,
+        "path": ".claude"
+      },
+      {
+        "bytes": 951138,
+        "files": 8,
+        "path": "images"
+      },
+      {
+        "bytes": 715231,
+        "files": 75,
+        "path": ".agents"
+      },
+      {
+        "bytes": 348702,
+        "files": 99,
+        "path": "tools"
+      },
+      {
+        "bytes": 318467,
+        "files": 82,
+        "path": "scripts"
+      },
+      {
+        "bytes": 254609,
+        "files": 1121,
+        "path": "benchmarks"
+      },
+      {
+        "bytes": 164976,
+        "files": 28,
+        "path": ".github"
+      },
+      {
+        "bytes": 79358,
+        "files": 7,
+        "path": ".cursor"
+      },
+      {
+        "bytes": 61123,
+        "files": 4,
+        "path": ".gemini"
+      },
+      {
+        "bytes": 45957,
+        "files": 3,
+        "path": "gradle"
+      },
+      {
+        "bytes": 24821,
+        "files": 6,
+        "path": ".codex"
+      },
+      {
+        "bytes": 21912,
+        "files": 5,
+        "path": "netlify"
+      }
+    ]
+  }
+}
