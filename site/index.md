@@ -88,6 +88,7 @@
 | run_id | 类型 | 簇 | 状态 | LLM 调用 |
 |---|---|---|---|---|
 | 20c90f393e9782ef | cluster-abstraction | inference | degraded | 1 |
+| 262011282e60ea35 | cluster-abstraction | inference | insufficient_samples | 0 |
 | 32a70b9b5b85fd8c | cluster-abstraction | inference | insufficient_samples | 0 |
 | 37af1a65da342b5f | cross-domain | <cross-domain> | insufficient_samples | 0 |
 | 3e5f6c63d0ca1752 | cluster-abstraction | inference | insufficient_samples | 0 |
