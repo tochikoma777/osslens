@@ -1,0 +1,198 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "Apache-2.0",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 5149,
+    "analyzed_at": "2026-12-04T04:23:19Z",
+    "channel": "classic",
+    "commit": "6fd14f6d0dba7311024da98dcaf50787f46cdd67",
+    "created_at": "2012-10-29T16:12:24Z",
+    "repo": "nats-io/nats-server"
+  },
+  "lang": {
+    "shares": {
+      "Go": 0.9976,
+      "PowerShell": 0.0001,
+      "Shell": 0.0023
+    }
+  },
+  "limitations": [
+    "证据来自 9 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 2000,
+    "commits_90d": 752,
+    "contributors": 245,
+    "forks": 2082,
+    "last_commit": "2026-12-03T19:28:48Z",
+    "open_issues": 487,
+    "release_count_365d": 77,
+    "stars": 21312,
+    "top10_share": 0.9305,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.4123,
+    "days_since_commit": 1,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "6fd14f6d0dba7311024da98dcaf50787f46cdd67",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "af1a7d8d9cc9314ac8ccaa5b851b148de1ca0a781e48a63b7204921abce0b3e6"
+      },
+      {
+        "path": "doc/README.md",
+        "sha256": "8b8bbe36fb420be28055ab9fe76fbd84e1b27c2a1e439818f0b844e1e2c57230"
+      },
+      {
+        "path": "main.go",
+        "sha256": "144c3678447f694bb0815d8f7bfd404321060d7fc07175a68e6254f510042e39"
+      },
+      {
+        "path": "server/README-MQTT.md",
+        "sha256": "0ecb3cb2c07ae617b53098e05be8296202c795f38e0399cc220ac6d40afa0a35"
+      },
+      {
+        "path": "server/README.md",
+        "sha256": "f1f4d818a0e9b19057c22f708fe1f5cb7f462ba248d565204f2473b5e8d8ff99"
+      },
+      {
+        "path": "server/jetstream_batching_test.go",
+        "sha256": "72753f67d25b2b9d3f5e1d628454514b4d4fcfa272174bfa6c7248a6822325a1"
+      },
+      {
+        "path": "server/raft.go",
+        "sha256": "9755519f306e53cb046b5de0fa26c1dd6d448d21338fd958c5a31b88b012ccde"
+      },
+      {
+        "path": "server/server_test.go",
+        "sha256": "961f9f6919338d50122c24ba52c319d787f6fc455cc8b8c945889020df1377a2"
+      },
+      {
+        "path": "server/stree/node48.go",
+        "sha256": "0ac963e3dd36cfaec66f707622a9527a94a43e617a989e477fd88d0573499e4e"
+      }
+    ],
+    "tarball_sha256": "9632e2bcb38c76415a300b66039558e4d8663a1c7f45ca5492b3447bd0b43b4d"
+  },
+  "structure": {
+    "bytes": 15669711,
+    "entrypoints": [
+      "main.go"
+    ],
+    "files": 600,
+    "loc_total": null,
+    "max_depth": 8,
+    "monorepo": false,
+    "top_modules": [
+      {
+        "bytes": 13916327,
+        "files": 295,
+        "path": "server"
+      },
+      {
+        "bytes": 1410144,
+        "files": 238,
+        "path": "test"
+      },
+      {
+        "bytes": 110484,
+        "files": 8,
+        "path": "conf"
+      },
+      {
+        "bytes": 69573,
+        "files": 2,
+        "path": "logos"
+      },
+      {
+        "bytes": 46043,
+        "files": 20,
+        "path": "."
+      },
+      {
+        "bytes": 37389,
+        "files": 18,
+        "path": ".github"
+      },
+      {
+        "bytes": 34309,
+        "files": 6,
+        "path": "logger"
+      },
+      {
+        "bytes": 30728,
+        "files": 6,
+        "path": "internal"
+      },
+      {
+        "bytes": 10170,
+        "files": 3,
+        "path": "scripts"
+      },
+      {
+        "bytes": 3062,
+        "files": 2,
+        "path": "util"
+      },
+      {
+        "bytes": 1331,
+        "files": 1,
+        "path": "docker"
+      },
+      {
+        "bytes": 151,
+        "files": 1,
+        "path": "doc"
+      }
+    ]
+  }
+}
