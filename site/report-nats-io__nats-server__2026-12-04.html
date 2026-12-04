@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>报告 · nats-io/nats-server</title>
+<style>:root{--bg:#f4f7fb;--surface:#fff;--ink:#14213d;--muted:#64748b;--line:#e2e8f0;--brand:#2563eb;--brand2:#06b6d4;--radius:16px;--shadow:0 10px 30px rgba(15,23,42,.07)}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.site-header{background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 55%,#0e7490 100%);color:#fff;padding:30px 24px 24px}
+.wrap{max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.brand-mark{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:800;background:linear-gradient(135deg,#38bdf8,#2563eb);box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.brand small{display:block;color:#bfdbfe;letter-spacing:.16em;font-size:.72em;text-transform:uppercase}
+header h1{font-size:1.9rem;margin:0 0 16px;letter-spacing:.01em}
+header nav{display:flex;flex-wrap:wrap;gap:8px}
+header nav a{color:#e0f2fe;text-decoration:none;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:.88em}
+header nav a:hover,header nav a.active{background:#fff;color:#1e3a8a;border-color:transparent}
+main{max-width:1120px;margin:26px auto 0;padding:0 24px}
+main>section,main>.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow);margin-bottom:20px}
+h1,h2,h3{line-height:1.25;color:#0f172a}
+.site-header h1,.site-header h2{color:#fff}
+h2{font-size:1.3rem;margin:0 0 12px}h3{font-size:1.06rem;margin:22px 0 8px}
+p{margin:8px 0}a{color:#1d4ed8}
+code{background:#eef2ff;color:#3730a3;padding:2px 6px;border-radius:6px;font-size:.9em}
+pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:12px;overflow:auto}
+pre code{background:none;color:inherit;padding:0}
+.hero{background:linear-gradient(135deg,#eff6ff,#f0fdfa);border-color:#bfdbfe}
+.hero h2{font-size:1.55rem;margin:4px 0 8px}
+.kicker{color:var(--brand);font-weight:700;letter-spacing:.14em;font-size:.72em;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:18px 0}
+.stat{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;transition:transform .18s,border-color .18s;box-shadow:0 4px 14px rgba(15,23,42,.04)}
+.stat:hover{transform:translateY(-2px);border-color:#93c5fd;box-shadow:0 12px 24px rgba(37,99,235,.12)}
+.stat-label{display:block;color:var(--muted);font-size:.82em}
+.stat strong{display:block;font-size:2rem;line-height:1.2;margin:6px 0;background:linear-gradient(90deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat-desc{color:var(--muted);font-size:.78em}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;margin:0;background:#fff;font-size:.92em}
+th,td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f8fafc;color:#334155;font-weight:600;white-space:nowrap;position:sticky;top:0}
+tbody tr:hover{background:#f8fbff}tbody tr:last-child td{border-bottom:0}
+.empty,.note{background:#fffbeb;border-left:4px solid #f59e0b;padding:12px 16px;margin:14px 0;border-radius:0 10px 10px 0;color:#78350f}
+.alert{background:#ffeef0;border-left:4px solid #d1242f;padding:12px 16px;margin:14px 0;border-radius:0 10px 10px 0;color:#7f1d1d}
+.badge-alert{display:inline-block;background:#d1242f;color:#fff;border-radius:999px;padding:2px 10px;font-size:.8em;font-weight:700}
+.pill{display:inline-block;background:#eff6ff;color:#1e40af;border:1px solid #dbeafe;border-radius:999px;padding:2px 10px;font-size:.78em;margin:2px}
+footer{max-width:1120px;margin:0 auto;padding:22px 24px 36px;color:var(--muted);font-size:.82em;text-align:center}
+@media(max-width:700px){header h1{font-size:1.45rem}main{padding:0 14px}main>section,main>.panel{padding:16px}.grid{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap"><div class="brand"><span class="brand-mark">O</span><div><small>osslens / static insights</small></div></div><h1>报告 · nats-io/nats-server</h1><nav><a href="index.html">首页</a> · <a class="active" href="reports.html">报告</a> · <a href="timeline.html">时间线</a> · <a href="featcards.html">特征卡</a> · <a href="patterns.html">规律库</a> · <a href="costs.html">成本</a> · <a href="runs.html">抽象 run</a> · <a href="search.html">检索</a> · <a href="tags.html">范式标签</a> · <a href="compare.html">并排对比</a> · <a href="selection.html">技术选型</a></nav></div></header>
+<main class="wrap">
+<p class="note">源 MD：<code>../reports/nats-io__nats-server__2026-12-04.md</code>；下方六个阅读模块 + 附录顺序固定不变。</p>
+<h1>nats-io/nats-server 深度分析</h1>
+<p>&gt; 阅读档位：选型尽调（profile=adoption_due_diligence） &gt; 注意力预算：定位 15 / 架构 15 / 抽象 10 / ADR 10 / 扩展 5 / 经验卡 0 / 工程维护 45 &gt; 证据约定：[事实] 确定性提取 · [判断] 有 file:line 或文档锚点 · [未获得] 当前未采集</p>
+<h2>导读</h2>
+<p>&gt; <strong>是什么</strong>：High-Performance server for NATS.io, the cloud and edge native messaging system. &gt; <strong>架构一句话</strong>：[判断] 顶层以 <code>server</code>、<code>test</code>、<code>conf</code> 为主，入口为 <code>main.go</code>（静态结构判断，未做动态跟踪）。 &gt; <strong>最大风险</strong>：Top1 贡献者占比 41.23%，决策集中度需关注 &gt; <strong>不适合</strong>：需要稳定 API/长期支持承诺的场景，请先核对发布节奏与维护状态；依赖链许可证与权重许可能力当前未采集，不能据此做出商用结论。</p>
+<h2>1. 项目定位与目标</h2>
+<p>[事实] nats-io/nats-server 属于 <code>未指定</code> 领域、<code>classic</code> 通道，主语言 Go（100%），21,312 stars / 2,082 forks。</p>
+<p>[事实] 项目自述：High-Performance server for NATS.io, the cloud and edge native messaging system.。</p>
+<p>[事实] README 摘要：Tests that run on Travis have been split into jobs that run in their own VM in parallel. This reduces the overall running time but also is allowing recycling of a job when we get a flapper as opposed to have to recycle the whole test suite. For JetStream tests, we need to observe a naming convention so that no tests are omitted when running on Travis. The script <code>runTestsOnTravis.sh</code> will run a given job based on the definition found in "<code>.travis.yml</code>".。</p>
+<ul><li><strong>目标用户</strong>：[判断] 终端用户与性能调优人员</li><li><strong>替代方案与差异</strong>：[未获得] 本次未采集竞品对比与 roadmap，不得据此推断「没有替代品」。</li><li><strong>不解决什么</strong>：[未获得] 没有路线图与 issue 语料，无法可靠界定能力边界。</li></ul>
+<p>[判断] 阶段信号：仓库已存在 5,149 天，近一年发布 77 个版本，最近提交距今 1 天，维护状态「active」。这只说明是否仍在维护，不等于成熟度结论。</p>
+<h2>2. 架构全景</h2>
+<h3>2.1 上下文边界</h3>
+<p>[判断] 架构说明文档：<code>README.md</code>, <code>doc/README.md</code>, <code>server/README-MQTT.md</code>, <code>server/README.md</code>；边界结论来自文档与目录结构，未经运行验证。 [事实] 硬件/内核线索：vendors=[]、kernel_langs=[]。</p>
+<h3>2.2 模块职责</h3>
+<table><thead><tr><th>模块</th><th>文件数</th><th>职责（启发式）</th></tr></thead><tbody><tr><td><code>server</code></td><td>295</td><td>对外接口与服务层</td></tr><tr><td><code>test</code></td><td>238</td><td>测试与用例</td></tr><tr><td><code>conf</code></td><td>8</td><td>业务实现（职责需人工确认）</td></tr><tr><td><code>logos</code></td><td>2</td><td>业务实现（职责需人工确认）</td></tr><tr><td><code>.</code></td><td>20</td><td>业务实现（职责需人工确认）</td></tr></tbody></table>
+<h3>2.3 一次调用的路径（运行时视图）</h3>
+<p>[判断] 静态推断：<code>main.go</code> → 输出。内部 import 边约 0 条，只用于判断调用方向；<strong>未做运行时跟踪</strong>，参数与分支需读源码确认。</p>
+<h3>2.4 数据与控制流</h3>
+<p>[未获得] 未检测到并行/缓存轴证据；不代表项目中不存在。</p>
+<pre><code class="language-mermaid">graph TD
+  A[无可提取的内部模块依赖边]</code></pre>
+<h2>3. 核心抽象与契约</h2>
+<p>[事实] 源码切片中命中以下模式（正则扫描，仅代表本次切片）：</p>
+<table><thead><tr><th>模式</th><th>位置</th><th>说明</th></tr></thead><tbody><tr><td><code>protocol</code></td><td><code>main.go:54</code></td><td>候选扩展/契约点</td></tr><tr><td><code>subscribe</code></td><td><code>server/raft.go:1518</code></td><td>候选扩展/契约点</td></tr><tr><td><code>register</code></td><td><code>server/raft.go:3031</code></td><td>候选扩展/契约点</td></tr><tr><td><code>protocol</code></td><td><code>server/server_test.go:342</code></td><td>候选扩展/契约点</td></tr><tr><td><code>subscribe</code></td><td><code>server/server_test.go:803</code></td><td>候选扩展/契约点</td></tr></tbody></table>
+<p>[判断] 这些命中说明项目存在注册/适配/分派结构，但<strong>未做 AST 分析</strong>，无法确认继承关系与调用契约的完整性。</p>
+<p>入口候选（可作为契约阅读起点）：<code>main.go</code></p>
+<h2>4. 关键设计决策（ADR）</h2>
+<p>每条固定六字段：决策 / 替代 / 代价 / 证据 / 可复用规则 / 边界·反模式。</p>
+<h3>ADR-1 · t1: node48 用 256 字节 key 索引表 + 48 槽紧凑数组</h3>
+<ul><li><strong>决策</strong>：node48 用 256 字节 key 索引表 + 48 槽紧凑数组</li><li><strong>替代</strong>：直接使用 node256 的 256 槽指针数组</li><li><strong>代价</strong>：删除需回扫 key 表修正索引，实现更复杂</li><li><strong>证据</strong>：<code>server/stree/node48.go:22</code></li><li><strong>可复用规则</strong>：中间基数节点用索引表压缩指针数组，省内存换少量查找间接</li><li><strong>边界/反模式</strong>：子节点数长期接近 256 时索引表反成额外开销，应直接升 node256</li></ul>
+<h3>ADR-2 · t2: node48 满 48 才 grow 到 node256，低于 16 才 shrink 回 node16</h3>
+<ul><li><strong>决策</strong>：node48 满 48 才 grow 到 node256，低于 16 才 shrink 回 node16</li><li><strong>替代</strong>：每次增删都立即调整节点类型</li><li><strong>代价</strong>：节点类型切换有滞后，容量区间内存在空间浪费</li><li><strong>证据</strong>：<code>server/stree/node48.go:44</code></li><li><strong>可复用规则</strong>：节点升降级设滞回阈值，避免边界抖动反复重建</li><li><strong>边界/反模式</strong>：内存极度敏感且分布均匀时滞回区间会放大浪费</li></ul>
+<h3>ADR-3 · t3: 删除时用末位元素填补空洞并回扫 key 表更新索引</h3>
+<ul><li><strong>决策</strong>：删除时用末位元素填补空洞并回扫 key 表更新索引</li><li><strong>替代</strong>：保持槽位稳定、用空闲链表管理空槽</li><li><strong>代价</strong>：删除为 O(256) 回扫，非严格 O(1)</li><li><strong>证据</strong>：<code>server/stree/node48.go:63</code></li><li><strong>可复用规则</strong>：紧凑数组删除用 swap-remove 保持连续，代价是索引需同步修正</li><li><strong>边界/反模式</strong>：要求槽位稳定或删除远多于插入的场景不适用</li></ul>
+<h3>ADR-4 · t4: Raft 快照写盘用独立 snapLock 串行化，允许释放 Raft 主锁</h3>
+<ul><li><strong>决策</strong>：Raft 快照写盘用独立 snapLock 串行化，允许释放 Raft 主锁</li><li><strong>替代</strong>：全程持有 Raft 锁完成快照写入</li><li><strong>代价</strong>：需额外锁层级约束，锁序错误即死锁</li><li><strong>证据</strong>：<code>server/raft.go:186</code></li><li><strong>可复用规则</strong>：慢 IO 移出主锁，用专用锁串行化并固定加锁顺序</li><li><strong>边界/反模式</strong>：快照极小或写盘极快时，额外锁只增加复杂度</li></ul>
+<h3>ADR-5 · t5: WAL 抽象为接口，文件存储与内存存储共用同一 Raft 实现</h3>
+<ul><li><strong>决策</strong>：WAL 抽象为接口，文件存储与内存存储共用同一 Raft 实现</li><li><strong>替代</strong>：为内存存储单独实现一套 Raft 日志路径</li><li><strong>代价</strong>：接口调用与状态查询有间接开销</li><li><strong>证据</strong>：<code>server/raft.go:139</code></li><li><strong>可复用规则</strong>：存储后端抽象成接口，让上层逻辑对介质无感知</li><li><strong>边界/反模式</strong>：需要介质特化优化（如零拷贝落盘）时接口会挡住优化</li></ul>
+<h3>ADR-6 · t6: Raft 状态与 leader 状态用 atomic 读写，而非全走互斥锁</h3>
+<ul><li><strong>决策</strong>：Raft 状态与 leader 状态用 atomic 读写，而非全走互斥锁</li><li><strong>替代</strong>：所有状态访问统一持 RWMutex</li><li><strong>代价</strong>：多字段间无原子快照，读到的组合可能短暂不一致</li><li><strong>证据</strong>：<code>server/raft.go:203</code></li><li><strong>可复用规则</strong>：高频只读状态用原子量，热路径避免锁竞争</li><li><strong>边界/反模式</strong>：需要多字段一致性的判断仍须持锁，否则读到撕裂状态</li></ul>
+<h2>5. 扩展与改造路径</h2>
+<p>[事实] 可扩展点候选（与第 3 章同源，已排除测试目录）：</p>
+<ul><li><code>main.go:54</code> → protocol</li><li><code>server/raft.go:1518</code> → subscribe</li><li><code>server/raft.go:3031</code> → register</li><li><code>server/server_test.go:342</code> → protocol</li><li><code>server/server_test.go:803</code> → subscribe</li></ul>
+<p>[判断] 新增能力的静态路径（需按实际代码复核）：</p>
+<ol><li>在入口处接入参数/配置（入口候选：<code>main.go</code>, <code>server</code>）；</li><li>复用上表中的注册/分派结构，实现新的后端或适配器；</li><li>补对应测试与文档，再走发布流程。</li></ol>
+<ul><li>扩展文档：[未获得]</li><li>改造成本：[未获得] 需要先确认契约稳定性与测试覆盖，本报告不估算人日。</li></ul>
+<h2>6. 经验卡</h2>
+<h3>经验 1 · 中间基数节点用索引表压缩指针数组，省内存换少量查找间接</h3>
+<ul><li><strong>证据</strong>：<code>server/stree/node48.go:22</code>（来自 nats-io/nats-server）</li><li><strong>适用边界</strong>：子节点数长期接近 256 时索引表反成额外开销，应直接升 node256</li><li><strong>反模式</strong>：在边界之外照搬「node48 用 256 字节 key 索引表 + 48 槽紧凑数组」，代价会变成「删除需回扫 key 表修正索引，实现更复杂」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「node48 用 256 字节 key 索引表 + 48 槽紧凑数组」而非「直接使用 node256 的 256 槽指针数组」</li></ul>
+<h3>经验 2 · 节点升降级设滞回阈值，避免边界抖动反复重建</h3>
+<ul><li><strong>证据</strong>：<code>server/stree/node48.go:44</code>（来自 nats-io/nats-server）</li><li><strong>适用边界</strong>：内存极度敏感且分布均匀时滞回区间会放大浪费</li><li><strong>反模式</strong>：在边界之外照搬「node48 满 48 才 grow 到 node256，低于 16 才 shrink 回 node16」，代价会变成「节点类型切换有滞后，容量区间内存在空间浪费」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「node48 满 48 才 grow 到 node256，低于 16 才 shrink 回 node16」而非「每次增删都立即调整节点类型」</li></ul>
+<h3>经验 3 · 紧凑数组删除用 swap-remove 保持连续，代价是索引需同步修正</h3>
+<ul><li><strong>证据</strong>：<code>server/stree/node48.go:63</code>（来自 nats-io/nats-server）</li><li><strong>适用边界</strong>：要求槽位稳定或删除远多于插入的场景不适用</li><li><strong>反模式</strong>：在边界之外照搬「删除时用末位元素填补空洞并回扫 key 表更新索引」，代价会变成「删除为 O(256) 回扫，非严格 O(1)」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「删除时用末位元素填补空洞并回扫 key 表更新索引」而非「保持槽位稳定、用空闲链表管理空槽」</li></ul>
+<h3>经验 4 · 慢 IO 移出主锁，用专用锁串行化并固定加锁顺序</h3>
+<ul><li><strong>证据</strong>：<code>server/raft.go:186</code>（来自 nats-io/nats-server）</li><li><strong>适用边界</strong>：快照极小或写盘极快时，额外锁只增加复杂度</li><li><strong>反模式</strong>：在边界之外照搬「Raft 快照写盘用独立 snapLock 串行化，允许释放 Raft 主锁」，代价会变成「需额外锁层级约束，锁序错误即死锁」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「Raft 快照写盘用独立 snapLock 串行化，允许释放 Raft 主锁」而非「全程持有 Raft 锁完成快照写入」</li></ul>
+<h3>经验 5 · 存储后端抽象成接口，让上层逻辑对介质无感知</h3>
+<ul><li><strong>证据</strong>：<code>server/raft.go:139</code>（来自 nats-io/nats-server）</li><li><strong>适用边界</strong>：需要介质特化优化（如零拷贝落盘）时接口会挡住优化</li><li><strong>反模式</strong>：在边界之外照搬「WAL 抽象为接口，文件存储与内存存储共用同一 Raft 实现」，代价会变成「接口调用与状态查询有间接开销」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「WAL 抽象为接口，文件存储与内存存储共用同一 Raft 实现」而非「为内存存储单独实现一套 Raft 日志路径」</li></ul>
+<h2>附录 A 证据索引与未知项</h2>
+<h3>A1. 代码证据索引</h3>
+<table><thead><tr><th>id</th><th>决策</th><th>证据</th></tr></thead><tbody><tr><td>t1</td><td>node48 用 256 字节 key 索引表 + 48 槽紧凑数组</td><td><code>server/stree/node48.go:22</code></td></tr><tr><td>t2</td><td>node48 满 48 才 grow 到 node256，低于 16 才 shrink 回 node16</td><td><code>server/stree/node48.go:44</code></td></tr><tr><td>t3</td><td>删除时用末位元素填补空洞并回扫 key 表更新索引</td><td><code>server/stree/node48.go:63</code></td></tr><tr><td>t4</td><td>Raft 快照写盘用独立 snapLock 串行化，允许释放 Raft 主锁</td><td><code>server/raft.go:186</code></td></tr><tr><td>t5</td><td>WAL 抽象为接口，文件存储与内存存储共用同一 Raft 实现</td><td><code>server/raft.go:139</code></td></tr><tr><td>t6</td><td>Raft 状态与 leader 状态用 atomic 读写，而非全走互斥锁</td><td><code>server/raft.go:203</code></td></tr><tr><td>t7</td><td>测试按 JetStream 命名约定拆分到独立文件与并行 VM 作业</td><td><code>doc/README.md:9</code></td></tr><tr><td>t8</td><td>配置校验与重载检查内建为 -t/--test_reload 子命令，退出码区分需重启</td><td><code>main.go:120</code></td></tr></tbody></table>
+<ul><li>置信度：med</li><li>架构范式标签：模块化、深优化</li><li>模式 <code>protocol</code>：<code>main.go:54</code></li><li>模式 <code>subscribe</code>：<code>server/raft.go:1518</code></li><li>模式 <code>register</code>：<code>server/raft.go:3031</code></li><li>模式 <code>protocol</code>：<code>server/server_test.go:342</code></li><li>模式 <code>subscribe</code>：<code>server/server_test.go:803</code></li></ul>
+<h3>A2. 外部资料</h3>
+<ul><li>来源：deepwiki</li><li>url：https://deepwiki.com/nats-io/nats-server</li><li>fetched_at：2026-12-04T19:40:35Z</li><li>sha256：<code>8da1b9cb6c5f496b3e7eaff0ae271d58b341afbbcf4455f85043df7a0849b9af</code></li><li>判定：hit — 正文含 6 个仓库内真实路径（阈值 3）</li><li>原文快照：<code>source.txt</code>（与判定元数据分文件存放）</li></ul>
+<h3>A3. 未获得项</h3>
+<ul><li>依赖链许可证、模型权重/数据许可、CLA —— 未采集；</li><li>issue/PR 响应质量、CI 运行结果 —— 未采集；</li><li>roadmap、竞品对比、用户画像 —— 未采集；</li></ul>
+<p><strong>未获得的指标</strong>：</p>
+<ul><li><code>used_by</code>：GitHub 无公开 API；L0 标注为未获得，不估算</li></ul>
+<h2>附录 B 许可证 / 维护 / 工程 / 成本</h2>
+<h3>B1. 许可证与合规风险</h3>
+<p>[事实] 主许可证 <strong>Apache-2.0</strong>；组织类型 —；治理文档：有。</p>
+<p>[未获得] 依赖链是否存在 GPL/AGPL、模型权重与数据集许可、CLA 要求；这些必须人工或由后续数据源补齐，本报告不给出「可商用」结论。</p>
+<h3>B2. 维护状态与风险</h3>
+<p>[事实] 贡献者 245 人，Top1 占比 41.23%；近 90 天 / 365 天提交 752 / 2,000 次；最近提交距今 1 天，维护状态「active」。</p>
+<ul><li>Top1 贡献者占比 41.23%，决策集中度需关注</li></ul>
+<h3>B3. 运行与工程体系</h3>
+<p>[事实] 仓库约 600 个文件、14.9 MiB；本次采集 9 个源码切片（tarball <code>9632e2bcb38c7641</code>）。 [事实] 语言构成：Go 99.76%、PowerShell 0.01%、Shell 0.23%；硬件 vendors=[]、kernel_langs=[]。</p>
+<p>[未获得] 构建脚本、依赖安装、测试体系、CI/CD、配置与 secret 管理未采集；本报告不能回答「能否在目标环境跑起来」。</p>
+<p><strong>特征卡已知限制</strong>：</p>
+<ul><li>证据来自 9 个源码切片的逐行扫描，未覆盖文件不计入</li><li>issue_close_ratio_90d 需 search API，L0/L1 未调用</li><li>cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null</li></ul>
+<h3>B4. 运行元数据与成本</h3>
+<table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>仓库</td><td>nats-io/nats-server</td></tr><tr><td>commit</td><td><code>6fd14f6d0dba7311024da98dcaf50787f46cdd67</code></td></tr><tr><td>分析基准时间 (as-of)</td><td>2026-12-04T04:23:19Z</td></tr><tr><td>通道 / 领域</td><td>classic / 未指定</td></tr><tr><td>请求档位 (requested_depth)</td><td>fast</td></tr><tr><td><strong>实际档位</strong> (actual_depth)</td><td>fast</td></tr><tr><td>降级原因 (reason)</td><td>baseline — 按通道基线</td></tr><tr><td>配额状态 (quota_state)</td><td>strong 0/1、fast 3/5（周起点 2026-11-30）；tokens 周 36346/2000000、月 28828/6000000（月起点 2026-12-01）</td></tr><tr><td>快照 sha256</td><td><code>c0c9bba1922a9b21dc33b303e8763f102e664ad67deaa6de40a25595e43087be</code></td></tr><tr><td>成本说明</td><td>本次 ¥0.0305（模型调用 1 次）；输入 12,044 tok / 命中 256 tok / 输出 860 tok</td></tr><tr><td>累计</td><td>本周 ¥0.1154 / 49,250 tok；本月 ¥0.0979 / 41,732 tok</td></tr><tr><td>单价</td><td>deepseek-flash 输入未命中 ¥2/M · 缓存命中 ¥0.04/M · 输出 ¥8/M（官方中文页，核对 2026-11-03，取高峰价；低谷约为一半）</td></tr><tr><td>口径</td><td>本次分析的成本（不含开发期重复调用）；账户累计见 cost；成本说明同 as-of 重跑不变（幂等优先）；两者不一致是设计，不是 bug</td></tr></tbody></table>
+<p><strong>档位决策链路</strong>：</p>
+<ol><li>L1 通道基线：classic → strong；自动链按 auto_default=fast 取更省档位 → fast（非 L4 人工 override）</li><li>凭据：齐全</li><li>L2 周配额：fast 已用 3/5，未用满</li><li>L3 预算：估算 7997 × 安全系数 1.3 = 10396 tok（单选上限 120000），周 36346/2000000</li><li>结论：实际档位 fast（按通道基线）</li></ol>
+<p><strong>上下文组装</strong>（裁剪发生在调用之前）：</p>
+<table><thead><tr><th>块</th><th>优先级</th><th>估算 token</th></tr></thead><tbody><tr><td>featcard</td><td>1</td><td>1,110</td></tr><tr><td>readme</td><td>2</td><td>219</td></tr><tr><td>source_files:main.go</td><td>4</td><td>1,493</td></tr><tr><td>source_files:server/jetstream_batching_test.go</td><td>4</td><td>1,511</td></tr><tr><td>source_files:server/raft.go</td><td>4</td><td>1,506</td></tr><tr><td>source_files:server/server_test.go</td><td>4</td><td>1,508</td></tr><tr><td>source_files:server/stree/node48.go</td><td>4</td><td>650</td></tr></tbody></table>
+<ul><li>丢弃：—</li><li>合计 7,997 / 上限 120,000</li></ul>
+<h3>B5. 特征卡摘要</h3>
+<ul><li>卡文件：<code>data/featcards/nats-io__nats-server__6fd14f6d0dba7311024da98dcaf50787f46cdd67.json</code>（schema 1.0）</li><li>入口文件：main.go</li><li>最大目录深度：8；monorepo：否</li><li>源码切片：9 个文件（tarball <code>9632e2bcb38c7641</code>）</li><li>依赖：直接 / 传递 = — / —（L1 未解析清单文件）</li></ul>
+<p><strong>并行轴</strong></p>
+<ul><li>并行 <code>CP</code> = false（无证据）</li><li>并行 <code>DP</code> = false（无证据）</li><li>并行 <code>EP</code> = false（无证据）</li><li>并行 <code>PP</code> = false（无证据）</li><li>并行 <code>SP</code> = false（无证据）</li><li>并行 <code>TP</code> = false（无证据）</li></ul>
+<p><strong>缓存</strong></p>
+<ul><li>缓存 <code>kv_offload</code> = false（无证据）</li><li>缓存 <code>paged</code> = false（无证据）</li><li>缓存 <code>prefix_reuse</code> = false（无证据）</li><li>缓存 <code>radix</code> = false（无证据）</li></ul>
+<ul><li>硬件：vendors=[]、arch_gates=[]、kernel_langs=[]</li><li>治理文档：是</li></ul>
+<p><strong>依赖图</strong>（内部模块 import 边，节点/边排序后输出）</p>
+<pre><code class="language-mermaid">graph TD
+  A[无可提取的内部模块依赖边]</code></pre>
+<p><strong>已知限制</strong>：</p>
+<ul><li>证据来自 9 个源码切片的逐行扫描，未覆盖文件不计入</li><li>issue_close_ratio_90d 需 search API，L0/L1 未调用</li><li>cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null</li></ul>
+<h3>B6. 体检事实（确定性，零 LLM）</h3>
+<table><thead><tr><th>指标</th><th>值</th></tr></thead><tbody><tr><td>Star / Fork</td><td>21,312 / 2,082</td></tr><tr><td>被依赖 (Used by)</td><td>—</td></tr><tr><td>贡献者 / Top1 占比</td><td>245 / 41.23%</td></tr><tr><td>Top10 贡献集中度</td><td>93.05%</td></tr><tr><td>90 天 / 365 天提交</td><td>752 / 2,000</td></tr><tr><td>最近提交 / 距今天数</td><td>2026-12-03T19:28:48Z / 1</td></tr><tr><td>维护状态</td><td>active</td></tr><tr><td>项目年龄 / 发布数(365d)</td><td>5,149 天 / 77</td></tr><tr><td>组织类型 / 许可证</td><td>— / Apache-2.0</td></tr><tr><td>文件数 / 体积</td><td>600 / 14.9 MiB</td></tr><tr><td>内部模块依赖边</td><td>0</td></tr></tbody></table>
+<p><strong>语言构成</strong>：Go 99.76%、PowerShell 0.01%、Shell 0.23%</p>
+<p><strong>模块体量 Top10</strong></p>
+<table><thead><tr><th>模块</th><th>文件数</th><th>字节</th></tr></thead><tbody><tr><td>server</td><td>295</td><td>13,916,327</td></tr><tr><td>test</td><td>238</td><td>1,410,144</td></tr><tr><td>conf</td><td>8</td><td>110,484</td></tr><tr><td>logos</td><td>2</td><td>69,573</td></tr><tr><td>.</td><td>20</td><td>46,043</td></tr><tr><td>.github</td><td>18</td><td>37,389</td></tr><tr><td>logger</td><td>6</td><td>34,309</td></tr><tr><td>internal</td><td>6</td><td>30,728</td></tr><tr><td>scripts</td><td>3</td><td>10,170</td></tr><tr><td>util</td><td>2</td><td>3,062</td></tr></tbody></table>
+<p><strong>未获得的指标</strong>：</p>
+<ul><li><code>used_by</code>：GitHub 无公开 API；L0 标注为未获得，不估算</li></ul>
+</main>
+<footer>osslens 静态只读站点 · 无后端 / 无外部 JS 与 CDN / 零 LLM / 零网络</footer>
+</body></html>
