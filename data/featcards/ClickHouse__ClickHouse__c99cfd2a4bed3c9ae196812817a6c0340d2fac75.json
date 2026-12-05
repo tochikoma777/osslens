@@ -1,0 +1,308 @@
+{
+  "cache": {
+    "evidence": {
+      "paged": [
+        {
+          "file": "tests/performance/scripts/README.md",
+          "line": 161,
+          "snippet": "SeaweedFS's cross-request S3 chunk cache is disabled; the OS page cache and ClickHouse's intentionally test-controlled m"
+        }
+      ]
+    },
+    "hits": {
+      "kv_offload": false,
+      "paged": true,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "Apache-2.0",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": [
+      "amd"
+    ]
+  },
+  "identity": {
+    "age_days": 3838,
+    "analyzed_at": "2026-12-05T12:02:11Z",
+    "channel": "classic",
+    "commit": "c99cfd2a4bed3c9ae196812817a6c0340d2fac75",
+    "created_at": "2016-06-02T08:28:18Z",
+    "repo": "ClickHouse/ClickHouse"
+  },
+  "lang": {
+    "shares": {
+      "ANTLR": 0.0004,
+      "Assembly": 0.0448,
+      "C": 0.0117,
+      "C#": 0.0001,
+      "C++": 0.6732,
+      "CMake": 0.0088,
+      "CSS": 0.0001,
+      "Cap'n Proto": 0.0,
+      "Clojure": 0.0005,
+      "Cuda": 0.0004,
+      "DIGITAL Command Language": 0.0,
+      "Dockerfile": 0.0005,
+      "GAP": 0.0,
+      "GDB": 0.0,
+      "Go": 0.0001,
+      "HTML": 0.012,
+      "Java": 0.0007,
+      "JavaScript": 0.0033,
+      "Jinja": 0.0099,
+      "Linker Script": 0.0,
+      "Makefile": 0.0,
+      "PHP": 0.0,
+      "PLpgSQL": 0.0,
+      "Pawn": 0.0,
+      "Perl": 0.0,
+      "Python": 0.1332,
+      "Rust": 0.0028,
+      "Shell": 0.0974,
+      "TypeScript": 0.0,
+      "Vim Script": 0.0
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null",
+    "tree: truncated — 树超过 GitHub 单次返回上限，结构指标为下界"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 2000,
+    "commits_90d": 2000,
+    "contributors": 310,
+    "forks": 9377,
+    "last_commit": "2026-12-05T10:52:17Z",
+    "open_issues": 10416,
+    "release_count_365d": 100,
+    "stars": 51378,
+    "top10_share": 0.5007,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.267,
+    "days_since_commit": 0,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "c99cfd2a4bed3c9ae196812817a6c0340d2fac75",
+    "files": [
+      {
+        "path": "ci/praktika/infrastructure/native/README.md",
+        "sha256": "910c7f658c55cb72c52afbd919fb8c27d4dc87e135ec9b37ea5dc04eb7adfe08"
+      },
+      {
+        "path": "ci/praktika/orchestrator/README.md",
+        "sha256": "55a9638464a5a399ee694dcea183fcb7a5ec98364f54050a3208e4a432aed0ba"
+      },
+      {
+        "path": "docker/server/README.md",
+        "sha256": "075670773357b80760f358b66d336f573e9a3c98e33d153b8059765946b53b66"
+      },
+      {
+        "path": "docs/README.md",
+        "sha256": "1ec5c69dde82c78d6eaac9ab706b17031988203941eb3305a3cd23294760eed7"
+      },
+      {
+        "path": "programs/keeper-bench/README.md",
+        "sha256": "36445ea0198f249a054f6410f5b0f948116f9a1cb67e0cefd249e16c85fc2639"
+      },
+      {
+        "path": "programs/keeper-utils/README.md",
+        "sha256": "4edafb23e4fed4655bbefcc8e8cb81273586dcd4457181cf06cb0a95d728ead4"
+      },
+      {
+        "path": "programs/obfuscator/README.md",
+        "sha256": "110e832c9c46548581cdadb2c8919462cfb99d06b41fdc2ed1f6ead1b48db899"
+      },
+      {
+        "path": "tests/benchmarks/tpc-ds/README.md",
+        "sha256": "f542a49a3beaac496465fb8e158904d6ca93400ea816196e805dda2890d7d7db"
+      },
+      {
+        "path": "tests/datalake_fuzzer/README.md",
+        "sha256": "149eac0159f1ee736abdc0676d4c65833b94e339bf62182b9d04bfd6dc2acded"
+      },
+      {
+        "path": "tests/integration/README.md",
+        "sha256": "f85cc5cfd59ad004d19e30fa5f1ae992ddde9a6979bba03dd040d18e974eccb1"
+      },
+      {
+        "path": "tests/integration/test_storage_paimon_with_spark/README.md",
+        "sha256": "470be0bde65008576a029cc8f5e8529d48c5c0ad99ce7d338ec99b1aed6b27f7"
+      },
+      {
+        "path": "tests/performance/README.md",
+        "sha256": "23ab2eb7598c4486804b0083a9e7d8033c934f3cf3fa54f1c2e13c3fc3004d02"
+      },
+      {
+        "path": "tests/performance/scripts/README.md",
+        "sha256": "e19b0f2c51bb324a98d3bbd49f3e29d38a8141e0ab9d0b1f654e1fbe3f6dddd0"
+      },
+      {
+        "path": "tests/queries/0_stateless/data_minio/deletes_db/README.md",
+        "sha256": "126746b6032a234519a071911874366e790120f32b752a7553603c6290cd4f38"
+      },
+      {
+        "path": "tests/queries/0_stateless/data_minio/paimon_all_types/README.md",
+        "sha256": "4a932536e12638303135fab5b33198e8b93e875c20040ae043b77a9605d58b0b"
+      },
+      {
+        "path": "tests/queries/0_stateless/data_minio/paimon_no_partition/README.md",
+        "sha256": "384901e8e3589cc9c70a10c878b3cd435d4b802a0efbf8fb557d289a1e6c74e7"
+      },
+      {
+        "path": "tests/queries/0_stateless/data_minio/paimon_timestamp_partition/README.md",
+        "sha256": "e70f354d77ec70e1336d539f971948ca3ed2872c5fe9a66aec1bb813e618500d"
+      },
+      {
+        "path": "tests/stress/keeper/README.md",
+        "sha256": "9cd701a9fb2e1e66dd52059f4835af019d71d0b849cf8d3d1a02ed407f592410"
+      },
+      {
+        "path": "utils/clickhouse-diagnostics/README.md",
+        "sha256": "4122a3b66e9bdf8c39b0d56a7fdec68b711b296ed9d2137f94531d508cf5a309"
+      },
+      {
+        "path": "utils/wasm-parser/README.md",
+        "sha256": "f571c47a78960f4f4f1e2ef3fc379dd67064c303f14de332fcd582084b58e41f"
+      }
+    ],
+    "tarball_sha256": "8fab9c50b558d35d463f1555786fcf6d8d0b97bb0b2bfdfb1d52c3f67f2fa80f"
+  },
+  "structure": {
+    "bytes": 932244406,
+    "entrypoints": [
+      "ci/docker/integration/mysql_golang_client/main.go",
+      "ci/praktika/__main__.py",
+      "programs/main.cpp",
+      "src/Examples/main.cpp"
+    ],
+    "files": 55887,
+    "loc_total": null,
+    "max_depth": 13,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 713666018,
+        "files": 31736,
+        "path": "docs"
+      },
+      {
+        "bytes": 120906458,
+        "files": 10485,
+        "path": "src"
+      },
+      {
+        "bytes": 44492970,
+        "files": 10961,
+        "path": "tests"
+      },
+      {
+        "bytes": 23439849,
+        "files": 650,
+        "path": "contrib"
+      },
+      {
+        "bytes": 8241143,
+        "files": 235,
+        "path": "programs"
+      },
+      {
+        "bytes": 7477479,
+        "files": 590,
+        "path": "ci"
+      },
+      {
+        "bytes": 6158399,
+        "files": 945,
+        "path": "base"
+      },
+      {
+        "bytes": 3115520,
+        "files": 103,
+        "path": ".claude"
+      },
+      {
+        "bytes": 3101479,
+        "files": 24,
+        "path": "."
+      },
+      {
+        "bytes": 1304247,
+        "files": 58,
+        "path": ".github"
+      },
+      {
+        "bytes": 190816,
+        "files": 58,
+        "path": "cmake"
+      },
+      {
+        "bytes": 112871,
+        "files": 24,
+        "path": "docker"
+      },
+      {
+        "bytes": 35073,
+        "files": 14,
+        "path": "packages"
+      },
+      {
+        "bytes": 1945,
+        "files": 1,
+        "path": ".githooks"
+      },
+      {
+        "bytes": 88,
+        "files": 1,
+        "path": "benchmark"
+      },
+      {
+        "bytes": 34,
+        "files": 1,
+        "path": ".cursor"
+      },
+      {
+        "bytes": 17,
+        "files": 1,
+        "path": ".agents"
+      }
+    ]
+  }
+}
