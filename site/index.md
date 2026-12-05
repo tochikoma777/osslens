@@ -1,6 +1,6 @@
 # osslens 静态站点索引
 
-- 基准时间 (as-of)：2026-12-04T04:23:19Z
+- 基准时间 (as-of)：2026-12-05T12:02:11Z
 - 产物：纯静态 HTML/MD；无后端、无外部 JS/CDN、零 LLM、零网络
 - 真源：`reports/*.md` · `data/featcards/` · `patterns/library.yaml` · `data/costs/costs.jsonl` · `data/abstract/runs.jsonl`（站点只读）
 
@@ -23,6 +23,7 @@
 
 | 仓库 | 基准时间 (as-of) | 实际档位 | 报告 |
 |---|---|---|---|
+| ClickHouse/ClickHouse | 2026-12-05T12:02:11Z | fast | [报告页](report-ClickHouse__ClickHouse__2026-12-05.html) · [源 MD](../reports/ClickHouse__ClickHouse__2026-12-05.md) |
 | Dao-AILab/flash-attention | 2026-11-18T00:00:00Z | fast | [报告页](report-Dao-AILab__flash-attention__2026-11-18.html) · [源 MD](../reports/Dao-AILab__flash-attention__2026-11-18.md) |
 | InternLM/lmdeploy | 2026-11-18T00:00:00Z | fast | [报告页](report-InternLM__lmdeploy__2026-11-18.html) · [源 MD](../reports/InternLM__lmdeploy__2026-11-18.md) |
 | ModelTC/lightllm | 2026-11-18T00:00:00Z | fast | [报告页](report-ModelTC__lightllm__2026-11-18.html) · [源 MD](../reports/ModelTC__lightllm__2026-11-18.md) |
@@ -52,6 +53,7 @@
 
 | 仓库 | commit | 通道 | 代码证据条数 |
 |---|---|---|---|
+| ClickHouse/ClickHouse | `c99cfd2a4bed` | classic | 1 |
 | Dao-AILab/flash-attention | `68bd095cdd33` | classic | 5 |
 | Dao-AILab/flash-attention | `f63c472c4dc1` | classic | 4 |
 | InternLM/lmdeploy | `6ddd906bfa91` | classic | 11 |
