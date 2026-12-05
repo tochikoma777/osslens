@@ -1,0 +1,6903 @@
+{
+  "as_of": "2026-12-05T12:05:02Z",
+  "data": {
+    "commits": [
+      {
+        "date": "2026-11-11T22:13:45Z",
+        "sha": "eb89ae3b23b2abaf8480e496fdd5d51f0651d330"
+      },
+      {
+        "date": "2026-11-03T09:12:00Z",
+        "sha": "f4df215edbc3b6698a1c61ef7a8688fdff3872be"
+      },
+      {
+        "date": "2026-10-26T07:02:13Z",
+        "sha": "08b19b28b7c334936846b3aeb61a43aef053e9a1"
+      },
+      {
+        "date": "2026-10-20T05:59:30Z",
+        "sha": "d623f197d7492b6990e7074a50d3a6dd08f00124"
+      },
+      {
+        "date": "2026-10-20T04:04:31Z",
+        "sha": "f565bde76c530f117236eeddfd73d051ee397361"
+      },
+      {
+        "date": "2026-10-19T00:52:01Z",
+        "sha": "56cff01c39b782ec3324489fafe44e8229ea29ec"
+      },
+      {
+        "date": "2026-10-08T06:19:02Z",
+        "sha": "86ec0a93cc83ba5b52e645892523e339dfa884f7"
+      },
+      {
+        "date": "2026-10-04T19:08:30Z",
+        "sha": "d2a87e84cafce38fa1fe2f8cad16d6edf37d9d16"
+      },
+      {
+        "date": "2026-10-02T06:44:53Z",
+        "sha": "f2c5d18b8e2fec05477f1f409e3f6b9bc854d9eb"
+      },
+      {
+        "date": "2026-10-02T02:44:30Z",
+        "sha": "911a2e6d12ad05d6553df12b134379073eb30497"
+      },
+      {
+        "date": "2026-09-22T02:10:42Z",
+        "sha": "ee2f25a180099fa42f36b2346732e1f2470a03ad"
+      },
+      {
+        "date": "2026-08-26T05:40:19Z",
+        "sha": "9c8b43f242985150f86a7f485218b7b82c3e96ca"
+      },
+      {
+        "date": "2026-08-20T03:43:37Z",
+        "sha": "8a7931be87d758835776f54ea2e33d30621c74ce"
+      },
+      {
+        "date": "2026-08-16T02:51:45Z",
+        "sha": "6e7abfd2777b96baeaac26a3719a571b770e338e"
+      },
+      {
+        "date": "2026-08-14T06:19:20Z",
+        "sha": "b0737a72f36de5244b125bbbab2693b563b0454b"
+      },
+      {
+        "date": "2026-08-09T05:54:19Z",
+        "sha": "dcc8b0407591fd5bfad116294c7a39482084711e"
+      },
+      {
+        "date": "2026-08-05T07:36:04Z",
+        "sha": "9238e8e325dcfc6e5b76970d88961cf30be0c9a4"
+      },
+      {
+        "date": "2026-08-04T17:34:55Z",
+        "sha": "9a9779c7cb61c962ce90a6ad66403e5bc7190174"
+      },
+      {
+        "date": "2026-07-09T04:05:40Z",
+        "sha": "af8a3b185660460a6ea1f4c7925bdafd30dcefcd"
+      },
+      {
+        "date": "2026-07-08T05:22:50Z",
+        "sha": "9c8d00c91ffb8f323c4d16e3d1d222c299b0c8b6"
+      },
+      {
+        "date": "2026-07-01T18:29:02Z",
+        "sha": "08ce48d59ef81c15834500a6d24c932eca463bb4"
+      },
+      {
+        "date": "2026-06-26T17:58:08Z",
+        "sha": "3fe12063f4b864f39376718bb212c6b80a55cab3"
+      },
+      {
+        "date": "2026-06-22T06:24:03Z",
+        "sha": "a7bf2ba2b3d3244bd5d9f88e21a46e19a5f92da5"
+      },
+      {
+        "date": "2026-06-08T17:13:49Z",
+        "sha": "6e2bd0ad97eca44962ae8908426b71a4d0c51ef4"
+      },
+      {
+        "date": "2026-05-31T21:20:10Z",
+        "sha": "286049e46428203e0f1759fd7d33e4194cc0e19b"
+      },
+      {
+        "date": "2026-05-28T04:10:28Z",
+        "sha": "bb2a7224686c5c5516c9442eba9cdf9afc20d28b"
+      },
+      {
+        "date": "2026-05-27T17:23:06Z",
+        "sha": "585361aea5dd73c308a9998de6b50b2c7b6873cc"
+      },
+      {
+        "date": "2026-05-25T02:28:04Z",
+        "sha": "996bac542cc553f00b79543d196fb0df93dc901d"
+      },
+      {
+        "date": "2026-05-23T04:26:46Z",
+        "sha": "00c0160ff1afba7d653aa44efb6f7c672435c5af"
+      },
+      {
+        "date": "2026-05-13T02:55:32Z",
+        "sha": "01d35a226f21717a7c67ca582a0bff2be92c8aae"
+      },
+      {
+        "date": "2026-05-10T21:30:10Z",
+        "sha": "af028052504b94f4a95e510e5bf6baa2d707cfa3"
+      },
+      {
+        "date": "2026-05-04T16:29:44Z",
+        "sha": "87531d399676772ae0b00dca01b52524951e21dc"
+      },
+      {
+        "date": "2026-05-04T05:36:52Z",
+        "sha": "5f89388155fef37a0c12a60ebc47c34fc34fab90"
+      },
+      {
+        "date": "2026-05-03T04:07:58Z",
+        "sha": "98549422c183d481bf2313dbb96ccc0f29e84d4b"
+      },
+      {
+        "date": "2026-04-26T19:23:21Z",
+        "sha": "66b20a3f5479070b116cb4015f2b5167faff838a"
+      },
+      {
+        "date": "2026-04-19T05:37:20Z",
+        "sha": "5c75a5408230b5afdb4cfd575ae01910b894e37f"
+      },
+      {
+        "date": "2026-04-11T19:25:56Z",
+        "sha": "8251f1e2e1839773daf1d297d54f3909dff95227"
+      },
+      {
+        "date": "2026-03-21T02:08:50Z",
+        "sha": "e07032098bdd3de8ec31ffd1ed5cdf96d55caae8"
+      },
+      {
+        "date": "2026-03-14T06:24:38Z",
+        "sha": "dcc6bb8fdad2add9e33f8d5206560379ee07a3af"
+      },
+      {
+        "date": "2026-03-03T06:10:51Z",
+        "sha": "796ad6ca1d13a0d9a071ccb515a850ea610959c9"
+      },
+      {
+        "date": "2026-03-02T17:34:24Z",
+        "sha": "a3b322f67ad9721dc6f379cc4cdb12e6f8267837"
+      },
+      {
+        "date": "2026-02-21T04:08:02Z",
+        "sha": "bd82694479c38f0b3030339f8046e32158aeccca"
+      },
+      {
+        "date": "2026-02-18T05:53:20Z",
+        "sha": "e68e8553ac80d9ef9d9ae7e6fc8e081696734602"
+      },
+      {
+        "date": "2026-02-17T05:08:59Z",
+        "sha": "e911230e51f924d6d6a5bcfa2fc4d4daa865aa22"
+      },
+      {
+        "date": "2026-02-16T20:55:32Z",
+        "sha": "58d90b0bb05bed1b5051bed837c61a3577e0533c"
+      },
+      {
+        "date": "2026-01-21T05:01:08Z",
+        "sha": "a5ecf6ae8fc46da84ed906ad9fbfb5a1a53742ef"
+      },
+      {
+        "date": "2026-01-20T22:03:37Z",
+        "sha": "0faa099cbaf83c037d4443c4f01e7837b7676746"
+      },
+      {
+        "date": "2026-01-15T21:28:50Z",
+        "sha": "59012649c6680098f87e728c53eb6d18dc8642e8"
+      },
+      {
+        "date": "2026-01-15T21:03:34Z",
+        "sha": "8e1f9953244b53b3f001c1280130c702ed656b03"
+      },
+      {
+        "date": "2026-01-13T21:21:06Z",
+        "sha": "2beaee40ef447a4ce4ba9d2296e7cac4c29a968f"
+      },
+      {
+        "date": "2026-01-13T01:38:05Z",
+        "sha": "b3ede5d87a96db5527e801d18ddbae3eea821ea8"
+      },
+      {
+        "date": "2026-01-12T20:18:12Z",
+        "sha": "0d7f3fd2cca9f790385658c0d132162ee0f9b7e0"
+      },
+      {
+        "date": "2026-01-09T20:18:10Z",
+        "sha": "d9a5304fa31f3082987eb89df0f5ec4427e851ad"
+      },
+      {
+        "date": "2026-01-08T21:24:04Z",
+        "sha": "7fe40d351b0e52611c3bce54b79f7d51e9f830ba"
+      },
+      {
+        "date": "2026-01-08T21:23:39Z",
+        "sha": "c25ef6c063b6be3632ff0c2059be7cef61d49016"
+      },
+      {
+        "date": "2026-01-03T13:12:32Z",
+        "sha": "294f2364458af0c891f1273a9cc2a3571e0b8516"
+      },
+      {
+        "date": "2026-01-03T12:58:39Z",
+        "sha": "0254f11cf71b5f75f49b0a8b3609f589eeda672d"
+      },
+      {
+        "date": "2026-01-03T12:55:45Z",
+        "sha": "6eb471cb8fc67f4f8ec4653b55835da8af6181ae"
+      },
+      {
+        "date": "2026-01-01T18:39:34Z",
+        "sha": "055f026001fa4afcaad2a2234060aa804ccaf9c1"
+      },
+      {
+        "date": "2025-12-31T09:37:37Z",
+        "sha": "080bc2213a152a8d69584c42842e6291327cd6f2"
+      },
+      {
+        "date": "2025-12-31T00:04:04Z",
+        "sha": "77afccbe47b72d7e2f127ed5d1f754fcc47c366e"
+      },
+      {
+        "date": "2025-12-30T23:02:47Z",
+        "sha": "60b149b1dde7706ec9d034fee9d67a2955f60c11"
+      },
+      {
+        "date": "2025-12-16T23:40:27Z",
+        "sha": "629158ce2c75a82a3171c0590b95b076db237e1c"
+      },
+      {
+        "date": "2025-12-16T22:51:20Z",
+        "sha": "5d32428787d3b18bd437cb08ee905c2c1ed936f5"
+      },
+      {
+        "date": "2025-12-16T19:36:46Z",
+        "sha": "76a9caa299c9871d7fc23cc8fe6e8c14f26c3dee"
+      },
+      {
+        "date": "2025-12-16T00:44:41Z",
+        "sha": "754bfbb871f5355d12cc369d9fc94266ca0161d3"
+      },
+      {
+        "date": "2025-12-15T22:01:53Z",
+        "sha": "522794caff41f6603e0719ce0bc181fc525594f6"
+      },
+      {
+        "date": "2025-12-12T21:41:40Z",
+        "sha": "aa47713c8139f3791c042cf1034e483e6e181668"
+      },
+      {
+        "date": "2025-12-12T19:23:42Z",
+        "sha": "e1cfb1592005ce9d0005b72b0e61e76840af4c02"
+      },
+      {
+        "date": "2025-12-12T19:14:46Z",
+        "sha": "ea78dab25b0a09eeea08c50f6a5110a928b5c685"
+      },
+      {
+        "date": "2025-12-12T19:14:08Z",
+        "sha": "f3b5c7b6a7aa3e2cf8a4f280b39b1ccd67eb3592"
+      },
+      {
+        "date": "2025-12-11T00:09:11Z",
+        "sha": "e3cfc7b5389c673b3f94ffe83d3cc2206dc1df17"
+      },
+      {
+        "date": "2025-12-09T05:03:14Z",
+        "sha": "e067c407c94d62ee9d9668ea0e25b487cca39b34"
+      },
+      {
+        "date": "2025-12-08T21:13:50Z",
+        "sha": "3f273aef3432bc86f9de15d9ab83dad336677aa6"
+      },
+      {
+        "date": "2025-12-08T20:50:46Z",
+        "sha": "ce09863802ab522b542cc4c5321b192e20c3863b"
+      }
+    ],
+    "contributors": [
+      {
+        "contributions": 444,
+        "login": "vosen",
+        "type": "User"
+      },
+      {
+        "contributions": 99,
+        "login": "zluda-violet",
+        "type": "User"
+      },
+      {
+        "contributions": 5,
+        "login": "JoelleJS",
+        "type": "User"
+      },
+      {
+        "contributions": 5,
+        "login": "hemangjoshi37a",
+        "type": "User"
+      },
+      {
+        "contributions": 4,
+        "login": "AmosKito1",
+        "type": "User"
+      },
+      {
+        "contributions": 4,
+        "login": "aiwhskruht",
+        "type": "User"
+      },
+      {
+        "contributions": 3,
+        "login": "brlin-tw",
+        "type": "User"
+      },
+      {
+        "contributions": 3,
+        "login": "kevmo314",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "0xDELUXA",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "Feriixu",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "Knogle",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "Rayyan98",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "maoyouaa",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "nilsmartel",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "ritschwumm",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "stevefan1999-personal",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "take-cheeze",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "trueNAHO",
+        "type": "User"
+      }
+    ],
+    "languages": {
+      "C": 117255,
+      "C#": 1120,
+      "C++": 84327,
+      "Dockerfile": 2553,
+      "LLVM": 579118,
+      "Python": 5418,
+      "Rust": 12743908
+    },
+    "releases": [
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-10-03T19:51:36Z",
+        "tag_name": "v6-preview.2"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-10-03T20:12:02Z",
+        "tag_name": "v6-preview.3"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-10-06T18:09:45Z",
+        "tag_name": "v6-preview.4"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-10-06T20:42:48Z",
+        "tag_name": "v6-preview.5"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-10-06T23:37:41Z",
+        "tag_name": "v6-preview.6"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-10-07T02:56:47Z",
+        "tag_name": "v6-preview.7"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-10-22T22:44:54Z",
+        "tag_name": "v6-preview.8"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-10-24T21:00:46Z",
+        "tag_name": "v6-preview.9"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-10-31T02:45:59Z",
+        "tag_name": "v6-preview.10"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-10-31T19:11:50Z",
+        "tag_name": "v6-preview.11"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-10T08:02:36Z",
+        "tag_name": "v6-preview.12"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-16T04:58:14Z",
+        "tag_name": "v6-preview.13"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-17T20:52:56Z",
+        "tag_name": "v6-preview.14"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-18T19:51:01Z",
+        "tag_name": "v6-preview.15"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-19T01:25:22Z",
+        "tag_name": "v6-preview.16"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-19T01:38:54Z",
+        "tag_name": "v6-preview.17"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-19T03:16:50Z",
+        "tag_name": "v6-preview.18"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-19T03:38:01Z",
+        "tag_name": "v6-preview.19"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-19T05:16:54Z",
+        "tag_name": "v6-preview.20"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-19T23:15:29Z",
+        "tag_name": "v6-preview.21"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-20T01:02:33Z",
+        "tag_name": "v6-preview.22"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-21T17:55:15Z",
+        "tag_name": "v6-preview.23"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-24T18:48:46Z",
+        "tag_name": "v6-preview.24"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-11-25T17:51:20Z",
+        "tag_name": "v6-preview.25"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-08T21:07:05Z",
+        "tag_name": "v6-preview.26"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-08T21:30:22Z",
+        "tag_name": "v6-preview.27"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-09T05:21:33Z",
+        "tag_name": "v6-preview.28"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-11T00:25:08Z",
+        "tag_name": "v6-preview.29"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-12T19:37:08Z",
+        "tag_name": "v6-preview.30"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-12T19:38:19Z",
+        "tag_name": "v6-preview.31"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-12T19:47:22Z",
+        "tag_name": "v6-preview.32"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-12T22:24:39Z",
+        "tag_name": "v6-preview.33"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-15T22:17:33Z",
+        "tag_name": "v6-preview.34"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-16T01:01:18Z",
+        "tag_name": "v6-preview.35"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-16T19:53:16Z",
+        "tag_name": "v6-preview.36"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-16T23:06:45Z",
+        "tag_name": "v6-preview.37"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-16T23:57:11Z",
+        "tag_name": "v6-preview.38"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-31T00:01:26Z",
+        "tag_name": "v6-preview.39"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-31T00:21:00Z",
+        "tag_name": "v6-preview.40"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2025-12-31T09:52:41Z",
+        "tag_name": "v6-preview.41"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-01T18:54:47Z",
+        "tag_name": "v6-preview.42"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-03T13:12:18Z",
+        "tag_name": "v6-preview.43"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-03T13:14:10Z",
+        "tag_name": "v6-preview.44"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-03T13:29:09Z",
+        "tag_name": "v6-preview.45"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-08T21:40:10Z",
+        "tag_name": "v6-preview.47"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-08T21:41:54Z",
+        "tag_name": "v6-preview.46"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-09T20:34:18Z",
+        "tag_name": "v6-preview.48"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-12T20:34:39Z",
+        "tag_name": "v6-preview.49"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-13T01:53:42Z",
+        "tag_name": "v6-preview.50"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-13T22:17:51Z",
+        "tag_name": "v6-preview.51"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-15T21:19:26Z",
+        "tag_name": "v6-preview.52"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-15T21:43:43Z",
+        "tag_name": "v6-preview.53"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-20T22:18:58Z",
+        "tag_name": "v6-preview.54"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-01-21T05:23:20Z",
+        "tag_name": "v6-preview.55"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-02-16T22:00:36Z",
+        "tag_name": "v6-preview.56"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-02-17T05:28:54Z",
+        "tag_name": "v6-preview.57"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-02-18T06:08:41Z",
+        "tag_name": "v6-preview.58"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-02-21T04:23:21Z",
+        "tag_name": "v6-preview.59"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-03-02T18:33:18Z",
+        "tag_name": "v6-preview.60"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-03-03T06:26:58Z",
+        "tag_name": "v6-preview.61"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-03-14T06:42:42Z",
+        "tag_name": "v6-preview.62"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-03-21T02:28:23Z",
+        "tag_name": "v6-preview.63"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-04-11T19:44:13Z",
+        "tag_name": "v6-preview.64"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-04-19T05:55:36Z",
+        "tag_name": "v6-preview.65"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-04-26T19:40:37Z",
+        "tag_name": "v6-preview.66"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-05-03T05:02:05Z",
+        "tag_name": "v6-preview.67"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-05-04T05:58:31Z",
+        "tag_name": "v6-preview.68"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-05-04T16:48:07Z",
+        "tag_name": "v6-preview.69"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-05-10T21:46:14Z",
+        "tag_name": "v6-preview.70"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-05-13T03:11:30Z",
+        "tag_name": "v6-preview.71"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-05-23T05:22:21Z",
+        "tag_name": "v6-preview.72"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-05-25T02:46:34Z",
+        "tag_name": "v6-preview.73"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-05-27T17:39:43Z",
+        "tag_name": "v6-preview.74"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-05-28T04:22:44Z",
+        "tag_name": "v6-preview.75"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-05-31T21:34:47Z",
+        "tag_name": "v6-preview.76"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-06-08T17:30:08Z",
+        "tag_name": "v6-preview.77"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-06-22T07:29:13Z",
+        "tag_name": "v6-preview.78"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-06-26T18:17:38Z",
+        "tag_name": "v6-preview.79"
+      },
+      {
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2026-06-29T08:45:19Z",
+        "tag_name": "v6"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-07-01T18:45:55Z",
+        "tag_name": "v7-preview.1"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-07-08T05:41:15Z",
+        "tag_name": "v7-preview.2"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-07-09T04:22:51Z",
+        "tag_name": "v7-preview.3"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-08-04T18:56:47Z",
+        "tag_name": "v7-preview.4"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-08-05T08:23:23Z",
+        "tag_name": "v7-preview.5"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-08-09T06:09:38Z",
+        "tag_name": "v7-preview.6"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-08-14T06:39:04Z",
+        "tag_name": "v7-preview.7"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-08-16T03:08:36Z",
+        "tag_name": "v7-preview.8"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-08-20T04:03:23Z",
+        "tag_name": "v7-preview.9"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-08-26T06:01:12Z",
+        "tag_name": "v7-preview.10"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-09-22T03:24:40Z",
+        "tag_name": "v7-preview.11"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-10-02T03:51:54Z",
+        "tag_name": "v7-preview.12"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-10-02T07:10:31Z",
+        "tag_name": "v7-preview.13"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-10-04T19:27:38Z",
+        "tag_name": "v7-preview.14"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-10-08T06:39:58Z",
+        "tag_name": "v7-preview.15"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-10-19T01:36:45Z",
+        "tag_name": "v7-preview.16"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-10-20T04:28:05Z",
+        "tag_name": "v7-preview.17"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-10-20T06:17:02Z",
+        "tag_name": "v7-preview.18"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-10-26T08:14:02Z",
+        "tag_name": "v7-preview.19"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-11-03T10:03:11Z",
+        "tag_name": "v7-preview.20"
+      },
+      {
+        "draft": false,
+        "prerelease": true,
+        "published_at": "2026-11-11T23:14:32Z",
+        "tag_name": "v7-preview.21"
+      }
+    ],
+    "repo": {
+      "archived": false,
+      "created_at": "2020-01-05T18:26:03Z",
+      "default_branch": "master",
+      "description": "CUDA on non-NVIDIA GPUs",
+      "forks": 985,
+      "has_issues": true,
+      "homepage": "https://vosen.github.io/ZLUDA/",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "open_issues": 166,
+      "owner_login": "vosen",
+      "owner_type": "User",
+      "pushed_at": "2026-12-01T02:22:55Z",
+      "size_kb": 13675,
+      "stars": 15258,
+      "topics": [
+        "cuda",
+        "rust"
+      ],
+      "watchers": 148
+    },
+    "tree": {
+      "entries": [
+        {
+          "path": ".cargo",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": ".cargo/config.toml",
+          "size": 124,
+          "type": "blob"
+        },
+        {
+          "path": ".devcontainer",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": ".devcontainer/Dockerfile",
+          "size": 2553,
+          "type": "blob"
+        },
+        {
+          "path": ".devcontainer/devcontainer.json",
+          "size": 843,
+          "type": "blob"
+        },
+        {
+          "path": ".git-blame-ignore-revs",
+          "size": 41,
+          "type": "blob"
+        },
+        {
+          "path": ".gitattributes",
+          "size": 108,
+          "type": "blob"
+        },
+        {
+          "path": ".github",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/config.yml",
+          "size": 27,
+          "type": "blob"
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/zluda_dump.yml",
+          "size": 2571,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": ".github/workflows/move_tests.sh",
+          "size": 348,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/nightly_tests.yml",
+          "size": 1767,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/pr_master.yml",
+          "size": 5448,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/push_master.yml",
+          "size": 6918,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/rocm_setup_build.sh",
+          "size": 1069,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/rocm_setup_run.sh",
+          "size": 1607,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/trigger_nightly_tests.yml",
+          "size": 801,
+          "type": "blob"
+        },
+        {
+          "path": ".gitignore",
+          "size": 101,
+          "type": "blob"
+        },
+        {
+          "path": ".gitmodules",
+          "size": 240,
+          "type": "blob"
+        },
+        {
+          "path": ".rustfmt.toml",
+          "size": 23,
+          "type": "blob"
+        },
+        {
+          "path": "Cargo.lock",
+          "size": 127710,
+          "type": "blob"
+        },
+        {
+          "path": "Cargo.toml",
+          "size": 1665,
+          "type": "blob"
+        },
+        {
+          "path": "LICENSE-APACHE",
+          "size": 9723,
+          "type": "blob"
+        },
+        {
+          "path": "LICENSE-MIT",
+          "size": 1023,
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "size": 718,
+          "type": "blob"
+        },
+        {
+          "path": "compiler",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "compiler/Cargo.toml",
+          "size": 522,
+          "type": "blob"
+        },
+        {
+          "path": "compiler/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "compiler/src/error.rs",
+          "size": 1805,
+          "type": "blob"
+        },
+        {
+          "path": "compiler/src/main.rs",
+          "size": 19495,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_check",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "cuda_check/Cargo.toml",
+          "size": 577,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_check/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "cuda_check/src/main.rs",
+          "size": 107,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_check/src/win.rs",
+          "size": 10786,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_macros",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "cuda_macros/.rustfmt.toml",
+          "size": 30,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_macros/Cargo.toml",
+          "size": 283,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_macros/build",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "cuda_macros/build/wrapper.h",
+          "size": 169,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_macros/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "cuda_macros/src/cublas.rs",
+          "size": 245364,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_macros/src/cublaslt.rs",
+          "size": 30240,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_macros/src/cublaslt_internal.rs",
+          "size": 68573,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_macros/src/cuda.rs",
+          "size": 986032,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_macros/src/cudnn8.rs",
+          "size": 118378,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_macros/src/cudnn9.rs",
+          "size": 94345,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_macros/src/cufft.rs",
+          "size": 15917,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_macros/src/cusparse.rs",
+          "size": 238716,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_macros/src/lib.rs",
+          "size": 16318,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_macros/src/nvml.rs",
+          "size": 517441,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_types",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "cuda_types/.rustfmt.toml",
+          "size": 30,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_types/Cargo.toml",
+          "size": 558,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_types/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "cuda_types/src/cublas.rs",
+          "size": 14296,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_types/src/cublaslt.rs",
+          "size": 162732,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_types/src/cuda.rs",
+          "size": 390356,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_types/src/cudnn.rs",
+          "size": 48985,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_types/src/cudnn8.rs",
+          "size": 25888,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_types/src/cudnn9.rs",
+          "size": 97036,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_types/src/cufft.rs",
+          "size": 17592,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_types/src/cusparse.rs",
+          "size": 21285,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_types/src/dark_api.rs",
+          "size": 2761,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_types/src/lib.rs",
+          "size": 178,
+          "type": "blob"
+        },
+        {
+          "path": "cuda_types/src/nvml.rs",
+          "size": 237063,
+          "type": "blob"
+        },
+        {
+          "path": "dark_api",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "dark_api/Cargo.toml",
+          "size": 391,
+          "type": "blob"
+        },
+        {
+          "path": "dark_api/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "dark_api/src/fatbin.rs",
+          "size": 10822,
+          "type": "blob"
+        },
+        {
+          "path": "dark_api/src/lib.rs",
+          "size": 28273,
+          "type": "blob"
+        },
+        {
+          "path": "detours-sys",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "detours-sys/Cargo.toml",
+          "size": 801,
+          "type": "blob"
+        },
+        {
+          "path": "detours-sys/LICENSE-APACHE",
+          "size": 11358,
+          "type": "blob"
+        },
+        {
+          "path": "detours-sys/LICENSE-MIT",
+          "size": 1045,
+          "type": "blob"
+        },
+        {
+          "path": "detours-sys/README.md",
+          "size": 1083,
+          "type": "blob"
+        },
+        {
+          "path": "detours-sys/build",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "detours-sys/build.rs",
+          "size": 1346,
+          "type": "blob"
+        },
+        {
+          "path": "detours-sys/build/wrapper.h",
+          "size": 42,
+          "type": "blob"
+        },
+        {
+          "path": "detours-sys/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "detours-sys/src/bundled_bindings.rs",
+          "size": 31903,
+          "type": "blob"
+        },
+        {
+          "path": "detours-sys/src/lib.rs",
+          "size": 2348,
+          "type": "blob"
+        },
+        {
+          "path": "docs",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "docs/.gitignore",
+          "size": 5,
+          "type": "blob"
+        },
+        {
+          "path": "docs/.readthedocs.yaml",
+          "size": 237,
+          "type": "blob"
+        },
+        {
+          "path": "docs/book.toml",
+          "size": 79,
+          "type": "blob"
+        },
+        {
+          "path": "docs/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "docs/src/SUMMARY.md",
+          "size": 370,
+          "type": "blob"
+        },
+        {
+          "path": "docs/src/building.md",
+          "size": 614,
+          "type": "blob"
+        },
+        {
+          "path": "docs/src/faq.md",
+          "size": 4285,
+          "type": "blob"
+        },
+        {
+          "path": "docs/src/hip_sdk.md",
+          "size": 3187,
+          "type": "blob"
+        },
+        {
+          "path": "docs/src/llama_cpp.md",
+          "size": 472,
+          "type": "blob"
+        },
+        {
+          "path": "docs/src/physx32.md",
+          "size": 2887,
+          "type": "blob"
+        },
+        {
+          "path": "docs/src/precompiling.md",
+          "size": 738,
+          "type": "blob"
+        },
+        {
+          "path": "docs/src/quick_start.md",
+          "size": 1940,
+          "type": "blob"
+        },
+        {
+          "path": "docs/src/steam.jpg",
+          "size": 55347,
+          "type": "blob"
+        },
+        {
+          "path": "docs/src/steam_trace.jpg",
+          "size": 55567,
+          "type": "blob"
+        },
+        {
+          "path": "docs/src/troubleshooting.md",
+          "size": 8616,
+          "type": "blob"
+        },
+        {
+          "path": "ext",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/HiGHS",
+          "size": 0,
+          "type": "commit"
+        },
+        {
+          "path": "ext/detours",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/.github",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/.github/ISSUE_TEMPLATE",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/.github/ISSUE_TEMPLATE/bug-report.md",
+          "size": 1990,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/.github/ISSUE_TEMPLATE/question.md",
+          "size": 1382,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/.github/PULL_REQUEST_TEMPLATE",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/.github/PULL_REQUEST_TEMPLATE/pull_request_template.md",
+          "size": 493,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/.github/codeql",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/.github/codeql/codeql-config.yml",
+          "size": 108,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/.github/workflows",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/.github/workflows/main.yml",
+          "size": 2466,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/.gitignore",
+          "size": 424,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/CREDITS.TXT",
+          "size": 4987,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/LICENSE.md",
+          "size": 1099,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/Makefile",
+          "size": 2065,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/README.md",
+          "size": 3177,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/Makefile",
+          "size": 9833,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/README.TXT",
+          "size": 2614,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/comeasy",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/comeasy/Makefile",
+          "size": 3913,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/comeasy/comeasy.cpp",
+          "size": 1450,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/comeasy/wrotei.cpp",
+          "size": 5104,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/comeasy/wrotei.rc",
+          "size": 560,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/commem",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/commem/Makefile",
+          "size": 1198,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/commem/commem.cpp",
+          "size": 3243,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/common.mak",
+          "size": 2015,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/cping",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/cping/Makefile",
+          "size": 3424,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/cping/ReadMe.Txt",
+          "size": 1524,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/cping/cping.cpp",
+          "size": 65027,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/cping/cping.dat",
+          "size": 0,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/cping/iping.idl",
+          "size": 681,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/disas",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/disas/Makefile",
+          "size": 2081,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/disas/arm.asm",
+          "size": 6759,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/disas/disas.cpp",
+          "size": 20476,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/disas/ia64.asm",
+          "size": 28061,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/disas/unk.cpp",
+          "size": 309,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/disas/x64.asm",
+          "size": 16917,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/disas/x86.cpp",
+          "size": 5082,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dtest",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/dtest/Makefile",
+          "size": 3003,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dtest/NORMAL_IA64.TXT",
+          "size": 5329,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dtest/NORMAL_X64.TXT",
+          "size": 5328,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dtest/NORMAL_X86.TXT",
+          "size": 5328,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dtest/dtarge.cpp",
+          "size": 11010,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dtest/dtarge.h",
+          "size": 3486,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dtest/dtarge.rc",
+          "size": 556,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dtest/dtest.cpp",
+          "size": 26200,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dumpe",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/dumpe/Makefile",
+          "size": 1329,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dumpe/dumpe.cpp",
+          "size": 3294,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dumpi",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/dumpi/Makefile",
+          "size": 1204,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dumpi/dumpi.cpp",
+          "size": 7575,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dynamic_alloc",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/dynamic_alloc/Makefile",
+          "size": 1814,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dynamic_alloc/main.cpp",
+          "size": 5738,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dynamic_alloc/x64.asm",
+          "size": 403,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/dynamic_alloc/x86.asm",
+          "size": 433,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/echo",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/echo/Makefile",
+          "size": 3259,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/echo/echofx.cpp",
+          "size": 1538,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/echo/echofx.rc",
+          "size": 569,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/echo/echonul.cpp",
+          "size": 187,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/echo/main.cpp",
+          "size": 459,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/einst",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/einst/Makefile",
+          "size": 4813,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/einst/edll1x.cpp",
+          "size": 1312,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/einst/edll2x.cpp",
+          "size": 1323,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/einst/edll3x.cpp",
+          "size": 1910,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/einst/einst.cpp",
+          "size": 2375,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/excep",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/excep/Makefile",
+          "size": 1242,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/excep/excep.cpp",
+          "size": 3824,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/excep/firstexc.cpp",
+          "size": 6642,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/excep/firstexc.h",
+          "size": 609,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/findfunc",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/findfunc/Makefile",
+          "size": 6218,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/findfunc/extend.cpp",
+          "size": 5015,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/findfunc/extend.rc",
+          "size": 577,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/findfunc/findfunc.cpp",
+          "size": 955,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/findfunc/symtest.cpp",
+          "size": 13459,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/findfunc/target.cpp",
+          "size": 1044,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/findfunc/target.h",
+          "size": 375,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/findfunc/target.rc",
+          "size": 556,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/impmunge",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/impmunge/Makefile",
+          "size": 1709,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/impmunge/impmunge.cpp",
+          "size": 13492,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/member",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/member/Makefile",
+          "size": 1176,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/member/member.cpp",
+          "size": 3777,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/opengl",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/opengl/Makefile",
+          "size": 3710,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/opengl/ogldet.cpp",
+          "size": 2053,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/opengl/ogldet.rc",
+          "size": 564,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/opengl/testogl.cpp",
+          "size": 470,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/region",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/region/Makefile",
+          "size": 1176,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/region/region.cpp",
+          "size": 2926,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/setdll",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/setdll/Makefile",
+          "size": 1916,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/setdll/setdll.cpp",
+          "size": 9684,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/simple",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/simple/Makefile",
+          "size": 3885,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/simple/simple.cpp",
+          "size": 2322,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/simple/simple.rc",
+          "size": 556,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/simple/sleep5.cpp",
+          "size": 643,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/slept",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/slept/Makefile",
+          "size": 7026,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/slept/NORMAL_IA64.TXT",
+          "size": 8721,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/slept/NORMAL_X64.TXT",
+          "size": 8248,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/slept/NORMAL_X86.TXT",
+          "size": 6930,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/slept/dslept.cpp",
+          "size": 3992,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/slept/dslept.rc",
+          "size": 570,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/slept/sleepbed.cpp",
+          "size": 2803,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/slept/sleepnew.cpp",
+          "size": 2366,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/slept/sleepold.cpp",
+          "size": 1767,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/slept/slept.cpp",
+          "size": 3330,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/slept/slept.h",
+          "size": 572,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/slept/slept.rc",
+          "size": 559,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/slept/verify.cpp",
+          "size": 1919,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/syelog",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/syelog/Makefile",
+          "size": 2990,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/syelog/sltest.cpp",
+          "size": 4408,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/syelog/sltestp.cpp",
+          "size": 3357,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/syelog/syelog.cpp",
+          "size": 29209,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/syelog/syelog.h",
+          "size": 3534,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/syelog/syelogd.cpp",
+          "size": 17253,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/talloc",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/talloc/Makefile",
+          "size": 12487,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/talloc/NORMAL_IA64.TXT",
+          "size": 3549,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/talloc/NORMAL_X64.TXT",
+          "size": 3353,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/talloc/talloc.cpp",
+          "size": 16295,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/talloc/tdll1x.cpp",
+          "size": 525,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/talloc/tdll2x.cpp",
+          "size": 525,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/talloc/tdll3x.cpp",
+          "size": 525,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/talloc/tdll4x.cpp",
+          "size": 525,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/talloc/tdll5x.cpp",
+          "size": 525,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/talloc/tdll6x.cpp",
+          "size": 525,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/talloc/tdll7x.cpp",
+          "size": 525,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/talloc/tdll8x.cpp",
+          "size": 525,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/talloc/tdll9x.cpp",
+          "size": 525,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/traceapi",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/traceapi/Makefile",
+          "size": 5555,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/traceapi/_win32.cpp",
+          "size": 1057533,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/traceapi/testapi.cpp",
+          "size": 2017,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/traceapi/trcapi.cpp",
+          "size": 14280,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/traceapi/trcapi.rc",
+          "size": 569,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracebld",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/tracebld/Makefile",
+          "size": 4893,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracebld/tracebld.cpp",
+          "size": 17992,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracebld/tracebld.h",
+          "size": 1654,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracebld/trcbld.cpp",
+          "size": 132100,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracebld/trcbld.rc",
+          "size": 565,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracelnk",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/tracelnk/Makefile",
+          "size": 3322,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracelnk/trclnk.cpp",
+          "size": 18910,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracelnk/trclnk.rc",
+          "size": 573,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracemem",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/tracemem/Makefile",
+          "size": 2483,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracemem/trcmem.cpp",
+          "size": 15235,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracemem/trcmem.rc",
+          "size": 564,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracereg",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/tracereg/Makefile",
+          "size": 2505,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracereg/trcreg.cpp",
+          "size": 47236,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracereg/trcreg.rc",
+          "size": 566,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/traceser",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/traceser/Makefile",
+          "size": 2496,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/traceser/trcser.cpp",
+          "size": 32826,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/traceser/trcser.rc",
+          "size": 564,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracessl",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/tracessl/Makefile",
+          "size": 2991,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracessl/trcssl.cpp",
+          "size": 53855,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracessl/trcssl.rc",
+          "size": 561,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracetcp",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/tracetcp/Makefile",
+          "size": 3147,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracetcp/trctcp.cpp",
+          "size": 57536,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tracetcp/trctcp.rc",
+          "size": 561,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tryman",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/tryman/Makefile",
+          "size": 8767,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tryman/managed.cs",
+          "size": 1484,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tryman/size.cpp",
+          "size": 2641,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tryman/tryman.cpp",
+          "size": 524,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tryman/tstman.cpp",
+          "size": 11590,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/tryman/tstman.rc",
+          "size": 566,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/withdll",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/samples/withdll/Makefile",
+          "size": 1678,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/samples/withdll/withdll.cpp",
+          "size": 16086,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/src/Makefile",
+          "size": 3280,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src/creatwth.cpp",
+          "size": 58675,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src/detours.cpp",
+          "size": 86474,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src/detours.h",
+          "size": 39121,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src/detver.h",
+          "size": 721,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src/disasm.cpp",
+          "size": 165013,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src/disolarm.cpp",
+          "size": 58,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src/disolarm64.cpp",
+          "size": 60,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src/disolia64.cpp",
+          "size": 59,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src/disolx64.cpp",
+          "size": 58,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src/disolx86.cpp",
+          "size": 58,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src/image.cpp",
+          "size": 66072,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src/modules.cpp",
+          "size": 31931,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/src/uimports.cpp",
+          "size": 10496,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/system.mak",
+          "size": 4979,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/tests",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/tests/Makefile",
+          "size": 1775,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/tests/catch.hpp",
+          "size": 650013,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/tests/corruptor.cpp",
+          "size": 1831,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/tests/corruptor.h",
+          "size": 1107,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/tests/main.cpp",
+          "size": 297,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/tests/test_image_api.cpp",
+          "size": 625,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/tests/test_module_api.cpp",
+          "size": 4395,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/vc",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/detours/vc/Detours.sln",
+          "size": 2286,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/vc/Detours.vcxproj",
+          "size": 28292,
+          "type": "blob"
+        },
+        {
+          "path": "ext/detours/vc/Detours.vcxproj.filters",
+          "size": 22166,
+          "type": "blob"
+        },
+        {
+          "path": "ext/highs-sys",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/highs-sys/Cargo.toml",
+          "size": 717,
+          "type": "blob"
+        },
+        {
+          "path": "ext/highs-sys/README.md",
+          "size": 6992,
+          "type": "blob"
+        },
+        {
+          "path": "ext/highs-sys/build.rs",
+          "size": 4648,
+          "type": "blob"
+        },
+        {
+          "path": "ext/highs-sys/install-dependencies.sh",
+          "size": 255,
+          "type": "blob"
+        },
+        {
+          "path": "ext/highs-sys/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/highs-sys/src/c_bindings.rs",
+          "size": 114772,
+          "type": "blob"
+        },
+        {
+          "path": "ext/highs-sys/src/lib.rs",
+          "size": 1439,
+          "type": "blob"
+        },
+        {
+          "path": "ext/highs-sys/tests",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/highs-sys/tests/test_highs_call.rs",
+          "size": 3805,
+          "type": "blob"
+        },
+        {
+          "path": "ext/highs-sys/tests/test_highs_functions.rs",
+          "size": 4166,
+          "type": "blob"
+        },
+        {
+          "path": "ext/highs-sys/wrapper.h",
+          "size": 36,
+          "type": "blob"
+        },
+        {
+          "path": "ext/hip_runtime-sys",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/hip_runtime-sys/.rustfmt.toml",
+          "size": 30,
+          "type": "blob"
+        },
+        {
+          "path": "ext/hip_runtime-sys/Cargo.toml",
+          "size": 139,
+          "type": "blob"
+        },
+        {
+          "path": "ext/hip_runtime-sys/build.rs",
+          "size": 248,
+          "type": "blob"
+        },
+        {
+          "path": "ext/hip_runtime-sys/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/hip_runtime-sys/src/lib.rs",
+          "size": 549651,
+          "type": "blob"
+        },
+        {
+          "path": "ext/hipblaslt-sys",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/hipblaslt-sys/.rustfmt.toml",
+          "size": 30,
+          "type": "blob"
+        },
+        {
+          "path": "ext/hipblaslt-sys/Cargo.toml",
+          "size": 203,
+          "type": "blob"
+        },
+        {
+          "path": "ext/hipblaslt-sys/build.rs",
+          "size": 229,
+          "type": "blob"
+        },
+        {
+          "path": "ext/hipblaslt-sys/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/hipblaslt-sys/src/lib.rs",
+          "size": 59547,
+          "type": "blob"
+        },
+        {
+          "path": "ext/hipfft-sys",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/hipfft-sys/.rustfmt.toml",
+          "size": 30,
+          "type": "blob"
+        },
+        {
+          "path": "ext/hipfft-sys/Cargo.toml",
+          "size": 183,
+          "type": "blob"
+        },
+        {
+          "path": "ext/hipfft-sys/build.rs",
+          "size": 226,
+          "type": "blob"
+        },
+        {
+          "path": "ext/hipfft-sys/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/hipfft-sys/src/lib.rs",
+          "size": 28644,
+          "type": "blob"
+        },
+        {
+          "path": "ext/llvm-project",
+          "size": 0,
+          "type": "commit"
+        },
+        {
+          "path": "ext/miopen-sys",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/miopen-sys/.rustfmt.toml",
+          "size": 30,
+          "type": "blob"
+        },
+        {
+          "path": "ext/miopen-sys/Cargo.toml",
+          "size": 157,
+          "type": "blob"
+        },
+        {
+          "path": "ext/miopen-sys/build.rs",
+          "size": 226,
+          "type": "blob"
+        },
+        {
+          "path": "ext/miopen-sys/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/miopen-sys/src/lib.rs",
+          "size": 448043,
+          "type": "blob"
+        },
+        {
+          "path": "ext/rocblas-sys",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/rocblas-sys/.rustfmt.toml",
+          "size": 30,
+          "type": "blob"
+        },
+        {
+          "path": "ext/rocblas-sys/Cargo.toml",
+          "size": 201,
+          "type": "blob"
+        },
+        {
+          "path": "ext/rocblas-sys/build.rs",
+          "size": 227,
+          "type": "blob"
+        },
+        {
+          "path": "ext/rocblas-sys/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/rocblas-sys/src/lib.rs",
+          "size": 879805,
+          "type": "blob"
+        },
+        {
+          "path": "ext/rocm_smi-sys",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/rocm_smi-sys/.rustfmt.toml",
+          "size": 30,
+          "type": "blob"
+        },
+        {
+          "path": "ext/rocm_smi-sys/Cargo.toml",
+          "size": 119,
+          "type": "blob"
+        },
+        {
+          "path": "ext/rocm_smi-sys/build.rs",
+          "size": 192,
+          "type": "blob"
+        },
+        {
+          "path": "ext/rocm_smi-sys/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/rocm_smi-sys/src/lib.rs",
+          "size": 192111,
+          "type": "blob"
+        },
+        {
+          "path": "ext/rocsparse-sys",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/rocsparse-sys/.rustfmt.toml",
+          "size": 30,
+          "type": "blob"
+        },
+        {
+          "path": "ext/rocsparse-sys/Cargo.toml",
+          "size": 205,
+          "type": "blob"
+        },
+        {
+          "path": "ext/rocsparse-sys/build.rs",
+          "size": 229,
+          "type": "blob"
+        },
+        {
+          "path": "ext/rocsparse-sys/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ext/rocsparse-sys/src/lib.rs",
+          "size": 1093801,
+          "type": "blob"
+        },
+        {
+          "path": "format",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "format/.rustfmt.toml",
+          "size": 30,
+          "type": "blob"
+        },
+        {
+          "path": "format/Cargo.toml",
+          "size": 131,
+          "type": "blob"
+        },
+        {
+          "path": "format/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "format/src/dark_api.rs",
+          "size": 1385,
+          "type": "blob"
+        },
+        {
+          "path": "format/src/dnn8.rs",
+          "size": 374,
+          "type": "blob"
+        },
+        {
+          "path": "format/src/dnn9.rs",
+          "size": 17451,
+          "type": "blob"
+        },
+        {
+          "path": "format/src/format_generated.rs",
+          "size": 1066017,
+          "type": "blob"
+        },
+        {
+          "path": "format/src/format_generated_blas.rs",
+          "size": 1295088,
+          "type": "blob"
+        },
+        {
+          "path": "format/src/format_generated_blaslt.rs",
+          "size": 234018,
+          "type": "blob"
+        },
+        {
+          "path": "format/src/format_generated_blaslt_internal.rs",
+          "size": 366149,
+          "type": "blob"
+        },
+        {
+          "path": "format/src/format_generated_dnn8.rs",
+          "size": 561597,
+          "type": "blob"
+        },
+        {
+          "path": "format/src/format_generated_dnn9.rs",
+          "size": 642327,
+          "type": "blob"
+        },
+        {
+          "path": "format/src/format_generated_fft.rs",
+          "size": 98100,
+          "type": "blob"
+        },
+        {
+          "path": "format/src/format_generated_nvml.rs",
+          "size": 597513,
+          "type": "blob"
+        },
+        {
+          "path": "format/src/format_generated_sparse.rs",
+          "size": 1196357,
+          "type": "blob"
+        },
+        {
+          "path": "format/src/lib.rs",
+          "size": 59521,
+          "type": "blob"
+        },
+        {
+          "path": "geekbench.svg",
+          "size": 294116,
+          "type": "blob"
+        },
+        {
+          "path": "kernel_metadata",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "kernel_metadata/Cargo.toml",
+          "size": 238,
+          "type": "blob"
+        },
+        {
+          "path": "kernel_metadata/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "kernel_metadata/src/lib.rs",
+          "size": 5073,
+          "type": "blob"
+        },
+        {
+          "path": "llvm_zluda",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "llvm_zluda/Cargo.toml",
+          "size": 394,
+          "type": "blob"
+        },
+        {
+          "path": "llvm_zluda/build.rs",
+          "size": 7687,
+          "type": "blob"
+        },
+        {
+          "path": "llvm_zluda/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "llvm_zluda/src/compile.rs",
+          "size": 10975,
+          "type": "blob"
+        },
+        {
+          "path": "llvm_zluda/src/device-libs",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "llvm_zluda/src/device-libs/LICENSE.TXT",
+          "size": 1952,
+          "type": "blob"
+        },
+        {
+          "path": "llvm_zluda/src/device-libs/README.md",
+          "size": 138,
+          "type": "blob"
+        },
+        {
+          "path": "llvm_zluda/src/device-libs/ockl.bc",
+          "size": 131,
+          "type": "blob"
+        },
+        {
+          "path": "llvm_zluda/src/ffi.rs",
+          "size": 3096,
+          "type": "blob"
+        },
+        {
+          "path": "llvm_zluda/src/lib.cpp",
+          "size": 10383,
+          "type": "blob"
+        },
+        {
+          "path": "llvm_zluda/src/lib.rs",
+          "size": 142,
+          "type": "blob"
+        },
+        {
+          "path": "llvm_zluda/src/utils.rs",
+          "size": 8917,
+          "type": "blob"
+        },
+        {
+          "path": "nvapi",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "nvapi/Cargo.toml",
+          "size": 556,
+          "type": "blob"
+        },
+        {
+          "path": "nvapi/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "nvapi/src/lib.rs",
+          "size": 35541,
+          "type": "blob"
+        },
+        {
+          "path": "nvapi/src/nvapi.rs",
+          "size": 824923,
+          "type": "blob"
+        },
+        {
+          "path": "nvapi_trace",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "nvapi_trace/Cargo.toml",
+          "size": 642,
+          "type": "blob"
+        },
+        {
+          "path": "nvapi_trace/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "nvapi_trace/src/lib.rs",
+          "size": 34203,
+          "type": "blob"
+        },
+        {
+          "path": "ptx",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/Cargo.toml",
+          "size": 769,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/build.rs",
+          "size": 769,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/lib",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/lib/zluda_ptx_impl.bc",
+          "size": 130,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/lib/zluda_ptx_impl.cpp",
+          "size": 73944,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/lib/zluda_ptx_impl_constrained.bc",
+          "size": 130,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/lib.rs",
+          "size": 131,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/pass/convert_32bit_to_64bit.rs",
+          "size": 9916,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/deparamize_functions.rs",
+          "size": 8168,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/expand_operands.rs",
+          "size": 11647,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/fix_special_registers.rs",
+          "size": 7904,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/hoist_globals.rs",
+          "size": 1846,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/insert_explicit_load_store.rs",
+          "size": 16742,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/insert_implicit_conversions.rs",
+          "size": 17485,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/insert_post_saturation.rs",
+          "size": 11496,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/instruction_mode_to_global_mode",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/pass/instruction_mode_to_global_mode/call_with_mode.ptx",
+          "size": 442,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/instruction_mode_to_global_mode/fold_denormal.ptx",
+          "size": 260,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/instruction_mode_to_global_mode/mod.rs",
+          "size": 89526,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/instruction_mode_to_global_mode/test.rs",
+          "size": 15894,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/llvm",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/pass/llvm/attributes.rs",
+          "size": 1476,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/llvm/emit.rs",
+          "size": 178075,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/llvm/mod.rs",
+          "size": 2946,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/mod.rs",
+          "size": 37552,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/normalize_basic_blocks.rs",
+          "size": 6001,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/normalize_identifiers.rs",
+          "size": 7580,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/normalize_predicates.rs",
+          "size": 3198,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/optimize_function_arguments.rs",
+          "size": 3459,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/rcp_f64_into_div.rs",
+          "size": 3286,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/remove_unreachable_basic_blocks.rs",
+          "size": 4374,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/replace_instructions_with_functions.rs",
+          "size": 31638,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/replace_instructions_with_functions_fp_required.rs",
+          "size": 15874,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/replace_known_functions.rs",
+          "size": 928,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/resolve_function_pointers.rs",
+          "size": 2123,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/pass/test/expand_operands",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/pass/test/expand_operands/immediate_conversion.ptx",
+          "size": 644,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/expand_operands/immediates.ptx",
+          "size": 688,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/expand_operands/mod.rs",
+          "size": 1046,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/expand_operands/vector_extract.ptx",
+          "size": 358,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/expand_operands/vector_operand.ptx",
+          "size": 371,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/expand_operands/vector_operand_convert.ptx",
+          "size": 358,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/insert_implicit_conversions",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/pass/test/insert_implicit_conversions/default.ptx",
+          "size": 309,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/insert_implicit_conversions/default_reg_b32_reg_f16x2.ptx",
+          "size": 334,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/insert_implicit_conversions/default_reg_b32_reg_v2_b16.ptx",
+          "size": 319,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/insert_implicit_conversions/default_relaxed.ptx",
+          "size": 983,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/insert_implicit_conversions/mod.rs",
+          "size": 1221,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/instruction_mode_to_global_mode",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/pass/test/instruction_mode_to_global_mode/mod.rs",
+          "size": 1150,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/instruction_mode_to_global_mode/mode_conflict.ptx",
+          "size": 913,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/mod.rs",
+          "size": 10307,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/normalize_basic_blocks",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/pass/test/normalize_basic_blocks/mod.rs",
+          "size": 1001,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/pass/test/normalize_basic_blocks/trap.ptx",
+          "size": 240,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/test/_Z9vectorAddPKfS0_Pfi.ptx",
+          "size": 76632,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/test/ll/_attributes.ll",
+          "size": 81,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/abs.ll",
+          "size": 1854,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/activemask.ll",
+          "size": 1573,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/add.ll",
+          "size": 1607,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/add_extended.ll",
+          "size": 6443,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/add_ftz.ll",
+          "size": 2409,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/add_non_coherent.ll",
+          "size": 1672,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/add_s32_sat.ll",
+          "size": 2677,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/add_tuning.ll",
+          "size": 1683,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/addc_cc_s32.ll",
+          "size": 3485,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/and.ll",
+          "size": 1881,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/assertfail.ll",
+          "size": 3571,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/atom_add.ll",
+          "size": 2411,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/atom_add_float.ll",
+          "size": 2452,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/atom_cas.ll",
+          "size": 2312,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/atom_inc.ll",
+          "size": 2452,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/b64tof64.ll",
+          "size": 1635,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/bar_red_and_pred.ll",
+          "size": 5657,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/bench.ll",
+          "size": 3969,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/bfe.ll",
+          "size": 2587,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/bfi.ll",
+          "size": 2920,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/bfind_shiftamt.ll",
+          "size": 3317,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/block.ll",
+          "size": 1777,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/bmsk_clamp_b32.ll",
+          "size": 2324,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/bra.ll",
+          "size": 1775,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/brev.ll",
+          "size": 1854,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/call.ll",
+          "size": 3218,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/call_rnd.ll",
+          "size": 7992,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/clz.ll",
+          "size": 1812,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/const.ll",
+          "size": 2765,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/const_ident.ll",
+          "size": 3025,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/constant_f32.ll",
+          "size": 1626,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/constant_negative.ll",
+          "size": 1578,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/copysign.ll",
+          "size": 2218,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cos.ll",
+          "size": 1891,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cp_async.ll",
+          "size": 2957,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/createpolicy.ll",
+          "size": 881,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_f16x2_f32.ll",
+          "size": 2314,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_f64_f32.ll",
+          "size": 1686,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_pack.ll",
+          "size": 3809,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_relu_f16x2_f32.ll",
+          "size": 4241,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_rn_bf16x2_f32.ll",
+          "size": 2149,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_rn_f16x2_e4m3x2.ll",
+          "size": 2107,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_rn_f16x2_e5m2x2.ll",
+          "size": 2107,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_rn_satfinite_e4m3x2_f32.ll",
+          "size": 2371,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_rn_satfinite_e5m2x2_f32.ll",
+          "size": 2371,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_rni.ll",
+          "size": 2552,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_rni_u16_f32.ll",
+          "size": 2181,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_rzi.ll",
+          "size": 2540,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_s16_s8.ll",
+          "size": 1702,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_s32_f32.ll",
+          "size": 2814,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_s64_s32.ll",
+          "size": 1620,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_sat_s_u.ll",
+          "size": 2251,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvt_u64_f16.ll",
+          "size": 3949,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/cvta.ll",
+          "size": 1958,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/div_approx.ll",
+          "size": 1948,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/div_ftz.ll",
+          "size": 4103,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/div_noftz.ll",
+          "size": 4079,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/dp2a.ll",
+          "size": 2648,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/dp4a.ll",
+          "size": 2577,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/ex2.ll",
+          "size": 1987,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/exit.ll",
+          "size": 1608,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/extern_func.ll",
+          "size": 2427,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/extern_shared.ll",
+          "size": 1761,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/extern_shared_call.ll",
+          "size": 2809,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/fma.ll",
+          "size": 2573,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/fma_bf16x2.ll",
+          "size": 2762,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/fma_f16x2.ll",
+          "size": 2735,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/fmax.ll",
+          "size": 2406,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/global_array.ll",
+          "size": 1584,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/global_array_f32.ll",
+          "size": 1693,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/lanemask_le.ll",
+          "size": 2062,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/lanemask_lt.ll",
+          "size": 2281,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/ld_st.ll",
+          "size": 1441,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/ld_st_implicit.ll",
+          "size": 1696,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/ld_st_offset.ll",
+          "size": 1936,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/ldmatrix.ll",
+          "size": 5648,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/ldmatrix_trans.ll",
+          "size": 10698,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/lg2.ll",
+          "size": 1987,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/local_align.ll",
+          "size": 1496,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mad_extended.ll",
+          "size": 6201,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mad_s32.ll",
+          "size": 2272,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mad_wide.ll",
+          "size": 2329,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/malformed_label.ll",
+          "size": 1703,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/match_sync.ll",
+          "size": 2509,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/max.ll",
+          "size": 2167,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/membar.ll",
+          "size": 1458,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/min.ll",
+          "size": 2167,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/min_f16.ll",
+          "size": 2319,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/min_nan_f16.ll",
+          "size": 2317,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mma_m16n8k16_f32_bf16_bf16_f32.ll",
+          "size": 9006,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mma_m16n8k16_f32_bf16_bf16_f32_2x.ll",
+          "size": 12722,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mma_m16n8k16_f32_f16_f16_f32.ll",
+          "size": 8916,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mma_m16n8k32_s32_s8_s8_s32.ll",
+          "size": 15362,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mma_m16n8k32_s32_s8_s8_s32_interleave.ll",
+          "size": 23438,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mov.ll",
+          "size": 1580,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mov_address.ll",
+          "size": 982,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mul24_hi_s32.ll",
+          "size": 2435,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mul24_hi_u32.ll",
+          "size": 2265,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mul24_lo_s32.ll",
+          "size": 2146,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mul24_lo_u32.ll",
+          "size": 1976,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mul_ftz.ll",
+          "size": 1910,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mul_hi.ll",
+          "size": 1694,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mul_lo.ll",
+          "size": 1610,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mul_non_ftz.ll",
+          "size": 1940,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/mul_wide.ll",
+          "size": 2051,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/multiple_return.ll",
+          "size": 3336,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/nanosleep.ll",
+          "size": 1178,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/neg.ll",
+          "size": 1563,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/non_scalar_ptr_offset.ll",
+          "size": 1942,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/noreturn.ll",
+          "size": 940,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/not.ll",
+          "size": 1602,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/ntid.ll",
+          "size": 2096,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/or.ll",
+          "size": 1879,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/param_is_addressable.ll",
+          "size": 1861,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/popc.ll",
+          "size": 1838,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/popc_b64.ll",
+          "size": 1919,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/pred_not.ll",
+          "size": 2679,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/prmt.ll",
+          "size": 2274,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/prmt_signext.ll",
+          "size": 2325,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/prmt_slow.ll",
+          "size": 2595,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/rcp.ll",
+          "size": 1987,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/rcp_f64.ll",
+          "size": 2868,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/redux_sync_add_u32_partial.ll",
+          "size": 2891,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/redux_sync_op_s32.ll",
+          "size": 3473,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/redux_sync_op_u32.ll",
+          "size": 3303,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/reg_local.ll",
+          "size": 1970,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/reg_multi.ll",
+          "size": 1933,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/rem.ll",
+          "size": 1882,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/rsqrt.ll",
+          "size": 1902,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/sad_s64.ll",
+          "size": 2984,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/selp.ll",
+          "size": 1899,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/selp_true.ll",
+          "size": 1903,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/set_f16.ll",
+          "size": 3535,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/set_gt_f16x2.ll",
+          "size": 2607,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/setp.ll",
+          "size": 2553,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/setp_bool_and.ll",
+          "size": 2650,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/setp_gt.ll",
+          "size": 2692,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/setp_leu.ll",
+          "size": 2693,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/setp_nan.ll",
+          "size": 7289,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/setp_num.ll",
+          "size": 7289,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/setp_pred2.ll",
+          "size": 4650,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shared_ptr_32.ll",
+          "size": 2202,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shared_ptr_take_address.ll",
+          "size": 2141,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shared_unify_extern.ll",
+          "size": 3929,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shared_unify_local.ll",
+          "size": 3830,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shared_variable.ll",
+          "size": 1820,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shf_l.ll",
+          "size": 2618,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shf_l_clamp.ll",
+          "size": 2624,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shf_l_wrap.ll",
+          "size": 2554,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shf_r.ll",
+          "size": 2618,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shf_r_clamp.ll",
+          "size": 2624,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shf_r_wrap.ll",
+          "size": 2554,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shfl_sync_bfly_b32_pred.ll",
+          "size": 2992,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shfl_sync_bfly_dynamic_delta_b32_pred.ll",
+          "size": 5571,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shfl_sync_down_b32_pred.ll",
+          "size": 2992,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shfl_sync_down_dynamic_delta_b32_pred.ll",
+          "size": 5571,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shfl_sync_idx_b32_pred.ll",
+          "size": 2990,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shfl_sync_idx_dynamic_delta_b32_pred.ll",
+          "size": 5566,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shfl_sync_mode_b32.ll",
+          "size": 3986,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shfl_sync_up_b32_pred.ll",
+          "size": 2985,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shfl_sync_up_dynamic_delta_b32_pred.ll",
+          "size": 5558,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shl.ll",
+          "size": 1645,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shr.ll",
+          "size": 1628,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/shr_oob.ll",
+          "size": 1632,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/sign_extend.ll",
+          "size": 1479,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/sin.ll",
+          "size": 1891,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/sink.ll",
+          "size": 2831,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/sqrt.ll",
+          "size": 1990,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/sqrt_rn_ftz.ll",
+          "size": 1971,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/stateful_ld_st_ntid.ll",
+          "size": 2974,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/stateful_ld_st_ntid_chain.ll",
+          "size": 3156,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/stateful_ld_st_ntid_sub.ll",
+          "size": 3288,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/stateful_ld_st_simple.ll",
+          "size": 2053,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/stateful_neg_offset.ll",
+          "size": 2451,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/sub.ll",
+          "size": 1607,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/sub_extended.ll",
+          "size": 6593,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/subc_cc_s32.ll",
+          "size": 3420,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/tanh.ll",
+          "size": 1976,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/tid.ll",
+          "size": 2049,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/trap.ll",
+          "size": 986,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/uint_to_fp_bf16.ll",
+          "size": 3736,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/vector.ll",
+          "size": 3956,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/vector4.ll",
+          "size": 1659,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/vector8.ll",
+          "size": 2637,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/vector8_extract.ll",
+          "size": 5401,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/vector_extract.ll",
+          "size": 4327,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/vector_operand.ll",
+          "size": 1706,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/vote_all.ll",
+          "size": 3115,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/vote_all_sub.ll",
+          "size": 3071,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/vote_any.ll",
+          "size": 2593,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/vote_any_nosync.ll",
+          "size": 2577,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/vote_ballot.ll",
+          "size": 2408,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/vote_ballot_nosync.ll",
+          "size": 2392,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/vshr_clamp.ll",
+          "size": 2809,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/warp_sz.ll",
+          "size": 1042,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/ll/xor.ll",
+          "size": 1881,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/mod.rs",
+          "size": 1933,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/operands.ptx",
+          "size": 825,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_build",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/test/spirv_build/bar_sync.ptx",
+          "size": 132,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_build/global_extern_array.ptx",
+          "size": 78,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_build/param_func_array_0.ptx",
+          "size": 101,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_fail",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/test/spirv_fail/const_ptr.ptx",
+          "size": 68,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_fail/global_ptr.ptx",
+          "size": 69,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_fail/local_ptr.txt",
+          "size": 109,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_fail/param_entry_array_0.ptx",
+          "size": 102,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_fail/param_vector.ptx",
+          "size": 103,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_fail/shared_ptr.ptx",
+          "size": 76,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_fail/shared_ptr2.ptx",
+          "size": 172,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/32",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/32/activemask.ptx",
+          "size": 280,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/32/add.ptx",
+          "size": 402,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/32/atom_add.ptx",
+          "size": 683,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/32/atom_add_float.ptx",
+          "size": 689,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/32/const.ptx",
+          "size": 741,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/32/extern_shared.ptx",
+          "size": 508,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/32/global_array.ptx",
+          "size": 409,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/32/shared_variable.ptx",
+          "size": 598,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/abs.ptx",
+          "size": 402,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/activemask.ptx",
+          "size": 280,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/add.ptx",
+          "size": 402,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/add_extended.ptx",
+          "size": 913,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/add_ftz.ptx",
+          "size": 508,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/add_non_coherent.ptx",
+          "size": 451,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/add_s32_sat.ptx",
+          "size": 512,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/add_tuning.ptx",
+          "size": 444,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/addc_cc_s32.ptx",
+          "size": 687,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/and.ptx",
+          "size": 449,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/assertfail.ptx",
+          "size": 1477,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/atom_add.ptx",
+          "size": 683,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/atom_add_float.ptx",
+          "size": 689,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/atom_cas.ptx",
+          "size": 506,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/atom_inc.ptx",
+          "size": 619,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/atomics_128.ptx",
+          "size": 528,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/b64tof64.ptx",
+          "size": 426,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/bar_red_and_pred.ptx",
+          "size": 1557,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/bfe.ptx",
+          "size": 465,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/bfi.ptx",
+          "size": 510,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/bfind_shiftamt.ptx",
+          "size": 638,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/block.ptx",
+          "size": 481,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/bmsk_clamp_b32.ptx",
+          "size": 501,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/bra.ptx",
+          "size": 492,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/brev.ptx",
+          "size": 376,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/call.ptx",
+          "size": 793,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/call_rnd.ptx",
+          "size": 1829,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/clz.ptx",
+          "size": 375,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/const.ptx",
+          "size": 746,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/const_ident.ptx",
+          "size": 920,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/constant_f32.ptx",
+          "size": 399,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/constant_negative.ptx",
+          "size": 388,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/copysign.ptx",
+          "size": 459,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cos.ptx",
+          "size": 375,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cp_async.ptx",
+          "size": 1082,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/createpolicy.ptx",
+          "size": 219,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_f16x2_f32.ptx",
+          "size": 589,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_f64_f32.ptx",
+          "size": 431,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_pack.ptx",
+          "size": 733,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_relu_f16x2_f32.ptx",
+          "size": 763,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_rn_bf16x2_f32.ptx",
+          "size": 541,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_rn_f16x2_e4m3x2.ptx",
+          "size": 478,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_rn_f16x2_e5m2x2.ptx",
+          "size": 478,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_rn_satfinite_e4m3x2_f32.ptx",
+          "size": 661,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_rn_satfinite_e5m2x2_f32.ptx",
+          "size": 661,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_rni.ptx",
+          "size": 527,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_rni_u16_f32.ptx",
+          "size": 435,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_rzi.ptx",
+          "size": 527,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_s16_s8.ptx",
+          "size": 474,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_s32_f32.ptx",
+          "size": 630,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_s64_s32.ptx",
+          "size": 409,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_sat_s_u.ptx",
+          "size": 465,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvt_u64_f16.ptx",
+          "size": 778,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/cvta.ptx",
+          "size": 461,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/div_approx.ptx",
+          "size": 458,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/div_ftz.ptx",
+          "size": 631,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/div_noftz.ptx",
+          "size": 633,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/dp2a.ptx",
+          "size": 543,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/dp4a.ptx",
+          "size": 540,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/ex2.ptx",
+          "size": 375,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/exit.ptx",
+          "size": 404,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/extern_func.ptx",
+          "size": 714,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/extern_shared.ptx",
+          "size": 508,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/extern_shared_call.ptx",
+          "size": 737,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/fma.ptx",
+          "size": 521,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/fma_bf16x2.ptx",
+          "size": 530,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/fma_f16x2.ptx",
+          "size": 528,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/fmax.ptx",
+          "size": 517,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/func_ptr.ptx",
+          "size": 605,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/global_array.ptx",
+          "size": 411,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/global_array_f32.ptx",
+          "size": 426,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/implicit_param.ptx",
+          "size": 473,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/lanemask_lt.ptx",
+          "size": 527,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/ld_st.ptx",
+          "size": 347,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/ld_st_implicit.ptx",
+          "size": 426,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/ld_st_offset.ptx",
+          "size": 464,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/ldmatrix.ptx",
+          "size": 1704,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/ldmatrix_trans.ptx",
+          "size": 3706,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/lg2.ptx",
+          "size": 375,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/local_align.ptx",
+          "size": 396,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mad_extended.ptx",
+          "size": 1140,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mad_s32.ptx",
+          "size": 544,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mad_wide.ptx",
+          "size": 548,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/malformed_label.ptx",
+          "size": 519,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/match_sync.ptx",
+          "size": 932,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/max.ptx",
+          "size": 446,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/membar.ptx",
+          "size": 364,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/min.ptx",
+          "size": 446,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/min_f16.ptx",
+          "size": 482,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/min_nan_f16.ptx",
+          "size": 486,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mma_m16n8k16_f32_bf16_bf16_f32.ptx",
+          "size": 1544,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mma_m16n8k16_f32_bf16_bf16_f32_2x.ptx",
+          "size": 2199,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mma_m16n8k16_f32_f16_f16_f32.ptx",
+          "size": 1534,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mma_m16n8k32_s32_s8_s8_s32.ptx",
+          "size": 2805,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mma_m16n8k32_s32_s8_s8_s32_interleave.ptx",
+          "size": 3918,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mod.rs",
+          "size": 73247,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mov.ptx",
+          "size": 396,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mov_address.ptx",
+          "size": 219,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mul24_hi_s32.ptx",
+          "size": 476,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mul24_hi_u32.ptx",
+          "size": 415,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mul24_lo_s32.ptx",
+          "size": 476,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mul24_lo_u32.ptx",
+          "size": 415,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mul_ftz.ptx",
+          "size": 453,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mul_hi.ptx",
+          "size": 404,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mul_lo.ptx",
+          "size": 404,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mul_non_ftz.ptx",
+          "size": 453,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/mul_wide.ptx",
+          "size": 494,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/multiple_return.ptx",
+          "size": 650,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/nanosleep.ptx",
+          "size": 219,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/neg.ptx",
+          "size": 405,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/non_scalar_ptr_offset.ptx",
+          "size": 475,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/noreturn.ptx",
+          "size": 97,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/not.ptx",
+          "size": 399,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/ntid.ptx",
+          "size": 472,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/or.ptx",
+          "size": 447,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/param_is_addressable.ptx",
+          "size": 433,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/popc.ptx",
+          "size": 376,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/popc_b64.ptx",
+          "size": 415,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/pred_not.ptx",
+          "size": 596,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/prmt.ptx",
+          "size": 460,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/prmt_signext.ptx",
+          "size": 474,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/prmt_slow.ptx",
+          "size": 531,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/rcp.ptx",
+          "size": 374,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/rcp_f64.ptx",
+          "size": 374,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/redux_sync_add_u32_partial.ptx",
+          "size": 744,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/redux_sync_op_s32.ptx",
+          "size": 864,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/redux_sync_op_u32.ptx",
+          "size": 805,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/reg_local.ptx",
+          "size": 469,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/reg_multi.ptx",
+          "size": 391,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/rem.ptx",
+          "size": 449,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/rsqrt.ptx",
+          "size": 413,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/sad_s64.ptx",
+          "size": 682,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/selp.ptx",
+          "size": 458,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/selp_true.ptx",
+          "size": 463,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/set_f16.ptx",
+          "size": 707,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/set_gt_f16x2.ptx",
+          "size": 499,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/setp.ptx",
+          "size": 560,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/setp_bool_and.ptx",
+          "size": 616,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/setp_gt.ptx",
+          "size": 586,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/setp_leu.ptx",
+          "size": 566,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/setp_nan.ptx",
+          "size": 1565,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/setp_num.ptx",
+          "size": 1565,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/setp_pred2.ptx",
+          "size": 998,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shared_ptr_32.ptx",
+          "size": 693,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shared_ptr_take_address.ptx",
+          "size": 695,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shared_unify_extern.ptx",
+          "size": 940,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shared_unify_local.ptx",
+          "size": 981,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shared_variable.ptx",
+          "size": 598,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shf_l.ptx",
+          "size": 577,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shf_l_clamp.ptx",
+          "size": 583,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shf_l_wrap.ptx",
+          "size": 581,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shf_r.ptx",
+          "size": 577,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shf_r_clamp.ptx",
+          "size": 583,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shf_r_wrap.ptx",
+          "size": 581,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shfl_sync_bfly_b32_pred.ptx",
+          "size": 806,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shfl_sync_bfly_dynamic_delta_b32_pred.ptx",
+          "size": 1117,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shfl_sync_down_b32_pred.ptx",
+          "size": 811,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shfl_sync_down_dynamic_delta_b32_pred.ptx",
+          "size": 1117,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shfl_sync_idx_b32_pred.ptx",
+          "size": 804,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shfl_sync_idx_dynamic_delta_b32_pred.ptx",
+          "size": 1113,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shfl_sync_mode_b32.ptx",
+          "size": 1384,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shfl_sync_up_b32_pred.ptx",
+          "size": 795,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shfl_sync_up_dynamic_delta_b32_pred.ptx",
+          "size": 1106,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shl.ptx",
+          "size": 402,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shr.ptx",
+          "size": 377,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/shr_oob.ptx",
+          "size": 382,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/sign_extend.ptx",
+          "size": 353,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/sin.ptx",
+          "size": 375,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/sink.ptx",
+          "size": 636,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/sqrt.ptx",
+          "size": 380,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/sqrt_rn_ftz.ptx",
+          "size": 387,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/stateful_ld_st_ntid.ptx",
+          "size": 746,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/stateful_ld_st_ntid_chain.ptx",
+          "size": 904,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/stateful_ld_st_ntid_sub.ptx",
+          "size": 908,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/stateful_ld_st_simple.ptx",
+          "size": 573,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/stateful_neg_offset.ptx",
+          "size": 710,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/sub.ptx",
+          "size": 402,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/sub_extended.ptx",
+          "size": 913,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/subc_cc_s32.ptx",
+          "size": 686,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/tanh.ptx",
+          "size": 412,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/tid.ptx",
+          "size": 507,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/trap.ptx",
+          "size": 125,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/uint_to_fp_bf16.ptx",
+          "size": 1133,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/vector.ptx",
+          "size": 985,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/vector4.ptx",
+          "size": 451,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/vector8.ptx",
+          "size": 505,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/vector8_extract.ptx",
+          "size": 652,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/vector_extract.ptx",
+          "size": 776,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/vector_operand.ptx",
+          "size": 421,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/verify.py",
+          "size": 848,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/vote_all.ptx",
+          "size": 1351,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/vote_all_sub.ptx",
+          "size": 822,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/vote_any.ptx",
+          "size": 654,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/vote_any_nosync.ptx",
+          "size": 643,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/vote_ballot.ptx",
+          "size": 577,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/vote_ballot_nosync.ptx",
+          "size": 566,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/vshr_clamp.ptx",
+          "size": 613,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/warp_sz.ptx",
+          "size": 235,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/spirv_run/xor.ptx",
+          "size": 449,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/vectorAdd_11.ptx",
+          "size": 1011,
+          "type": "blob"
+        },
+        {
+          "path": "ptx/src/test/vectorAdd_kernel64.ptx",
+          "size": 4755,
+          "type": "blob"
+        },
+        {
+          "path": "ptx_parser",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx_parser/Cargo.toml",
+          "size": 456,
+          "type": "blob"
+        },
+        {
+          "path": "ptx_parser/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx_parser/src/ast.rs",
+          "size": 84133,
+          "type": "blob"
+        },
+        {
+          "path": "ptx_parser/src/check_args.py",
+          "size": 1796,
+          "type": "blob"
+        },
+        {
+          "path": "ptx_parser/src/lib.rs",
+          "size": 178912,
+          "type": "blob"
+        },
+        {
+          "path": "ptx_parser_macros",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx_parser_macros/Cargo.toml",
+          "size": 336,
+          "type": "blob"
+        },
+        {
+          "path": "ptx_parser_macros/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx_parser_macros/src/lib.rs",
+          "size": 39491,
+          "type": "blob"
+        },
+        {
+          "path": "ptx_parser_macros_impl",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx_parser_macros_impl/Cargo.toml",
+          "size": 269,
+          "type": "blob"
+        },
+        {
+          "path": "ptx_parser_macros_impl/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptx_parser_macros_impl/src/lib.rs",
+          "size": 30509,
+          "type": "blob"
+        },
+        {
+          "path": "ptx_parser_macros_impl/src/parser.rs",
+          "size": 29776,
+          "type": "blob"
+        },
+        {
+          "path": "ptxas",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptxas/Cargo.toml",
+          "size": 381,
+          "type": "blob"
+        },
+        {
+          "path": "ptxas/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "ptxas/src/main.rs",
+          "size": 1336,
+          "type": "blob"
+        },
+        {
+          "path": "xtask",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "xtask/Cargo.toml",
+          "size": 547,
+          "type": "blob"
+        },
+        {
+          "path": "xtask/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "xtask/src/main.rs",
+          "size": 18936,
+          "type": "blob"
+        },
+        {
+          "path": "zluda",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda/Cargo.toml",
+          "size": 1389,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/bin",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda/bin/nvcudart_hybrid64.dll",
+          "size": 132,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/build.rs",
+          "size": 966,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda/src/impl",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda/src/impl/array.rs",
+          "size": 434,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/context.rs",
+          "size": 11766,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/d3d11.rs",
+          "size": 685,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/device.rs",
+          "size": 24901,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/driver.rs",
+          "size": 30716,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/event.rs",
+          "size": 1637,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/function.rs",
+          "size": 6841,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/graph.rs",
+          "size": 3273,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/graphics.rs",
+          "size": 9349,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/hipfix.rs",
+          "size": 1982,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/kernel.rs",
+          "size": 671,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/library.rs",
+          "size": 6130,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/memory.rs",
+          "size": 9101,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/mod.rs",
+          "size": 773,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/module.rs",
+          "size": 15806,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/os_unix.rs",
+          "size": 235,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/os_win.rs",
+          "size": 214,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/pointer.rs",
+          "size": 8216,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/stream.rs",
+          "size": 2541,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/surf.rs",
+          "size": 10077,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_1d_float.ptx",
+          "size": 413,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_1d_float_s32coord.ptx",
+          "size": 422,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_1d_float_s32coord_texobj.ptx",
+          "size": 472,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_1d_float_texobj.ptx",
+          "size": 463,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_1d_int.ptx",
+          "size": 411,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_1d_int_s32coord.ptx",
+          "size": 420,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_1d_int_s32coord_texobj.ptx",
+          "size": 470,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_1d_int_texobj.ptx",
+          "size": 461,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_2d_float.ptx",
+          "size": 481,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_2d_float_s32coord.ptx",
+          "size": 490,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_2d_float_s32coord_texobj.ptx",
+          "size": 540,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_2d_float_texobj.ptx",
+          "size": 531,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_2d_int.ptx",
+          "size": 479,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_2d_int_s32coord.ptx",
+          "size": 488,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_2d_int_s32coord_texobj.ptx",
+          "size": 538,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_2d_int_texobj.ptx",
+          "size": 529,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_3d_float.ptx",
+          "size": 554,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_3d_float_s32coord.ptx",
+          "size": 563,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_3d_float_s32coord_texobj.ptx",
+          "size": 613,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_3d_float_texobj.ptx",
+          "size": 604,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_3d_int.ptx",
+          "size": 552,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_3d_int_s32coord.ptx",
+          "size": 561,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_3d_int_s32coord_texobj.ptx",
+          "size": 611,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/test_ptx/tex_read_3d_int_texobj.ptx",
+          "size": 602,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/impl/tex.rs",
+          "size": 85473,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/lib.rs",
+          "size": 8162,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/os_unix.rs",
+          "size": 136,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/os_win.rs",
+          "size": 1829,
+          "type": "blob"
+        },
+        {
+          "path": "zluda/src/tests.rs",
+          "size": 1863,
+          "type": "blob"
+        },
+        {
+          "path": "zluda32",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda32/Cargo.toml",
+          "size": 856,
+          "type": "blob"
+        },
+        {
+          "path": "zluda32/build.rs",
+          "size": 204,
+          "type": "blob"
+        },
+        {
+          "path": "zluda32/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda32/src/ipc.rs",
+          "size": 5868,
+          "type": "blob"
+        },
+        {
+          "path": "zluda32/src/lib.rs",
+          "size": 42163,
+          "type": "blob"
+        },
+        {
+          "path": "zluda64_server",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda64_server/Cargo.toml",
+          "size": 730,
+          "type": "blob"
+        },
+        {
+          "path": "zluda64_server/build.rs",
+          "size": 204,
+          "type": "blob"
+        },
+        {
+          "path": "zluda64_server/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda64_server/src/main.rs",
+          "size": 45425,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_bindgen/Cargo.toml",
+          "size": 371,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_bindgen/build/cublasLt_internal.h",
+          "size": 32783,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cublas_wrapper.h",
+          "size": 184,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cudaD3D10.h",
+          "size": 32125,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cudaD3D11.h",
+          "size": 14087,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cudaD3D9.h",
+          "size": 36205,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cuda_wrapper.h",
+          "size": 738,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cudnn_v8",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_bindgen/build/cudnn_v8/cudnn_adv_infer.h",
+          "size": 32,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cudnn_v8/cudnn_adv_train.h",
+          "size": 32,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cudnn_v8/cudnn_backend.h",
+          "size": 30,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cudnn_v8/cudnn_cnn_infer.h",
+          "size": 32,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cudnn_v8/cudnn_cnn_train.h",
+          "size": 32,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cudnn_v8/cudnn_ops_infer.h",
+          "size": 32,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cudnn_v8/cudnn_ops_train.h",
+          "size": 32,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cudnn_v8/cudnn_version.h",
+          "size": 30,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/cufft_wraper.h",
+          "size": 670,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/build/decompile_cublaslt_internal.py",
+          "size": 2774,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_bindgen/src/main.rs",
+          "size": 92600,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/src/process_table.rs",
+          "size": 245713,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_bindgen/src/process_table_windows.rs",
+          "size": 24446,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_blas",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_blas/Cargo.toml",
+          "size": 796,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_blas/build.rs",
+          "size": 228,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_blas/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_blas/src/impl.rs",
+          "size": 15761,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_blas/src/lib.rs",
+          "size": 5286,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_blas/src/tests.rs",
+          "size": 6070,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_blaslt",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_blaslt/Cargo.toml",
+          "size": 790,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_blaslt/build.rs",
+          "size": 228,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_blaslt/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_blaslt/src/impl.rs",
+          "size": 13348,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_blaslt/src/lib.rs",
+          "size": 5369,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_cache",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_cache/Cargo.toml",
+          "size": 309,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_cache/diesel.toml",
+          "size": 297,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_cache/migrations",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_cache/migrations/.keep",
+          "size": 0,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_cache/migrations/2025-08-04-203347_create_initial",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_cache/migrations/2025-08-04-203347_create_initial/down.sql",
+          "size": 40,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_cache/migrations/2025-08-04-203347_create_initial/up.sql",
+          "size": 976,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_cache/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_cache/src/lib.rs",
+          "size": 8580,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_cache/src/models.rs",
+          "size": 340,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_cache/src/schema.rs",
+          "size": 466,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_common",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_common/Cargo.toml",
+          "size": 726,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_common/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_common/src/constants.rs",
+          "size": 682,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_common/src/lib.rs",
+          "size": 54910,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_common/src/os_unix.rs",
+          "size": 774,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_common/src/os_win.rs",
+          "size": 1086,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_common/src/test.rs",
+          "size": 4751,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_dnn",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_dnn/Cargo.toml",
+          "size": 482,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_dnn/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_dnn/src/impl.rs",
+          "size": 59538,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_dnn/src/lib.rs",
+          "size": 7855,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_dnn8",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_dnn8/Cargo.toml",
+          "size": 469,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_dnn8/build.rs",
+          "size": 343,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_dnn8/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_dnn8/src/lib.rs",
+          "size": 618,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_dnn9",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_dnn9/Cargo.toml",
+          "size": 829,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_dnn9/build.rs",
+          "size": 343,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_dnn9/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_dnn9/src/lib.rs",
+          "size": 43184,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_dnn9/src/tests.rs",
+          "size": 8665,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_fft",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_fft/Cargo.toml",
+          "size": 783,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_fft/build.rs",
+          "size": 228,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_fft/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_fft/src/impl.rs",
+          "size": 12165,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_fft/src/lib.rs",
+          "size": 5335,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_fft/src/plan.rs",
+          "size": 1152,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_fft/src/tests.rs",
+          "size": 10355,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_inject/Cargo.toml",
+          "size": 940,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/build.rs",
+          "size": 2674,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_inject/src/args.rs",
+          "size": 4243,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/src/bin.rs",
+          "size": 12993,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/src/main.rs",
+          "size": 288,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/src/win.rs",
+          "size": 6693,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/tests",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_inject/tests/helpers",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_inject/tests/helpers/direct_cuinit.rs",
+          "size": 164,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/tests/helpers/do_cuinit.rs",
+          "size": 217,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/tests/helpers/do_cuinit_early.rs",
+          "size": 173,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/tests/helpers/do_cuinit_late.rs",
+          "size": 780,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/tests/helpers/do_cuinit_late_clr.cs",
+          "size": 1120,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/tests/helpers/do_cuinit_late_clr.exe",
+          "size": 4608,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/tests/helpers/indirect_cuinit.rs",
+          "size": 529,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/tests/helpers/subprocess.rs",
+          "size": 201,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_inject/tests/inject.rs",
+          "size": 1564,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_ld",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_ld/Cargo.toml",
+          "size": 271,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_ld/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_ld/src/lib.rs",
+          "size": 5908,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_ml",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_ml/Cargo.toml",
+          "size": 473,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_ml/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_ml/src/impl_common.rs",
+          "size": 1339,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_ml/src/impl_unix.rs",
+          "size": 6368,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_ml/src/impl_win.rs",
+          "size": 2218,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_ml/src/lib.rs",
+          "size": 2747,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_precompile",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_precompile/Cargo.toml",
+          "size": 550,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_precompile/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_precompile/src/main.rs",
+          "size": 9787,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_redirect",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_redirect/Cargo.toml",
+          "size": 1002,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_redirect/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_redirect/src/lib.rs",
+          "size": 36547,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_server_common",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_server_common/Cargo.toml",
+          "size": 550,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_server_common/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_server_common/src/lib.rs",
+          "size": 22676,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_sparse",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_sparse/Cargo.toml",
+          "size": 686,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_sparse/build.rs",
+          "size": 228,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_sparse/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_sparse/src/impl.rs",
+          "size": 7899,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_sparse/src/lib.rs",
+          "size": 6112,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace/Cargo.toml",
+          "size": 1337,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace/src/dark_api.rs",
+          "size": 4551,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace/src/lib.rs",
+          "size": 55845,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace/src/log.rs",
+          "size": 24233,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace/src/os_unix.rs",
+          "size": 2152,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace/src/os_win.rs",
+          "size": 5293,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace/src/trace.rs",
+          "size": 12519,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_blas",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_blas/Cargo.toml",
+          "size": 716,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_blas/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_blas/src/lib.rs",
+          "size": 2448,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_blaslt",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_blaslt/Cargo.toml",
+          "size": 734,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_blaslt/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_blaslt/src/lib.rs",
+          "size": 2524,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_common",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_common/Cargo.toml",
+          "size": 295,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_common/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_common/src/lib.rs",
+          "size": 13435,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_dnn8",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_dnn8/Cargo.toml",
+          "size": 577,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_dnn8/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_dnn8/src/lib.rs",
+          "size": 2461,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_dnn9",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_dnn9/Cargo.toml",
+          "size": 602,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_dnn9/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_dnn9/src/lib.rs",
+          "size": 2461,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_fft",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_fft/Cargo.toml",
+          "size": 720,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_fft/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_fft/src/lib.rs",
+          "size": 2445,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_nvml",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_nvml/Cargo.toml",
+          "size": 602,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_nvml/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_nvml/src/lib.rs",
+          "size": 2455,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_sparse",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_sparse/Cargo.toml",
+          "size": 734,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_trace_sparse/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_trace_sparse/src/lib.rs",
+          "size": 2454,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_windows",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_windows/Cargo.toml",
+          "size": 584,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_windows/library.manifest",
+          "size": 435,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_windows/manifest.rc",
+          "size": 135,
+          "type": "blob"
+        },
+        {
+          "path": "zluda_windows/src",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "zluda_windows/src/lib.rs",
+          "size": 22357,
+          "type": "blob"
+        }
+      ],
+      "truncated": false
+    }
+  },
+  "fetched_at": "2026-12-05T12:05:04Z",
+  "notes": [
+    {
+      "reason": "GitHub 无公开 API；L0 标注为未获得，不估算",
+      "source": "used_by",
+      "status": "unavailable"
+    }
+  ],
+  "owner": "vosen",
+  "repo": "ZLUDA",
+  "sha256": "c9faac8e9623ea724baaca056a719c96b11ee90b3553b119217886f0aefad45d"
+}
