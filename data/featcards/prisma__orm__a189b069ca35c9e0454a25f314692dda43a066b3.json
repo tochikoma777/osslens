@@ -1,0 +1,289 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "Apache-2.0",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 2726,
+    "analyzed_at": "2026-12-06T11:59:17Z",
+    "channel": "classic",
+    "commit": "a189b069ca35c9e0454a25f314692dda43a066b3",
+    "created_at": "2019-06-20T13:33:47Z",
+    "repo": "prisma/orm"
+  },
+  "lang": {
+    "shares": {
+      "HTML": 0.0001,
+      "JavaScript": 0.0318,
+      "Python": 0.0,
+      "Shell": 0.0,
+      "TypeScript": 0.9681
+    }
+  },
+  "limitations": [
+    "证据来自 11 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 2000,
+    "commits_90d": 600,
+    "contributors": 48,
+    "forks": 2662,
+    "last_commit": "2026-12-04T18:04:07Z",
+    "open_issues": 2768,
+    "release_count_365d": 45,
+    "stars": 47822,
+    "top10_share": 0.989,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.7443,
+    "days_since_commit": 2,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "a189b069ca35c9e0454a25f314692dda43a066b3",
+    "files": [
+      {
+        "path": "docs/design/10-domains/migration/README.md",
+        "sha256": "e7a95d772669c80f1bd526a6ae436dbd5ab52c7d37c21138c4ff706c57ae2880"
+      },
+      {
+        "path": "drive/roles/README.md",
+        "sha256": "66852d96c01fdf8962bd34d287d38345e1559dc9f8d81d00aa05d1edc2f69af1"
+      },
+      {
+        "path": "packages/1-framework/3-tooling/cli/README.md",
+        "sha256": "4fbaba0eb3a68586760f2c96a984e6b7768d4a4df60eea80fb0bee963d3879e9"
+      },
+      {
+        "path": "packages/2-mongo-family/2-authoring/contract-prisma6/test/fixtures/schema-read-failed/schema/README.txt",
+        "sha256": "0cb946079593b54317c2119782b41ba792f3add97c979f2df702e83c5b3beed8"
+      },
+      {
+        "path": "packages/3-extensions/middleware-cache/README.md",
+        "sha256": "b8c3bf6bd1dbae963d460531c6193a61533cbf2ece37c4570b5e31cb0669c53f"
+      },
+      {
+        "path": "packages/3-extensions/sql-orm-client/README.md",
+        "sha256": "0f55a2623c14ce6f5562793b1259d3579507829a0eee474ee4493659400d1a65"
+      },
+      {
+        "path": "packages/3-extensions/supabase/README.md",
+        "sha256": "03409c76df07029421adcfa008d2d77ff1298c2a80f5c5468e8f6ac56fdce9e8"
+      },
+      {
+        "path": "packages/3-targets/postgres/1-target/README.md",
+        "sha256": "a648621964db212845e2b40cdca62b0f35ea2ba085dcfbc07fb388b0a1849050"
+      },
+      {
+        "path": "packages/3-targets/postgres/9-facade/README.md",
+        "sha256": "febcb2f74545f0049781cec8e761818ac23027ca779a29f47cab9cdae963d14c"
+      },
+      {
+        "path": "test/integration/test/cli-journeys/README.md",
+        "sha256": "6abb43f5f1f8137861707d6b1075d538f89b359f16527f5316ad3d54122bab58"
+      },
+      {
+        "path": "upgrade-instructions/releases/8.0.0-rc.11-to-8.0.0-rc.12/sources/composite-keys-json/extension/instructions.md",
+        "sha256": "a06b259e86b51841a6ced863d6f7a1826823ab2c057f535303d332bdddb6335f"
+      }
+    ],
+    "tarball_sha256": "1e99838aedad4a6fd65f22389feec52bdd6734629624cb141cf730ee7dc3477e"
+  },
+  "structure": {
+    "bytes": 125962333,
+    "entrypoints": [
+      "packages/1-framework/1-core/operations/src/index.ts",
+      "packages/1-framework/1-core/ts-render/src/index.ts",
+      "packages/1-framework/2-authoring/contract/src/index.ts",
+      "packages/1-framework/2-authoring/ids/src/index.ts",
+      "packages/1-framework/2-authoring/psl-parser/src/exports/index.ts",
+      "packages/1-framework/2-authoring/psl-printer/src/exports/index.ts",
+      "packages/1-framework/3-tooling/cli-telemetry/src/exports/index.ts",
+      "packages/1-framework/3-tooling/cli/src/exports/index.ts",
+      "packages/1-framework/3-tooling/config-loader/src/exports/index.ts",
+      "packages/1-framework/3-tooling/emitter/src/exports/index.ts",
+      "packages/1-framework/3-tooling/language-server/src/exports/index.ts",
+      "packages/1-framework/3-tooling/vite-plugin-contract-emit/src/exports/index.ts",
+      "packages/2-mongo-family/1-foundation/mongo-codec/src/exports/index.ts",
+      "packages/2-mongo-family/1-foundation/mongo-contract/src/exports/index.ts",
+      "packages/2-mongo-family/1-foundation/mongo-value/src/exports/index.ts",
+      "packages/2-mongo-family/2-authoring/contract-psl/src/exports/index.ts",
+      "packages/2-mongo-family/3-tooling/emitter/src/exports/index.ts",
+      "packages/2-mongo-family/3-tooling/emitter/src/index.ts",
+      "packages/2-mongo-family/3-tooling/mongo-schema-ir/src/exports/index.ts",
+      "packages/2-mongo-family/5-query-builders/orm/src/exports/index.ts",
+      "packages/2-mongo-family/5-query-builders/query-builder/src/exports/index.ts",
+      "packages/2-mongo-family/6-transport/mongo-lowering/src/exports/index.ts",
+      "packages/2-mongo-family/6-transport/mongo-wire/src/exports/index.ts",
+      "packages/2-mongo-family/7-runtime/src/exports/index.ts",
+      "packages/2-sql-family/1-core/contract/src/index.ts",
+      "packages/2-sql-family/1-core/errors/src/exports/index.ts",
+      "packages/2-sql-family/1-core/operations/src/index.ts",
+      "packages/2-sql-family/1-core/schema-ir/src/index.ts",
+      "packages/2-sql-family/2-authoring/contract-psl/src/exports/index.ts",
+      "packages/2-sql-family/3-tooling/emitter/src/index.ts",
+      "packages/2-sql-family/4-lanes/relational-core/src/index.ts",
+      "packages/2-sql-family/4-lanes/sql-builder/src/index.ts",
+      "packages/2-sql-family/4-lanes/sql-builder/src/runtime/index.ts",
+      "packages/2-sql-family/5-runtime/src/exports/index.ts",
+      "packages/3-extensions/middleware-cache/src/exports/index.ts",
+      "packages/3-extensions/sql-orm-client/src/exports/index.ts",
+      "packages/3-extensions/supabase/src/pack/index.ts",
+      "packages/3-targets/mongo/2-adapter/src/exports/index.ts",
+      "packages/3-targets/postgres/4-codec-testkit/src/index.ts",
+      "packages/3-targets/sqlite/4-codec-testkit/src/index.ts",
+      "packages/9-public/@prisma/orm-better-auth/src/exports/index.ts",
+      "test/utils/src/exports/index.ts"
+    ],
+    "files": 14946,
+    "loc_total": null,
+    "max_depth": 14,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 48963629,
+        "files": 7230,
+        "path": "packages"
+      },
+      {
+        "bytes": 23781570,
+        "files": 3849,
+        "path": "test"
+      },
+      {
+        "bytes": 23453983,
+        "files": 1070,
+        "path": "examples"
+      },
+      {
+        "bytes": 9576824,
+        "files": 763,
+        "path": "projects"
+      },
+      {
+        "bytes": 6649820,
+        "files": 398,
+        "path": "docs"
+      },
+      {
+        "bytes": 5008518,
+        "files": 168,
+        "path": "skills"
+      },
+      {
+        "bytes": 3167504,
+        "files": 547,
+        "path": "upgrade-instructions"
+      },
+      {
+        "bytes": 1696272,
+        "files": 582,
+        "path": "scripts"
+      },
+      {
+        "bytes": 1434093,
+        "files": 31,
+        "path": "."
+      },
+      {
+        "bytes": 703265,
+        "files": 1,
+        "path": "images"
+      },
+      {
+        "bytes": 437555,
+        "files": 28,
+        "path": "drive"
+      },
+      {
+        "bytes": 371827,
+        "files": 54,
+        "path": "skills-contrib"
+      },
+      {
+        "bytes": 214767,
+        "files": 90,
+        "path": ".agents"
+      },
+      {
+        "bytes": 214498,
+        "files": 54,
+        "path": "apps"
+      },
+      {
+        "bytes": 166272,
+        "files": 34,
+        "path": ".github"
+      },
+      {
+        "bytes": 97628,
+        "files": 19,
+        "path": "scorecard"
+      },
+      {
+        "bytes": 15833,
+        "files": 11,
+        "path": "biome-plugins"
+      },
+      {
+        "bytes": 6109,
+        "files": 5,
+        "path": ".claude"
+      },
+      {
+        "bytes": 1199,
+        "files": 7,
+        "path": ".cursor"
+      },
+      {
+        "bytes": 575,
+        "files": 1,
+        "path": ".zed"
+      }
+    ]
+  }
+}
