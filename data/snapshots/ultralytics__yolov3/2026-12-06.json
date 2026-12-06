@@ -1,0 +1,1256 @@
+{
+  "as_of": "2026-12-06T12:01:59Z",
+  "data": {
+    "commits": [
+      {
+        "date": "2026-12-02T10:35:40Z",
+        "sha": "d6a6c6ad02b45b3e98ad10b496a50986a5e7d9bf"
+      },
+      {
+        "date": "2026-12-02T06:46:58Z",
+        "sha": "51c9def807d2619e103eb80f675ba2d47c2c971f"
+      },
+      {
+        "date": "2026-12-01T13:52:07Z",
+        "sha": "117c303294bc4c8983a7b6d3e1afac5a5f7e42bf"
+      },
+      {
+        "date": "2026-12-01T11:45:57Z",
+        "sha": "05f92db164b722ec533f04c3800b32bc66f568c4"
+      },
+      {
+        "date": "2026-11-30T23:01:51Z",
+        "sha": "32ecf7d9c5296e072360f5b08ceb2880c7da0cca"
+      },
+      {
+        "date": "2026-11-30T21:58:14Z",
+        "sha": "313cbc6166a5bc46f1b9ce090d70070de5f93fd7"
+      },
+      {
+        "date": "2026-11-30T21:13:46Z",
+        "sha": "f37404013710060769db4e842c65170ffc365b80"
+      },
+      {
+        "date": "2026-11-07T16:59:48Z",
+        "sha": "34c3f2108b73031647b293a7e73603d90e5a208b"
+      },
+      {
+        "date": "2026-11-04T04:59:24Z",
+        "sha": "938f797f828c4fa28bb5f86fe0fb0ba9e6be6aef"
+      },
+      {
+        "date": "2026-11-01T13:38:59Z",
+        "sha": "9fdccf7b691c1ea00f440e52519fb36eee2c056f"
+      },
+      {
+        "date": "2026-11-01T13:29:50Z",
+        "sha": "c2377e99b3066f0ac50645aa5e11465ea644df23"
+      },
+      {
+        "date": "2026-11-01T13:22:17Z",
+        "sha": "20ae7df8986fb4a756249ea6f0f7cf99547e7e68"
+      },
+      {
+        "date": "2026-11-01T13:21:35Z",
+        "sha": "8721b0f522e350f1d8ccacdb57c5da2b9aa24ef8"
+      },
+      {
+        "date": "2026-10-21T15:58:39Z",
+        "sha": "7b1d6e15c34d61a0202d90988440ec6d7083c3c8"
+      },
+      {
+        "date": "2026-10-17T17:44:39Z",
+        "sha": "7fb61ad6adda02edb5ac35e83739041058ec9726"
+      },
+      {
+        "date": "2026-10-17T17:04:05Z",
+        "sha": "3bcd1e56dbe32c7f29e47febe06ab81594912b77"
+      },
+      {
+        "date": "2026-10-09T15:07:19Z",
+        "sha": "97493de334161fe37c630a4fcf1c83c064526d63"
+      },
+      {
+        "date": "2026-10-06T17:48:19Z",
+        "sha": "9e14913298c1ece6eb6bebf40652f150bf733a85"
+      },
+      {
+        "date": "2026-10-01T09:24:20Z",
+        "sha": "496c3d7d2065b8b1968280d325c1ab4ee09a23c9"
+      },
+      {
+        "date": "2026-10-01T09:24:05Z",
+        "sha": "33272411362624ff5911d0662e17c3218185a024"
+      },
+      {
+        "date": "2026-10-01T09:23:50Z",
+        "sha": "2a9e0e0fed7801f6158fd81fa38d7e8d8fa1bfb9"
+      },
+      {
+        "date": "2026-09-10T05:47:43Z",
+        "sha": "848ef730a20a78d7b7754b80f5e744df4c01bdc8"
+      },
+      {
+        "date": "2026-09-01T16:10:42Z",
+        "sha": "fbd369b56963059df156876d0af13ad817c8dd7a"
+      },
+      {
+        "date": "2026-09-01T16:10:38Z",
+        "sha": "152bd8f1bc21ce0ecfa6441b056b2861c4161b81"
+      },
+      {
+        "date": "2026-08-28T11:04:56Z",
+        "sha": "0b69109596b635cd15124a56fb75e8c83fbfd4ce"
+      },
+      {
+        "date": "2026-08-20T20:13:21Z",
+        "sha": "b41e79e1c23130c4dc678738b96238a2261360e9"
+      },
+      {
+        "date": "2026-08-15T17:32:10Z",
+        "sha": "355119dca69269e884e04227fc9e8b2b939e03ce"
+      },
+      {
+        "date": "2026-08-02T18:57:37Z",
+        "sha": "97b87b1347d6d927d27227d2225140da38e4d308"
+      },
+      {
+        "date": "2026-08-02T18:07:02Z",
+        "sha": "1fd940f36cda5209a9621a7541d8320da7292b9a"
+      },
+      {
+        "date": "2026-08-02T17:17:26Z",
+        "sha": "b552e1e730008eaa752ce9b149c996a772f3275c"
+      },
+      {
+        "date": "2026-08-02T17:17:04Z",
+        "sha": "503bc463aa8c9520ee559dc471dc0181c9c5d0db"
+      },
+      {
+        "date": "2026-07-29T11:11:29Z",
+        "sha": "3ebe9949b009764fb8c89e260033a8eab1f89ad2"
+      },
+      {
+        "date": "2026-07-29T02:10:39Z",
+        "sha": "16973bd790be015d82be8e2ec38654a832eff99b"
+      },
+      {
+        "date": "2026-07-29T00:56:22Z",
+        "sha": "eeeed684bcd01832e8728e4be955bc704e376b89"
+      },
+      {
+        "date": "2026-07-29T00:45:44Z",
+        "sha": "9c0dfd7c9d2111c0c9a4a50feb53985047fd435c"
+      },
+      {
+        "date": "2026-07-29T00:30:31Z",
+        "sha": "53df6234c705091a05ef6d28e8cb77fc826947aa"
+      },
+      {
+        "date": "2026-07-28T22:18:54Z",
+        "sha": "c9a839393d5d4ee464511f92c4fd5cb4b5122bf1"
+      },
+      {
+        "date": "2026-07-28T21:54:10Z",
+        "sha": "fcf66fb4b438e1d42783806e514a5e404b261323"
+      },
+      {
+        "date": "2026-07-28T21:15:54Z",
+        "sha": "2c42a23f80b628cf4472e8cb784b05ec046a5ef3"
+      },
+      {
+        "date": "2026-07-28T21:15:45Z",
+        "sha": "33b8d8643fc34a7dbb18be83dc01cf15bd59c4da"
+      },
+      {
+        "date": "2026-07-28T19:39:48Z",
+        "sha": "c3526c37c10e7fd020e7e757e7fcc31aa9a8def7"
+      },
+      {
+        "date": "2026-07-28T17:54:12Z",
+        "sha": "a37878e8023d0cc7c2d54eb1b9a0c55ae9997693"
+      },
+      {
+        "date": "2026-07-27T01:10:10Z",
+        "sha": "c67d371000efaa7576ffa93cc2b8b3cc24cdf597"
+      },
+      {
+        "date": "2026-07-27T00:48:25Z",
+        "sha": "b7cc8987b4ad8bf391198e00dd1804268804804e"
+      },
+      {
+        "date": "2026-07-27T00:18:12Z",
+        "sha": "3b21e133980b7ec1df3f22250670251bd3c6e63d"
+      },
+      {
+        "date": "2026-07-24T00:09:20Z",
+        "sha": "086971e3d9c1f73038155e1c790d9004b9b4ea10"
+      },
+      {
+        "date": "2026-07-21T06:46:30Z",
+        "sha": "8894ca129b2e88bfc84d6e131c28f2afcd36c675"
+      },
+      {
+        "date": "2026-07-19T14:45:49Z",
+        "sha": "001260165e22ea83b1b3098dcbe929e6139d093d"
+      },
+      {
+        "date": "2026-07-17T10:29:35Z",
+        "sha": "e6f42152a1b5d0b82c79668821c5431cce074ee0"
+      },
+      {
+        "date": "2026-07-17T06:42:40Z",
+        "sha": "7f78e96c56c7b55f0a295a02c4e967db8040cf77"
+      },
+      {
+        "date": "2026-07-12T06:48:57Z",
+        "sha": "a1dbe55933a4303648c43ba5fa9a4d4a0b3933e4"
+      },
+      {
+        "date": "2026-07-09T23:41:47Z",
+        "sha": "528df63cf76b6435681fb4731d1cf3ac4f438f02"
+      },
+      {
+        "date": "2026-07-04T20:44:42Z",
+        "sha": "a5fce39cc155e37993b74791cecbd27a223d0940"
+      },
+      {
+        "date": "2026-07-01T19:53:53Z",
+        "sha": "583867ab7dfea8e7262a814bb3310fcea9eca200"
+      },
+      {
+        "date": "2026-06-28T20:49:01Z",
+        "sha": "ae30babf31829808210bab7ffd3585c1a9bf2ab6"
+      },
+      {
+        "date": "2026-06-20T07:20:18Z",
+        "sha": "1e83373dd01d77e51672d85f13d32e3d0f4bca9b"
+      },
+      {
+        "date": "2026-06-15T19:30:17Z",
+        "sha": "ce40e72a57969d20104fcb3456e9c42a794e8964"
+      },
+      {
+        "date": "2026-06-12T21:04:30Z",
+        "sha": "a70840cfc626ed9f420c1a40cf79336a614dc63a"
+      },
+      {
+        "date": "2026-06-12T20:41:30Z",
+        "sha": "73df7ddc51978ae279bde69780cea8c279b41703"
+      },
+      {
+        "date": "2026-06-11T10:35:35Z",
+        "sha": "7ab566997b4f2793d27ee1ca1844f52f3993e0fe"
+      },
+      {
+        "date": "2026-06-10T18:08:02Z",
+        "sha": "10206e8a0eccdc73cb7f2c5a01f9c8a9c030f174"
+      },
+      {
+        "date": "2026-06-09T22:17:49Z",
+        "sha": "4398ed0c40886eef7b241d02d3fbd4d77e23d2e3"
+      },
+      {
+        "date": "2026-06-09T15:04:46Z",
+        "sha": "c9f6c4195cde87d5956ca8557bfc52049f90dcbb"
+      },
+      {
+        "date": "2026-06-08T21:17:44Z",
+        "sha": "5a2fb401bb88be8dd7d7b9dc24398b52b143d3b1"
+      },
+      {
+        "date": "2026-06-08T20:42:03Z",
+        "sha": "3041a019e557439057231d24427ea3ebccdfce64"
+      },
+      {
+        "date": "2026-06-08T20:09:35Z",
+        "sha": "e395439620586ede2c5608592273af887f517a15"
+      },
+      {
+        "date": "2026-06-08T14:34:58Z",
+        "sha": "a79195b27ea983998ab9676342ade024aaabd92c"
+      },
+      {
+        "date": "2026-06-07T10:16:33Z",
+        "sha": "c0444bade6746860b981a439b8f03020f6f494a9"
+      },
+      {
+        "date": "2026-06-07T09:51:26Z",
+        "sha": "f13483665bf67255954f3977345149bc34f82d7b"
+      },
+      {
+        "date": "2026-06-07T09:18:03Z",
+        "sha": "4479d238d7c850646cb61c0bcac823eddff022bd"
+      },
+      {
+        "date": "2026-06-07T09:03:07Z",
+        "sha": "d27574572f130268c8b7f369bee44059d071b0eb"
+      },
+      {
+        "date": "2026-05-06T16:04:43Z",
+        "sha": "218d6e3a7640327b5bff42b5c7dce574096545a2"
+      },
+      {
+        "date": "2026-05-06T14:47:50Z",
+        "sha": "2b5b857ac74fc365731a4ffa8230d0b14354a166"
+      },
+      {
+        "date": "2026-05-04T14:49:38Z",
+        "sha": "94a0f7c4f26032682af4f6a9ead7928fa504161e"
+      },
+      {
+        "date": "2026-05-03T06:51:47Z",
+        "sha": "ab5ff5b81ff7c8797ad9f2af53b1b7b24a10d4ed"
+      },
+      {
+        "date": "2026-04-27T22:40:08Z",
+        "sha": "fcdbcaae0f0f9e61e0dabd87f0655e2f319e6832"
+      },
+      {
+        "date": "2026-04-27T21:29:58Z",
+        "sha": "934661d1b194c5380d2cc13009075bd022509abb"
+      },
+      {
+        "date": "2026-04-25T13:11:37Z",
+        "sha": "cdd3cea06bd5c2304e7fb8f09a653318949bcf57"
+      },
+      {
+        "date": "2026-04-23T22:27:32Z",
+        "sha": "ccb3cb5d1e4f7f060a5591981831b47155bcaf5c"
+      },
+      {
+        "date": "2026-04-23T22:24:05Z",
+        "sha": "f5256dc0565dba4a9d327d90c27de2d76b7424ef"
+      },
+      {
+        "date": "2026-04-23T21:20:11Z",
+        "sha": "c18d3cd8bbab7891b167e898f24b9a9438d1b7f3"
+      },
+      {
+        "date": "2026-04-16T13:46:08Z",
+        "sha": "0a8af9940457b2c6e0c1bb77442d21891138ce4a"
+      },
+      {
+        "date": "2026-03-18T16:08:25Z",
+        "sha": "5de397bef75c0ee011a7c5e38b480db7d307c0f5"
+      },
+      {
+        "date": "2026-03-16T06:32:25Z",
+        "sha": "347f9d142acf8724a85d54629772934e6cfc1dcb"
+      },
+      {
+        "date": "2026-03-10T11:29:44Z",
+        "sha": "a3e679a3915325dcfebd0a1b5405fcfc3201b542"
+      },
+      {
+        "date": "2026-03-10T11:29:29Z",
+        "sha": "e57569dca92cff842bbce17e892b90dc12e72389"
+      },
+      {
+        "date": "2026-03-10T11:29:14Z",
+        "sha": "351ef3c3cd7b07e625aed1d98ddbb938269610fb"
+      },
+      {
+        "date": "2026-03-10T11:29:02Z",
+        "sha": "01f3c83adc0cc0a91d0981a188e497b86b5c0c62"
+      },
+      {
+        "date": "2026-03-09T06:21:44Z",
+        "sha": "1995ea2d3b05325b95098fd50beef221d5342390"
+      },
+      {
+        "date": "2026-02-09T09:01:07Z",
+        "sha": "772ef92481a66e3270db82f9497a0893470f87b4"
+      },
+      {
+        "date": "2026-02-03T10:29:26Z",
+        "sha": "88a5f79af72c7f04ae1afe993b80d1766ef9f8cc"
+      },
+      {
+        "date": "2026-02-03T10:29:12Z",
+        "sha": "9f188c141af24cb9554d22dfd656b242ba89ecbb"
+      },
+      {
+        "date": "2026-01-19T12:40:20Z",
+        "sha": "5eeb19820110ec6b830a3e0eef364ac25490f857"
+      }
+    ],
+    "contributors": [
+      {
+        "contributions": 2814,
+        "login": "glenn-jocher",
+        "type": "User"
+      },
+      {
+        "contributions": 74,
+        "login": "dependabot[bot]",
+        "type": "Bot"
+      },
+      {
+        "contributions": 15,
+        "login": "UltralyticsAssistant",
+        "type": "User"
+      },
+      {
+        "contributions": 12,
+        "login": "pderrenger",
+        "type": "User"
+      },
+      {
+        "contributions": 11,
+        "login": "pre-commit-ci[bot]",
+        "type": "Bot"
+      },
+      {
+        "contributions": 9,
+        "login": "developer0hye",
+        "type": "User"
+      },
+      {
+        "contributions": 7,
+        "login": "guigarfr",
+        "type": "User"
+      },
+      {
+        "contributions": 5,
+        "login": "jveitchmichaelis",
+        "type": "User"
+      },
+      {
+        "contributions": 5,
+        "login": "perry0418",
+        "type": "User"
+      },
+      {
+        "contributions": 3,
+        "login": "RizwanMunawar",
+        "type": "User"
+      },
+      {
+        "contributions": 3,
+        "login": "Ttayu",
+        "type": "User"
+      },
+      {
+        "contributions": 2,
+        "login": "GabrielBianconi",
+        "type": "User"
+      },
+      {
+        "contributions": 2,
+        "login": "IlyaOvodov",
+        "type": "User"
+      },
+      {
+        "contributions": 2,
+        "login": "Ownmarc",
+        "type": "User"
+      },
+      {
+        "contributions": 2,
+        "login": "dsuess",
+        "type": "User"
+      },
+      {
+        "contributions": 2,
+        "login": "e96031413",
+        "type": "User"
+      },
+      {
+        "contributions": 2,
+        "login": "fatihbaltaci",
+        "type": "User"
+      },
+      {
+        "contributions": 2,
+        "login": "s-mohaghegh97",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "FranciscoReveriano",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "GoogleWiki",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "Laughing-q",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "LinCoce",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "LukeAI",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "NanoCode012",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "NirZarrabi",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "PetervanLunteren",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "RANJITHROSAN17",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "SahilChachra",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "SkalskiP",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "WolffyChen",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "Y-T-G",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "adrianboguszewski",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "alex-fdias",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "changhsinlee",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "d-j-kendall",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "dependabot-preview[bot]",
+        "type": "Bot"
+      },
+      {
+        "contributions": 1,
+        "login": "falaktheoptimist",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "idow09",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "jas-nat",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "jrmh96",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "menggui1993",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "pizzaz93",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "priteshgohil",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "roulbac",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "tjiagoM",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "tshead2",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "wang-xinyu",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "yang-jin-hai",
+        "type": "User"
+      },
+      {
+        "contributions": 1,
+        "login": "ypw-rich",
+        "type": "User"
+      }
+    ],
+    "languages": {
+      "Dockerfile": 2547,
+      "Jupyter Notebook": 17137,
+      "Python": 459641,
+      "Shell": 2571
+    },
+    "releases": [
+      {
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2018-12-11T19:50:16Z",
+        "tag_name": "v1.0"
+      },
+      {
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2019-02-11T17:54:06Z",
+        "tag_name": "v2.0"
+      },
+      {
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2019-03-20T23:19:17Z",
+        "tag_name": "v3.0"
+      },
+      {
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2019-03-31T18:36:03Z",
+        "tag_name": "v4"
+      },
+      {
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2019-04-03T10:38:11Z",
+        "tag_name": "v5"
+      },
+      {
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2019-04-24T15:52:17Z",
+        "tag_name": "v6"
+      },
+      {
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2020-05-04T19:24:57Z",
+        "tag_name": "v7"
+      },
+      {
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2020-11-18T23:20:12Z",
+        "tag_name": "v8"
+      },
+      {
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2020-12-06T17:04:17Z",
+        "tag_name": "v9.0"
+      },
+      {
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2021-01-13T07:10:23Z",
+        "tag_name": "v9.1"
+      },
+      {
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2021-04-12T16:01:32Z",
+        "tag_name": "v9.5.0"
+      },
+      {
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2021-11-14T21:26:56Z",
+        "tag_name": "v9.6.0"
+      }
+    ],
+    "repo": {
+      "archived": false,
+      "created_at": "2018-08-26T08:57:20Z",
+      "default_branch": "master",
+      "description": "PyTorch implementation of YOLOv3, YOLOv3-SPP, and YOLOv3-tiny for real-time object detection with training, validation, inference, and multi-format export.",
+      "forks": 3401,
+      "has_issues": true,
+      "homepage": "https://docs.ultralytics.com/models/yolov3/",
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "open_issues": 2,
+      "owner_login": "ultralytics",
+      "owner_type": "Organization",
+      "pushed_at": "2026-12-02T10:35:41Z",
+      "size_kb": 11518,
+      "stars": 10654,
+      "topics": [
+        "computer-vision",
+        "coreml",
+        "deep-learning",
+        "edge-ai",
+        "inference",
+        "model-export",
+        "model-training",
+        "object-detection",
+        "onnx",
+        "pytorch",
+        "tensorrt",
+        "ultralytics",
+        "yolo",
+        "yolov3"
+      ],
+      "watchers": 145
+    },
+    "tree": {
+      "entries": [
+        {
+          "path": ".dockerignore",
+          "size": 3565,
+          "type": "blob"
+        },
+        {
+          "path": ".github",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/bug-report.yml",
+          "size": 3019,
+          "type": "blob"
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/config.yml",
+          "size": 609,
+          "type": "blob"
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/feature-request.yml",
+          "size": 1884,
+          "type": "blob"
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/question.yml",
+          "size": 1361,
+          "type": "blob"
+        },
+        {
+          "path": ".github/dependabot.yml",
+          "size": 605,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": ".github/workflows/ci-testing.yml",
+          "size": 3136,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/cla.yml",
+          "size": 1038,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/docker.yml",
+          "size": 2499,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/format.yml",
+          "size": 3455,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/links.yml",
+          "size": 3944,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/merge-main-into-prs.yml",
+          "size": 3647,
+          "type": "blob"
+        },
+        {
+          "path": ".github/workflows/stale.yml",
+          "size": 2614,
+          "type": "blob"
+        },
+        {
+          "path": ".gitignore",
+          "size": 3981,
+          "type": "blob"
+        },
+        {
+          "path": "AGENTS.md",
+          "size": 7637,
+          "type": "blob"
+        },
+        {
+          "path": "CITATION.cff",
+          "size": 372,
+          "type": "blob"
+        },
+        {
+          "path": "CLAUDE.md",
+          "size": 9,
+          "type": "blob"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "size": 5531,
+          "type": "blob"
+        },
+        {
+          "path": "LICENSE",
+          "size": 34523,
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "size": 19176,
+          "type": "blob"
+        },
+        {
+          "path": "README.zh-CN.md",
+          "size": 18426,
+          "type": "blob"
+        },
+        {
+          "path": "benchmarks.py",
+          "size": 11411,
+          "type": "blob"
+        },
+        {
+          "path": "data",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "data/Argoverse.yaml",
+          "size": 3372,
+          "type": "blob"
+        },
+        {
+          "path": "data/GlobalWheat2020.yaml",
+          "size": 2201,
+          "type": "blob"
+        },
+        {
+          "path": "data/Objects365.yaml",
+          "size": 9423,
+          "type": "blob"
+        },
+        {
+          "path": "data/SKU-110K.yaml",
+          "size": 2556,
+          "type": "blob"
+        },
+        {
+          "path": "data/VOC.yaml",
+          "size": 3727,
+          "type": "blob"
+        },
+        {
+          "path": "data/VisDrone.yaml",
+          "size": 3206,
+          "type": "blob"
+        },
+        {
+          "path": "data/coco.yaml",
+          "size": 2625,
+          "type": "blob"
+        },
+        {
+          "path": "data/coco128.yaml",
+          "size": 2127,
+          "type": "blob"
+        },
+        {
+          "path": "data/hyps",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "data/hyps/hyp.Objects365.yaml",
+          "size": 1780,
+          "type": "blob"
+        },
+        {
+          "path": "data/hyps/hyp.VOC.yaml",
+          "size": 2262,
+          "type": "blob"
+        },
+        {
+          "path": "data/hyps/hyp.no-augmentation.yaml",
+          "size": 1858,
+          "type": "blob"
+        },
+        {
+          "path": "data/hyps/hyp.scratch-high.yaml",
+          "size": 1829,
+          "type": "blob"
+        },
+        {
+          "path": "data/hyps/hyp.scratch-low.yaml",
+          "size": 1833,
+          "type": "blob"
+        },
+        {
+          "path": "data/hyps/hyp.scratch-med.yaml",
+          "size": 1831,
+          "type": "blob"
+        },
+        {
+          "path": "data/images",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "data/images/bus.jpg",
+          "size": 487438,
+          "type": "blob"
+        },
+        {
+          "path": "data/images/zidane.jpg",
+          "size": 168949,
+          "type": "blob"
+        },
+        {
+          "path": "data/scripts",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "data/scripts/download_weights.sh",
+          "size": 503,
+          "type": "blob"
+        },
+        {
+          "path": "data/scripts/get_coco.sh",
+          "size": 1450,
+          "type": "blob"
+        },
+        {
+          "path": "data/scripts/get_coco128.sh",
+          "size": 618,
+          "type": "blob"
+        },
+        {
+          "path": "data/xView.yaml",
+          "size": 5383,
+          "type": "blob"
+        },
+        {
+          "path": "detect.py",
+          "size": 23180,
+          "type": "blob"
+        },
+        {
+          "path": "export.py",
+          "size": 38732,
+          "type": "blob"
+        },
+        {
+          "path": "hubconf.py",
+          "size": 10899,
+          "type": "blob"
+        },
+        {
+          "path": "models",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "models/__init__.py",
+          "size": 70,
+          "type": "blob"
+        },
+        {
+          "path": "models/common.py",
+          "size": 49261,
+          "type": "blob"
+        },
+        {
+          "path": "models/experimental.py",
+          "size": 5784,
+          "type": "blob"
+        },
+        {
+          "path": "models/yolo.py",
+          "size": 17703,
+          "type": "blob"
+        },
+        {
+          "path": "models/yolov3-spp.yaml",
+          "size": 1938,
+          "type": "blob"
+        },
+        {
+          "path": "models/yolov3-tiny.yaml",
+          "size": 1577,
+          "type": "blob"
+        },
+        {
+          "path": "models/yolov3.yaml",
+          "size": 1921,
+          "type": "blob"
+        },
+        {
+          "path": "pyproject.toml",
+          "size": 4746,
+          "type": "blob"
+        },
+        {
+          "path": "requirements.txt",
+          "size": 2554,
+          "type": "blob"
+        },
+        {
+          "path": "train.py",
+          "size": 39466,
+          "type": "blob"
+        },
+        {
+          "path": "tutorial.ipynb",
+          "size": 17137,
+          "type": "blob"
+        },
+        {
+          "path": "utils",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "utils/__init__.py",
+          "size": 1289,
+          "type": "blob"
+        },
+        {
+          "path": "utils/activations.py",
+          "size": 5081,
+          "type": "blob"
+        },
+        {
+          "path": "utils/augmentations.py",
+          "size": 12728,
+          "type": "blob"
+        },
+        {
+          "path": "utils/autoanchor.py",
+          "size": 7491,
+          "type": "blob"
+        },
+        {
+          "path": "utils/autobatch.py",
+          "size": 3535,
+          "type": "blob"
+        },
+        {
+          "path": "utils/callbacks.py",
+          "size": 2450,
+          "type": "blob"
+        },
+        {
+          "path": "utils/dataloaders.py",
+          "size": 40014,
+          "type": "blob"
+        },
+        {
+          "path": "utils/docker",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "utils/docker/Dockerfile",
+          "size": 2547,
+          "type": "blob"
+        },
+        {
+          "path": "utils/docker/Dockerfile-arm64",
+          "size": 1836,
+          "type": "blob"
+        },
+        {
+          "path": "utils/docker/Dockerfile-cpu",
+          "size": 1836,
+          "type": "blob"
+        },
+        {
+          "path": "utils/downloads.py",
+          "size": 5231,
+          "type": "blob"
+        },
+        {
+          "path": "utils/general.py",
+          "size": 34620,
+          "type": "blob"
+        },
+        {
+          "path": "utils/loggers",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "utils/loggers/__init__.py",
+          "size": 17983,
+          "type": "blob"
+        },
+        {
+          "path": "utils/loggers/clearml",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "utils/loggers/clearml/README.md",
+          "size": 12265,
+          "type": "blob"
+        },
+        {
+          "path": "utils/loggers/clearml/__init__.py",
+          "size": 70,
+          "type": "blob"
+        },
+        {
+          "path": "utils/loggers/clearml/clearml_utils.py",
+          "size": 7763,
+          "type": "blob"
+        },
+        {
+          "path": "utils/loggers/clearml/hpo.py",
+          "size": 5367,
+          "type": "blob"
+        },
+        {
+          "path": "utils/loggers/comet",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "utils/loggers/comet/README.md",
+          "size": 10002,
+          "type": "blob"
+        },
+        {
+          "path": "utils/loggers/comet/__init__.py",
+          "size": 21626,
+          "type": "blob"
+        },
+        {
+          "path": "utils/loggers/comet/comet_utils.py",
+          "size": 4050,
+          "type": "blob"
+        },
+        {
+          "path": "utils/loggers/comet/hpo.py",
+          "size": 6711,
+          "type": "blob"
+        },
+        {
+          "path": "utils/loggers/comet/optimizer_config.json",
+          "size": 2425,
+          "type": "blob"
+        },
+        {
+          "path": "utils/loggers/wandb",
+          "size": 0,
+          "type": "tree"
+        },
+        {
+          "path": "utils/loggers/wandb/__init__.py",
+          "size": 70,
+          "type": "blob"
+        },
+        {
+          "path": "utils/loggers/wandb/wandb_utils.py",
+          "size": 6904,
+          "type": "blob"
+        },
+        {
+          "path": "utils/loss.py",
+          "size": 10882,
+          "type": "blob"
+        },
+        {
+          "path": "utils/metrics.py",
+          "size": 9530,
+          "type": "blob"
+        },
+        {
+          "path": "utils/plots.py",
+          "size": 12227,
+          "type": "blob"
+        },
+        {
+          "path": "utils/torch_utils.py",
+          "size": 13217,
+          "type": "blob"
+        },
+        {
+          "path": "utils/triton.py",
+          "size": 3681,
+          "type": "blob"
+        },
+        {
+          "path": "val.py",
+          "size": 30615,
+          "type": "blob"
+        }
+      ],
+      "truncated": false
+    }
+  },
+  "fetched_at": "2026-12-06T12:02:01Z",
+  "notes": [
+    {
+      "reason": "GitHub 无公开 API；L0 标注为未获得，不估算",
+      "source": "used_by",
+      "status": "unavailable"
+    }
+  ],
+  "owner": "ultralytics",
+  "repo": "yolov3",
+  "sha256": "04f67221950688bc45cd61b91004288c765543ebb453deb11f8534043ca5b37f"
+}
