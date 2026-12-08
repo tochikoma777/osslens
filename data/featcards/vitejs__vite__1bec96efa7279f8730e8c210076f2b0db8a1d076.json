@@ -1,0 +1,464 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "MIT",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 2422,
+    "analyzed_at": "2026-12-08T00:26:45Z",
+    "channel": "classic",
+    "commit": "1bec96efa7279f8730e8c210076f2b0db8a1d076",
+    "created_at": "2020-04-21T05:03:57Z",
+    "repo": "vitejs/vite"
+  },
+  "lang": {
+    "shares": {
+      "Astro": 0.0,
+      "CSS": 0.0226,
+      "HTML": 0.0419,
+      "JavaScript": 0.086,
+      "Less": 0.0005,
+      "Pug": 0.0,
+      "SCSS": 0.001,
+      "Sass": 0.0,
+      "Shell": 0.0001,
+      "Stylus": 0.0001,
+      "SugarSS": 0.0001,
+      "Svelte": 0.0016,
+      "TypeScript": 0.8442,
+      "Vue": 0.0018
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 1256,
+    "commits_90d": 341,
+    "contributors": 431,
+    "forks": 9659,
+    "last_commit": "2026-12-07T13:04:41Z",
+    "open_issues": 853,
+    "release_count_365d": 100,
+    "stars": 84522,
+    "top10_share": 0.7569,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.2204,
+    "days_since_commit": 1,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "1bec96efa7279f8730e8c210076f2b0db8a1d076",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "588718673f32a3691b8e75b93fb4c2f8e8bc9a6dc0bf61794ba7b6c006594111"
+      },
+      {
+        "path": "packages/create-vite/README.md",
+        "sha256": "d1bb6f21709aaf9afd746f6c57d8c36f415f902eba5a076a037dab0df56a8d84"
+      },
+      {
+        "path": "packages/create-vite/template-qwik-ts/README.md",
+        "sha256": "87b7ec694e39fc90871b71c492a7bddbd3754ac3747fedc38a3cbdf77052f680"
+      },
+      {
+        "path": "packages/create-vite/template-qwik/README.md",
+        "sha256": "87b7ec694e39fc90871b71c492a7bddbd3754ac3747fedc38a3cbdf77052f680"
+      },
+      {
+        "path": "packages/create-vite/template-react-ts/README.md",
+        "sha256": "d1d4f9154171d92bcd53e85760f3453ad592e2625b2194e5f618c40630731e40"
+      },
+      {
+        "path": "packages/create-vite/template-react/README.md",
+        "sha256": "1f8fa46483b514305f44e34a47e85e88428c3a667c9494e1583628ef18d7bc79"
+      },
+      {
+        "path": "packages/create-vite/template-solid-ts/README.md",
+        "sha256": "f511af08a528ca822ad537c8111d2b5c420f669074bbf591ebad3d77647fb0f0"
+      },
+      {
+        "path": "packages/create-vite/template-solid/README.md",
+        "sha256": "f511af08a528ca822ad537c8111d2b5c420f669074bbf591ebad3d77647fb0f0"
+      },
+      {
+        "path": "packages/create-vite/template-svelte-ts/README.md",
+        "sha256": "2846a9d94ccb90e4ac8016686f7137ebb08480aed2e2f6f9f185a28ce0016469"
+      },
+      {
+        "path": "packages/create-vite/template-svelte/README.md",
+        "sha256": "b85ed7fc880451281fe069239ab260c47fa386a378a94b957a830c63f4d96047"
+      },
+      {
+        "path": "packages/create-vite/template-vue-ts/README.md",
+        "sha256": "7cdf486b009cc44709f0b33e45f2a2007f37e5f46ac98fe2aab46c8129318929"
+      },
+      {
+        "path": "packages/create-vite/template-vue/README.md",
+        "sha256": "309627dbb136135f84b9e5d12c06b4261b9b1f8cb169f8cdb8023f867b7a4165"
+      },
+      {
+        "path": "packages/plugin-legacy/README.md",
+        "sha256": "79bcd6d0f132a42a5190a45ae67148a5dcd36bd21f69ade9ef269beff33eb56e"
+      },
+      {
+        "path": "packages/vite/README.md",
+        "sha256": "01cebf4365cd21396688c4dcb0dc8d360ccbafb3a36735d3849c5d8efd3cd060"
+      },
+      {
+        "path": "packages/vite/src/node/ssr/runtime/__tests__/fixtures/cyclic2/README.md",
+        "sha256": "0e6ae95c2da9351a14d903c3c3bc0049b803883673c6bc77608252cbf499bc12"
+      },
+      {
+        "path": "packages/vite/src/node/ssr/runtime/__tests__/fixtures/cyclic2/test7/README.md",
+        "sha256": "7982efdfab3fad77e887ac762f8d026092ab0abc24f1d10b2e51ee5022b84f26"
+      },
+      {
+        "path": "playground/ssr-bundled-dev/src/circular-dep-init/README.md",
+        "sha256": "f353d328272899123ac078cef694ab52eb7805c8e55c236c1fbd65e790b66a9e"
+      },
+      {
+        "path": "playground/ssr-bundled-dev/src/forked-deadlock/README.md",
+        "sha256": "533925815e4858559f9b9034d4b4d9dda814d313a24fd95ca56347e7a0625661"
+      },
+      {
+        "path": "playground/ssr/src/circular-dep-init/README.md",
+        "sha256": "f353d328272899123ac078cef694ab52eb7805c8e55c236c1fbd65e790b66a9e"
+      },
+      {
+        "path": "playground/ssr/src/forked-deadlock/README.md",
+        "sha256": "533925815e4858559f9b9034d4b4d9dda814d313a24fd95ca56347e7a0625661"
+      }
+    ],
+    "tarball_sha256": "1d5cd8bbc2820b392e994d28a0cb5c6586af870aee6dd8ff3720171b098de6f8"
+  },
+  "structure": {
+    "bytes": 18230237,
+    "entrypoints": [
+      "docs/.vitepress/theme/index.ts",
+      "packages/create-vite/index.js",
+      "packages/create-vite/src/index.ts",
+      "packages/plugin-legacy/src/index.ts",
+      "packages/vite/src/module-runner/index.ts",
+      "packages/vite/src/module-runner/sourcemap/index.ts",
+      "packages/vite/src/node/__tests__/fixtures/alias-special-pattern/$$/index.js",
+      "packages/vite/src/node/__tests__/fixtures/alias-special-pattern/$&/index.js",
+      "packages/vite/src/node/__tests__/fixtures/cjs-ssr-dep/index.js",
+      "packages/vite/src/node/__tests__/fixtures/config/native-compat/directory-index/plugins/index.js",
+      "packages/vite/src/node/__tests__/fixtures/glob-exports/node_modules/my-pkg/dist/index.js",
+      "packages/vite/src/node/__tests__/packages/child/index.js",
+      "packages/vite/src/node/__tests__/packages/parent/index.ts",
+      "packages/vite/src/node/__tests__/plugins/fixtures/license/dep-licence-cc0/index.js",
+      "packages/vite/src/node/__tests__/plugins/fixtures/license/dep-license-mit/index.js",
+      "packages/vite/src/node/__tests__/plugins/fixtures/license/dep-license-type-marker/build/devtools/index.js",
+      "packages/vite/src/node/__tests__/plugins/fixtures/license/dep-license-type-marker/build/esm/index.js",
+      "packages/vite/src/node/__tests__/plugins/fixtures/license/dep-nested-license-isc/index.js",
+      "packages/vite/src/node/__tests__/plugins/importGlob/fixture-a/index.ts",
+      "packages/vite/src/node/__tests__/plugins/importGlob/fixture-a/modules/index.ts",
+      "packages/vite/src/node/__tests__/plugins/importGlob/fixture-b/index.ts",
+      "packages/vite/src/node/index.ts",
+      "packages/vite/src/node/optimizer/index.ts",
+      "packages/vite/src/node/plugins/index.ts",
+      "packages/vite/src/node/server/index.ts",
+      "packages/vite/src/node/ssr/index.ts",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/cyclic2/test1/index.js",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/cyclic2/test2/index.js",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/cyclic2/test3/index.js",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/cyclic2/test4/index.js",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/cyclic2/test5/index.js",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/cyclic2/test6/index.js",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/cyclic2/test7/dom/index.js",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/cyclic2/test9/index.js",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/execution-order-re-export/index.js",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/live-binding/test1/index.js",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/live-binding/test2/index.js",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/live-binding/test3/index.js",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/live-binding/test4/index.js",
+      "packages/vite/src/node/ssr/runtime/__tests__/fixtures/tla-circular/index.js",
+      "playground/alias/dir/module/index.js",
+      "playground/assets-sanitize/index.js",
+      "playground/chunk-importmap/index.js",
+      "playground/cli-module/index.js",
+      "playground/cli/index.js",
+      "playground/csp/index.js",
+      "playground/css-codesplit/order/index.js",
+      "playground/css-dynamic-import/index.js",
+      "playground/css-no-codesplit/index.js",
+      "playground/css-sourcemap/index.js",
+      "playground/css/async/index.js",
+      "playground/css/css-dep-exports/index.js",
+      "playground/css/css-dep/index.js",
+      "playground/css/css-js-dep/index.js",
+      "playground/css/pkg-dep/index.js",
+      "playground/css/treeshake-module/index.js",
+      "playground/css/treeshake-scoped/index.js",
+      "playground/define/commonjs-dep/index.js",
+      "playground/dynamic-import-inline/src/index.js",
+      "playground/dynamic-import/(app)/nest/index.js",
+      "playground/dynamic-import/cjs-dynamic-importer-ambiguous/index.js",
+      "playground/dynamic-import/cjs-dynamic-importer-cjs/index.js",
+      "playground/dynamic-import/dep-cjs-compiled-from-cjs/index.js",
+      "playground/dynamic-import/dep-cjs-compiled-from-esm/index.js",
+      "playground/dynamic-import/dep-cjs-plain-object/index.js",
+      "playground/dynamic-import/dep-cjs-umd/index.js",
+      "playground/dynamic-import/dep-cjs-with-es-module-flag/index.js",
+      "playground/dynamic-import/dep-esm-named/index.js",
+      "playground/dynamic-import/nested/index.js",
+      "playground/dynamic-import/pkg/index.js",
+      "playground/env/index.js",
+      "playground/external/dep-that-imports/index.js",
+      "playground/external/dep-that-requires/index.js",
+      "playground/forward-console/fixtures/throw-dep/index.js",
+      "playground/glob-import/root/dir/index.js",
+      "playground/glob-import/root/escape/(parenthesis)/mod/index.js",
+      "playground/glob-import/root/escape/[brackets]/mod/index.js",
+      "playground/glob-import/root/escape/{curlies}/mod/index.js",
+      "playground/glob-import/root/import-meta-glob-pkg/index.js",
+      "playground/glob-import/root/subpath-imports-sub/index.js",
+      "playground/hmr-ssr/accept-exports/dynamic-imports/index.ts",
+      "playground/hmr-ssr/accept-exports/main-accepted/index.ts",
+      "playground/hmr-ssr/accept-exports/main-non-accepted/index.ts",
+      "playground/hmr-ssr/accept-exports/side-effects/index.ts",
+      "playground/hmr-ssr/accept-exports/star-imports/index.ts",
+      "playground/hmr-ssr/accept-exports/unused-exports/index.ts",
+      "playground/hmr-ssr/circular/index.js",
+      "playground/hmr-ssr/counter/index.ts",
+      "playground/hmr-ssr/file-delete-restore/index.js",
+      "playground/hmr-ssr/importing-updated/index.js",
+      "playground/hmr-ssr/intermediate-file-delete/index.js",
+      "playground/hmr-ssr/invalidation-circular-deps/index.js",
+      "playground/hmr-ssr/missing-import/index.js",
+      "playground/hmr-ssr/non-tested/index.js",
+      "playground/hmr-ssr/queries/index.js",
+      "playground/hmr-ssr/self-accept-within-circular/index.js",
+      "playground/hmr-ssr/soft-invalidation/index.js",
+      "playground/hmr/accept-exports/unused-exports/index.ts",
+      "playground/hmr/circular/index.js",
+      "playground/hmr/counter/index.ts",
+      "playground/hmr/file-delete-restore/index.js",
+      "playground/hmr/importing-updated/index.js",
+      "playground/hmr/intermediate-file-delete/index.js",
+      "playground/hmr/invalidation-circular-deps/index.js",
+      "playground/hmr/orphan-no-boundary/index.js",
+      "playground/hmr/orphan-reimport/index.js",
+      "playground/hmr/prune/index.js",
+      "playground/hmr/self-accept-within-circular/index.js",
+      "playground/hmr/soft-invalidation/index.js",
+      "playground/import-attribute/import-attribute-dep/index.js",
+      "playground/js-sourcemap/dep-class-field-sourcemap-babel/index.js",
+      "playground/js-sourcemap/dep-class-field-sourcemap-oxc/index.js",
+      "playground/js-sourcemap/dep-malicious-sourcemap/index.js",
+      "playground/js-sourcemap/dep-optimized-malicious/index.js",
+      "playground/js-sourcemap/importee-pkg/index.js",
+      "playground/json/dep-json-require/index.js",
+      "playground/minify/dir/module/index.js",
+      "playground/multiple-entrypoints/index.js",
+      "playground/nested-deps/self-referencing/index.js",
+      "playground/nested-deps/self-referencing/test/index.js",
+      "playground/nested-deps/test-package-a/index.js",
+      "playground/nested-deps/test-package-b/index.js",
+      "playground/nested-deps/test-package-b/node_modules/test-package-a/index.js",
+      "playground/nested-deps/test-package-c/index.js",
+      "playground/nested-deps/test-package-d/index.js",
+      "playground/nested-deps/test-package-d/test-package-d-nested/index.js",
+      "playground/nested-deps/test-package-e/index.js",
+      "playground/nested-deps/test-package-e/test-package-e-excluded/index.js",
+      "playground/nested-deps/test-package-e/test-package-e-included/index.js",
+      "playground/nested-deps/test-package-f/index.js",
+      "playground/optimize-deps-no-discovery/dep-no-discovery/index.js",
+      "playground/optimize-deps/added-in-entries/index.js",
+      "playground/optimize-deps/dep-alias-using-absolute-path/index.js",
+      "playground/optimize-deps/dep-browser-false/index.js",
+      "playground/optimize-deps/dep-cjs-browser-field-bare/index.js",
+      "playground/optimize-deps/dep-cjs-browser-field/index.js",
+      "playground/optimize-deps/dep-cjs-compiled-from-cjs/index.js",
+      "playground/optimize-deps/dep-cjs-compiled-from-esm/index.js",
+      "playground/optimize-deps/dep-cjs-external-package-omit-js-suffix/index.js",
+      "playground/optimize-deps/dep-cjs-for-injected-import/index.js",
+      "playground/optimize-deps/dep-cjs-require-css-main-field/index.js",
+      "playground/optimize-deps/dep-cjs-with-assets/index.js",
+      "playground/optimize-deps/dep-cjs-with-es-module-flag/index.js",
+      "playground/optimize-deps/dep-cjs-with-external-deps/index.js",
+      "playground/optimize-deps/dep-esbuild-plugin-transform/index.js",
+      "playground/optimize-deps/dep-esm-dummy-node-builtin/index.js",
+      "playground/optimize-deps/dep-esm-external/index.js",
+      "playground/optimize-deps/dep-incompatible/index.js",
+      "playground/optimize-deps/dep-linked/index.js",
+      "playground/optimize-deps/dep-lodash-clonedeep/index.js",
+      "playground/optimize-deps/dep-lodash-es/index.js",
+      "playground/optimize-deps/dep-lodash/index.js",
+      "playground/optimize-deps/dep-node-env/index.js",
+      "playground/optimize-deps/dep-non-optimized/index.js",
+      "playground/optimize-deps/dep-optimize-exports-with-glob/index.js",
+      "playground/optimize-deps/dep-optimize-exports-with-root-glob/index.js",
+      "playground/optimize-deps/dep-optimize-with-glob/index.js",
+      "playground/optimize-deps/dep-ts-enum/index.ts",
+      "playground/optimize-deps/dep-with-asset-ext/dep2/index.js",
+      "playground/optimize-deps/dep-with-assets/index.js",
+      "playground/optimize-deps/dep-with-assets/nested/index.js",
+      "playground/optimize-deps/dep-with-builtin-module-cjs/index.js",
+      "playground/optimize-deps/dep-with-builtin-module-esm/index.js",
+      "playground/optimize-deps/dep-with-dynamic-import/index.js",
+      "playground/optimize-deps/dep-with-excluded-optional-peer-dep-cjs/index.js",
+      "playground/optimize-deps/dep-with-injected-import/index.js",
+      "playground/optimize-deps/dep-with-optional-peer-dep-cjs/index.js",
+      "playground/optimize-deps/dep-with-optional-peer-dep-submodule/index.js",
+      "playground/optimize-deps/dep-with-optional-peer-dep/index.js",
+      "playground/optimize-deps/dep-with-subpath-imports/index.js",
+      "playground/optimize-deps/longfilename/index.js",
+      "playground/optimize-deps/nested-exclude/index.js",
+      "playground/optimize-deps/nested-include/index.js",
+      "playground/optimize-missing-deps/missing-dep/index.js",
+      "playground/optimize-missing-deps/multi-entry-dep/index.js",
+      "playground/preload/dep-a/index.js",
+      "playground/preload/dep-including-a/index.js",
+      "playground/preserve-symlinks/module-a/src/index.js",
+      "playground/resolve-linked/src/index.js",
+      "playground/resolve-tsconfig-paths/src/nested/index.ts",
+      "playground/resolve/browser-field/no-ext-index/index.js",
+      "playground/resolve/browser-module-field1/index.js",
+      "playground/resolve/custom-browser-main-field/index.js",
+      "playground/resolve/custom-condition/index.js",
+      "playground/resolve/custom-main-field/index.js",
+      "playground/resolve/dir-with-ext/index.js",
+      "playground/resolve/dir/index.js",
+      "playground/resolve/exports-and-nested-scope/index.js",
+      "playground/resolve/exports-from-root/index.js",
+      "playground/resolve/exports-legacy-fallback/dir/index.js",
+      "playground/resolve/exports-legacy-fallback/index.js",
+      "playground/resolve/exports-with-module-condition/index.js",
+      "playground/resolve/imports-path/.dot-prefixed/index.js",
+      "playground/resolve/imports-path/double-hash/index.js",
+      "playground/resolve/imports-path/other-pkg/nest/index.js",
+      "playground/resolve/imports-path/root-slash/index.js",
+      "playground/resolve/imports-path/slash/index.js",
+      "playground/resolve/imports-path/star/index.js",
+      "playground/resolve/side-effects-glob/index.js",
+      "playground/resolve/ts-extension/index.ts",
+      "playground/resolve/util/index.js",
+      "playground/ssr-alias/alias-original/index.js",
+      "playground/ssr-bundled-dev/src/circular-import/index.js",
+      "playground/ssr-bundled-dev/src/circular-import2/index.js",
+      "playground/ssr-css/css-dep/index.js",
+      "playground/ssr-deps/define-properties-exports/index.js",
+      "playground/ssr-deps/define-property-exports/index.js",
+      "playground/ssr-deps/external-entry/index.js",
+      "playground/ssr-deps/external-using-external-entry/index.js",
+      "playground/ssr-deps/forwarded-export/index.js",
+      "playground/ssr-deps/import-builtin-cjs/index.js",
+      "playground/ssr-deps/linked-no-external/index.js",
+      "playground/ssr-deps/nested-exclude/index.js",
+      "playground/ssr-deps/nested-external-cjs/index.js",
+      "playground/ssr-deps/nested-external/index.js",
+      "playground/ssr-deps/nested-include/index.js",
+      "playground/ssr-deps/no-external-cjs/index.js",
+      "playground/ssr-deps/non-optimized-with-nested-external/index.js",
+      "playground/ssr-deps/object-assigned-exports/index.js",
+      "playground/ssr-deps/only-object-assigned-exports/index.js",
+      "playground/ssr-deps/optimized-cjs-with-nested-external/index.js",
+      "playground/ssr-deps/optimized-with-nested-external/index.js",
+      "playground/ssr-deps/pkg-exports/index.js",
+      "playground/ssr-deps/primitive-export/index.js",
+      "playground/ssr-deps/read-file-content/index.js",
+      "playground/ssr-deps/require-absolute/index.js",
+      "playground/ssr-deps/ts-transpiled-exports/index.js",
+      "playground/ssr-resolve/deep-import/foo/index.js",
+      "playground/ssr-resolve/deep-import/index.js",
+      "playground/ssr-resolve/entries/dir/index.js",
+      "playground/ssr-resolve/pkg-exports/index.js",
+      "playground/ssr-resolve/pkg-module-sync/index.js",
+      "playground/ssr/src/circular-import/index.js",
+      "playground/ssr/src/circular-import2/index.js",
+      "playground/transform-plugin/index.js",
+      "playground/worker/dep-self-reference-url-worker/index.js",
+      "playground/worker/dep-to-optimize/index.js"
+    ],
+    "files": 3028,
+    "loc_total": null,
+    "max_depth": 12,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 11673671,
+        "files": 149,
+        "path": "docs"
+      },
+      {
+        "bytes": 4037037,
+        "files": 902,
+        "path": "packages"
+      },
+      {
+        "bytes": 1901937,
+        "files": 1926,
+        "path": "playground"
+      },
+      {
+        "bytes": 535786,
+        "files": 15,
+        "path": "."
+      },
+      {
+        "bytes": 64076,
+        "files": 24,
+        "path": ".github"
+      },
+      {
+        "bytes": 9858,
+        "files": 8,
+        "path": "scripts"
+      },
+      {
+        "bytes": 7872,
+        "files": 4,
+        "path": "patches"
+      }
+    ]
+  }
+}
