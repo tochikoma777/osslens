@@ -1,6 +1,6 @@
 # osslens 静态站点索引
 
-- 基准时间 (as-of)：2026-12-06T11:59:17Z
+- 基准时间 (as-of)：2026-12-08T00:26:45Z
 - 产物：纯静态 HTML/MD；无后端、无外部 JS/CDN、零 LLM、零网络
 - 真源：`reports/*.md` · `data/featcards/` · `patterns/library.yaml` · `data/costs/costs.jsonl` · `data/abstract/runs.jsonl`（站点只读）
 
@@ -48,6 +48,7 @@
 | tracel-ai/burn | 2026-11-30T13:49:43Z | fast | [报告页](report-tracel-ai__burn__2026-11-30.html) · [源 MD](../reports/tracel-ai__burn__2026-11-30.md) |
 | triton-inference-server/server | 2026-12-02T08:43:19Z | fast | [报告页](report-triton-inference-server__server__2026-12-02.html) · [源 MD](../reports/triton-inference-server__server__2026-12-02.md) |
 | vercel/turborepo | 2026-11-22T11:29:53Z | off（降级：本周配额已用满） | [报告页](report-vercel__turborepo__2026-11-22.html) · [源 MD](../reports/vercel__turborepo__2026-11-22.md) |
+| vitejs/vite | 2026-12-08T00:26:45Z | fast | [报告页](report-vitejs__vite__2026-12-08.html) · [源 MD](../reports/vitejs__vite__2026-12-08.md) |
 | vllm-project/vllm | 2026-11-18T00:00:00Z | fast | [报告页](report-vllm-project__vllm__2026-11-18.html) · [源 MD](../reports/vllm-project__vllm__2026-11-18.md) |
 
 ## 特征卡
@@ -84,6 +85,7 @@
 | tracel-ai/burn | `0f6efbf167c1` | classic | 1 |
 | triton-inference-server/server | `96b25933c886` | classic | 3 |
 | vercel/turborepo | `b911d19d45f6` | classic | 0 |
+| vitejs/vite | `1bec96efa727` | classic | 0 |
 | vllm-project/vllm | `11199bcb7872` | classic | 0 |
 | vllm-project/vllm | `4dbd382be7e2` | classic | 20 |
 
