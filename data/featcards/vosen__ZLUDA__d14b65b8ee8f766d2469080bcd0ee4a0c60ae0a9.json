@@ -1,0 +1,298 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": false,
+    "license": "Apache-2.0",
+    "org_type": "personal"
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [
+      "cuda",
+      "hip"
+    ],
+    "lock_in_score": null,
+    "vendors": [
+      "amd",
+      "nvidia"
+    ]
+  },
+  "identity": {
+    "age_days": 2531,
+    "analyzed_at": "2026-12-10T01:24:50Z",
+    "channel": "classic",
+    "commit": "d14b65b8ee8f766d2469080bcd0ee4a0c60ae0a9",
+    "created_at": "2020-01-05T18:26:03Z",
+    "repo": "vosen/ZLUDA"
+  },
+  "lang": {
+    "shares": {
+      "C": 0.0087,
+      "C#": 0.0001,
+      "C++": 0.0062,
+      "Dockerfile": 0.0002,
+      "LLVM": 0.0428,
+      "Python": 0.0004,
+      "Rust": 0.9416
+    }
+  },
+  "limitations": [
+    "证据来自 19 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 73,
+    "commits_90d": 12,
+    "contributors": 18,
+    "forks": 987,
+    "last_commit": "2026-12-09T19:03:38Z",
+    "open_issues": 169,
+    "release_count_365d": 74,
+    "stars": 15273,
+    "top10_share": 0.9862,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.7699,
+    "days_since_commit": 1,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "d14b65b8ee8f766d2469080bcd0ee4a0c60ae0a9",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "27cea2ceafd59b0e378564fa6cb83861cb3a01c511bbae69bb4cd9372d87ebcd"
+      },
+      {
+        "path": "compiler/src/main.rs",
+        "sha256": "3dcec1bd0849e2fcf645b4c711090c2fd0bc1677047b02c8d2ebaf9cb7a538d1"
+      },
+      {
+        "path": "cuda_check/src/main.rs",
+        "sha256": "67a65a36f780f421f5f7251dc44bc9eff554d37a92413f9dc388b6e63d9ba705"
+      },
+      {
+        "path": "cuda_macros/src/cudnn8.rs",
+        "sha256": "b3a3ed39eaafcf80afa7f0a0808277580756fd340c87204b23fa2d09759fbe05"
+      },
+      {
+        "path": "detours-sys/README.md",
+        "sha256": "ea544c605b1c919994d9f3f8440f48fa3809c87565407ea6b1296f3f48c59b60"
+      },
+      {
+        "path": "ext/detours/README.md",
+        "sha256": "e05c4c138bccdabfb29e1de2d3bf81e027955fea333ceff254cd3f1dbb2b600d"
+      },
+      {
+        "path": "ext/detours/samples/README.TXT",
+        "sha256": "fee0e5e59bc92fb1d8830f9825c90afeb384a741381b09b0cace09a89f508cac"
+      },
+      {
+        "path": "ext/detours/samples/cping/ReadMe.Txt",
+        "sha256": "3158ba9d5082b36204908e39d0bfe89345e252805606049b9e7fdcc00c290439"
+      },
+      {
+        "path": "ext/highs-sys/README.md",
+        "sha256": "1848d38a7f368776a191ba893cb88285d42373c3e523ec474b50bd7828afde73"
+      },
+      {
+        "path": "ext/hipblaslt-sys/build.rs",
+        "sha256": "470b2c8a88f090195c944970bd32976d2dcfc4652c55282effc2e1edf566688e"
+      },
+      {
+        "path": "ext/rocm_smi-sys/src/lib.rs",
+        "sha256": "664f3c773c826a24340e8786fad4ed99a1a4f009b6c0950eec543faaa0a42ce3"
+      },
+      {
+        "path": "llvm_zluda/src/device-libs/README.md",
+        "sha256": "be2dcddd8317715f199cbf7b483e74f140ed8c61ae5f4a80e990aca5d588d5ad"
+      },
+      {
+        "path": "ptxas/src/main.rs",
+        "sha256": "bbf20e23cbe37166f383d0e34c7d680cff5691c56fc98cdf625f93ada87fae95"
+      },
+      {
+        "path": "xtask/src/main.rs",
+        "sha256": "81b84be37e07b071116aea28b040a41d87482aca8a1141eefba856937108e956"
+      },
+      {
+        "path": "zluda/src/impl/graphics.rs",
+        "sha256": "d8a65d6ad5f924afb5bb6754b14548480c78605c64eef16f468f0b2855364b47"
+      },
+      {
+        "path": "zluda64_server/src/main.rs",
+        "sha256": "96c3eb52b13bb3c6f8eef09279eff2ba9e9d5a57e4def000fe2d685b14289b63"
+      },
+      {
+        "path": "zluda_bindgen/src/main.rs",
+        "sha256": "f9faf011ee098f28c3b87c56394989190504a0bece99aac3e13c37df227a0e55"
+      },
+      {
+        "path": "zluda_inject/src/main.rs",
+        "sha256": "f9af38e0d9bbbec8563dd8bd371ca33235cf40946e021dd8a51b5404b3915ae7"
+      },
+      {
+        "path": "zluda_precompile/src/main.rs",
+        "sha256": "064370c962c23c3228400cccded460fac60e2bde6ea9dfa65cf5915e25c5d3b6"
+      }
+    ],
+    "tarball_sha256": "90ccb32ac6356ee8c2b6b1a02bda1d9347cd4028d50a09dd355f56fb2ead1463"
+  },
+  "structure": {
+    "bytes": 21049885,
+    "entrypoints": [
+      "compiler/src/main.rs",
+      "cuda_check/src/main.rs",
+      "ext/detours/samples/dynamic_alloc/main.cpp",
+      "ext/detours/samples/echo/main.cpp",
+      "ext/detours/tests/main.cpp",
+      "ptxas/src/main.rs",
+      "xtask/src/main.rs",
+      "zluda64_server/src/main.rs",
+      "zluda_bindgen/src/main.rs",
+      "zluda_inject/src/main.rs",
+      "zluda_precompile/src/main.rs"
+    ],
+    "files": 984,
+    "loc_total": null,
+    "max_depth": 6,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 6636468,
+        "files": 215,
+        "path": "ext"
+      },
+      {
+        "bytes": 6136058,
+        "files": 15,
+        "path": "format"
+      },
+      {
+        "bytes": 2331806,
+        "files": 13,
+        "path": "cuda_macros"
+      },
+      {
+        "bytes": 1460323,
+        "files": 467,
+        "path": "ptx"
+      },
+      {
+        "bytes": 1018760,
+        "files": 13,
+        "path": "cuda_types"
+      },
+      {
+        "bytes": 861020,
+        "files": 3,
+        "path": "nvapi"
+      },
+      {
+        "bytes": 482948,
+        "files": 20,
+        "path": "zluda_bindgen"
+      },
+      {
+        "bytes": 435468,
+        "files": 11,
+        "path": "."
+      },
+      {
+        "bytes": 265297,
+        "files": 4,
+        "path": "ptx_parser"
+      },
+      {
+        "bytes": 257566,
+        "files": 52,
+        "path": "zluda"
+      },
+      {
+        "bytes": 134344,
+        "files": 14,
+        "path": "docs"
+      },
+      {
+        "bytes": 105930,
+        "files": 7,
+        "path": "zluda_trace"
+      },
+      {
+        "bytes": 67875,
+        "files": 3,
+        "path": "zluda_dnn"
+      },
+      {
+        "bytes": 62929,
+        "files": 6,
+        "path": "zluda_common"
+      },
+      {
+        "bytes": 60554,
+        "files": 3,
+        "path": "ptx_parser_macros_impl"
+      },
+      {
+        "bytes": 53021,
+        "files": 4,
+        "path": "zluda_dnn9"
+      },
+      {
+        "bytes": 49926,
+        "files": 8,
+        "path": "detours-sys"
+      },
+      {
+        "bytes": 49091,
+        "files": 4,
+        "path": "zluda32"
+      },
+      {
+        "bytes": 46359,
+        "files": 3,
+        "path": "zluda64_server"
+      },
+      {
+        "bytes": 44051,
+        "files": 10,
+        "path": "llvm_zluda"
+      }
+    ]
+  }
+}
