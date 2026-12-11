@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>报告 · ultralytics/yolov3</title>
+<style>:root{--bg:#f4f7fb;--surface:#fff;--ink:#14213d;--muted:#64748b;--line:#e2e8f0;--brand:#2563eb;--brand2:#06b6d4;--radius:16px;--shadow:0 10px 30px rgba(15,23,42,.07)}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.site-header{background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 55%,#0e7490 100%);color:#fff;padding:30px 24px 24px}
+.wrap{max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.brand-mark{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:800;background:linear-gradient(135deg,#38bdf8,#2563eb);box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.brand small{display:block;color:#bfdbfe;letter-spacing:.16em;font-size:.72em;text-transform:uppercase}
+header h1{font-size:1.9rem;margin:0 0 16px;letter-spacing:.01em}
+header nav{display:flex;flex-wrap:wrap;gap:8px}
+header nav a{color:#e0f2fe;text-decoration:none;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:.88em}
+header nav a:hover,header nav a.active{background:#fff;color:#1e3a8a;border-color:transparent}
+main{max-width:1120px;margin:26px auto 0;padding:0 24px}
+main>section,main>.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow);margin-bottom:20px}
+h1,h2,h3{line-height:1.25;color:#0f172a}
+.site-header h1,.site-header h2{color:#fff}
+h2{font-size:1.3rem;margin:0 0 12px}h3{font-size:1.06rem;margin:22px 0 8px}
+p{margin:8px 0}a{color:#1d4ed8}
+code{background:#eef2ff;color:#3730a3;padding:2px 6px;border-radius:6px;font-size:.9em}
+pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:12px;overflow:auto}
+pre code{background:none;color:inherit;padding:0}
+.hero{background:linear-gradient(135deg,#eff6ff,#f0fdfa);border-color:#bfdbfe}
+.hero h2{font-size:1.55rem;margin:4px 0 8px}
+.kicker{color:var(--brand);font-weight:700;letter-spacing:.14em;font-size:.72em;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:18px 0}
+.stat{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;transition:transform .18s,border-color .18s;box-shadow:0 4px 14px rgba(15,23,42,.04)}
+.stat:hover{transform:translateY(-2px);border-color:#93c5fd;box-shadow:0 12px 24px rgba(37,99,235,.12)}
+.stat-label{display:block;color:var(--muted);font-size:.82em}
+.stat strong{display:block;font-size:2rem;line-height:1.2;margin:6px 0;background:linear-gradient(90deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat-desc{color:var(--muted);font-size:.78em}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;margin:0;background:#fff;font-size:.92em}
+th,td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f8fafc;color:#334155;font-weight:600;white-space:nowrap;position:sticky;top:0}
+tbody tr:hover{background:#f8fbff}tbody tr:last-child td{border-bottom:0}
+.empty,.note{background:#fffbeb;border-left:4px solid #f59e0b;padding:12px 16px;margin:14px 0;border-radius:0 10px 10px 0;color:#78350f}
+.alert{background:#ffeef0;border-left:4px solid #d1242f;padding:12px 16px;margin:14px 0;border-radius:0 10px 10px 0;color:#7f1d1d}
+.badge-alert{display:inline-block;background:#d1242f;color:#fff;border-radius:999px;padding:2px 10px;font-size:.8em;font-weight:700}
+.pill{display:inline-block;background:#eff6ff;color:#1e40af;border:1px solid #dbeafe;border-radius:999px;padding:2px 10px;font-size:.78em;margin:2px}
+footer{max-width:1120px;margin:0 auto;padding:22px 24px 36px;color:var(--muted);font-size:.82em;text-align:center}
+@media(max-width:700px){header h1{font-size:1.45rem}main{padding:0 14px}main>section,main>.panel{padding:16px}.grid{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap"><div class="brand"><span class="brand-mark">O</span><div><small>osslens / static insights</small></div></div><h1>报告 · ultralytics/yolov3</h1><nav><a href="index.html">首页</a> · <a class="active" href="reports.html">报告</a> · <a href="timeline.html">时间线</a> · <a href="featcards.html">特征卡</a> · <a href="patterns.html">规律库</a> · <a href="costs.html">成本</a> · <a href="runs.html">抽象 run</a> · <a href="search.html">检索</a> · <a href="tags.html">范式标签</a> · <a href="compare.html">并排对比</a> · <a href="selection.html">技术选型</a></nav></div></header>
+<main class="wrap">
+<p class="note">源 MD：<code>../reports/ultralytics__yolov3__2026-12-11.md</code>；下方六个阅读模块 + 附录顺序固定不变。</p>
+<h1>ultralytics/yolov3 深度分析</h1>
+<p>&gt; 阅读档位：选型尽调（profile=adoption_due_diligence） &gt; 注意力预算：定位 15 / 架构 15 / 抽象 10 / ADR 10 / 扩展 5 / 经验卡 0 / 工程维护 45 &gt; 证据约定：[事实] 确定性提取 · [判断] 有 file:line 或文档锚点 · [未获得] 当前未采集</p>
+<h2>导读</h2>
+<p>&gt; <strong>是什么</strong>：PyTorch implementation of YOLOv3, YOLOv3-SPP, and YOLOv3-tiny for real-time object detection with training, validation, inference, and multi-format export. &gt; <strong>架构一句话</strong>：[判断] 顶层以 <code>data</code>、<code>.</code>、<code>utils</code> 为主（静态结构判断，未做动态跟踪）。 &gt; <strong>最大风险</strong>：Top1 贡献者占比 93.68%，决策集中度需关注 &gt; <strong>不适合</strong>：需要稳定 API/长期支持承诺的场景，请先核对发布节奏与维护状态；依赖链许可证与权重许可能力当前未采集，不能据此做出商用结论。</p>
+<h2>1. 项目定位与目标</h2>
+<p>[事实] ultralytics/yolov3 属于 <code>未指定</code> 领域、<code>classic</code> 通道，主语言 Python（95%），10,657 stars / 3,401 forks。</p>
+<p>[事实] 项目自述：PyTorch implementation of YOLOv3, YOLOv3-SPP, and YOLOv3-tiny for real-time object detection with training, validation, inference, and multi-format export.。</p>
+<p>[事实] README 摘要：This guide explains how to integrate YOLOv3 with Comet experiment tracking for experiment management, model optimization, and collaboration. Comet is a platform for tracking, visualizing, and optimizing machine learning and deep learning experiments. With this integration a YOLOv3 run can: - Monitor model metrics in real time - Save and version hyperparameters, datasets, and model checkpoints - Visualize predictions using Comet Custom Panels。</p>
+<ul><li><strong>目标用户</strong>：[判断] 模型工程师 / 推理基础设施开发者</li><li><strong>替代方案与差异</strong>：[未获得] 本次未采集竞品对比与 roadmap，不得据此推断「没有替代品」。</li><li><strong>不解决什么</strong>：[未获得] 没有路线图与 issue 语料，无法可靠界定能力边界。</li></ul>
+<p>[判断] 阶段信号：仓库已存在 3,029 天，近一年发布 0 个版本，最近提交距今 4 天，维护状态「active」。这只说明是否仍在维护，不等于成熟度结论。</p>
+<h2>2. 架构全景</h2>
+<h3>2.1 上下文边界</h3>
+<p>[判断] 架构说明文档：<code>README.md</code>, <code>README.zh-CN.md</code>, <code>utils/loggers/clearml/README.md</code>, <code>utils/loggers/comet/README.md</code>；边界结论来自文档与目录结构，未经运行验证。 [事实] 硬件/内核线索：vendors=[nvidia]、kernel_langs=[cuda, triton]。</p>
+<h3>2.2 模块职责</h3>
+<table><thead><tr><th>模块</th><th>文件数</th><th>职责（启发式）</th></tr></thead><tbody><tr><td><code>data</code></td><td>20</td><td>业务实现（职责需人工确认）</td></tr><tr><td><code>.</code></td><td>18</td><td>业务实现（职责需人工确认）</td></tr><tr><td><code>utils</code></td><td>29</td><td>业务实现（职责需人工确认）</td></tr><tr><td><code>models</code></td><td>7</td><td>业务实现（职责需人工确认）</td></tr><tr><td><code>.github</code></td><td>12</td><td>业务实现（职责需人工确认）</td></tr></tbody></table>
+<h3>2.3 一次调用的路径（运行时视图）</h3>
+<p>[判断] 静态推断：入口未识别 → <code>utils/general</code>（依赖最集中） → <code>models/common</code>（依赖最集中） → 输出。内部 import 边约 52 条，只用于判断调用方向；<strong>未做运行时跟踪</strong>，参数与分支需读源码确认。</p>
+<h3>2.4 数据与控制流</h3>
+<p>[事实] 并行轴命中 DP（证据见附录 A）。</p>
+<pre><code class="language-mermaid">graph TD
+  detect --&gt; models_common
+  detect --&gt; utils_dataloaders
+  detect --&gt; utils_general
+  detect --&gt; utils_torch_utils
+  export --&gt; models
+  export --&gt; models_yolo
+  export --&gt; utils_dataloaders
+  export --&gt; utils_general
+  export --&gt; utils_torch_utils
+  models_common --&gt; export
+  models_common --&gt; models
+  models_common --&gt; utils
+  models_common --&gt; utils_dataloaders
+  models_common --&gt; utils_general
+  models_common --&gt; utils_torch_utils
+  models_yolo --&gt; models
+  models_yolo --&gt; models_common
+  models_yolo --&gt; utils
+  models_yolo --&gt; utils_general
+  models_yolo --&gt; utils_torch_utils
+  train --&gt; models
+  train --&gt; models_yolo
+  train --&gt; utils
+  train --&gt; utils_dataloaders
+  train --&gt; utils_general
+  train --&gt; utils_loggers
+  train --&gt; utils_loggers_comet
+  train --&gt; utils_torch_utils
+  train --&gt; val
+  utils --&gt; utils_general
+  utils --&gt; utils_torch_utils
+  utils_augmentations --&gt; utils_general
+  utils_dataloaders --&gt; utils_augmentations
+  utils_dataloaders --&gt; utils_general
+  utils_dataloaders --&gt; utils_torch_utils
+  utils_general --&gt; models_common
+  utils_general --&gt; utils
+  utils_loggers --&gt; utils
+  utils_loggers --&gt; utils_general
+  utils_loggers --&gt; utils_loggers_clearml
+  utils_loggers --&gt; utils_loggers_comet
+  utils_loggers --&gt; utils_loggers_wandb
+  utils_loggers --&gt; utils_torch_utils
+  utils_loggers_comet --&gt; utils
+  utils_loggers_comet --&gt; utils_dataloaders
+  utils_loggers_comet --&gt; utils_general
+  utils_torch_utils --&gt; utils_general
+  val --&gt; models_common
+  val --&gt; utils
+  val --&gt; utils_dataloaders
+  val --&gt; utils_general
+  val --&gt; utils_torch_utils</code></pre>
+<h2>3. 核心抽象与契约</h2>
+<p>[事实] 源码切片中命中以下模式（正则扫描，仅代表本次切片）：</p>
+<table><thead><tr><th>模式</th><th>位置</th><th>说明</th></tr></thead><tbody><tr><td><code>backend</code></td><td><code>detect.py:46</code></td><td>候选扩展/契约点</td></tr><tr><td><code>backend</code></td><td><code>export.py:118</code></td><td>候选扩展/契约点</td></tr><tr><td><code>backend</code></td><td><code>models/common.py:431</code></td><td>候选扩展/契约点</td></tr><tr><td><code>hook</code></td><td><code>train.py:218</code></td><td>候选扩展/契约点</td></tr><tr><td><code>backend</code></td><td><code>train.py:677</code></td><td>候选扩展/契约点</td></tr><tr><td><code>backend</code></td><td><code>utils/dataloaders.py:343</code></td><td>候选扩展/契约点</td></tr><tr><td><code>backend</code></td><td><code>utils/general.py:167</code></td><td>候选扩展/契约点</td></tr><tr><td><code>backend</code></td><td><code>utils/torch_utils.py:110</code></td><td>候选扩展/契约点</td></tr><tr><td><code>backend</code></td><td><code>val.py:39</code></td><td>候选扩展/契约点</td></tr></tbody></table>
+<p>[判断] 这些命中说明项目存在注册/适配/分派结构，但<strong>未做 AST 分析</strong>，无法确认继承关系与调用契约的完整性。</p>
+<h2>4. 关键设计决策（ADR）</h2>
+<p>每条固定六字段：决策 / 替代 / 代价 / 证据 / 可复用规则 / 边界·反模式。</p>
+<h3>ADR-1 · t1: 用 DataParallel 做多卡训练</h3>
+<ul><li><strong>决策</strong>：用 DataParallel 做多卡训练</li><li><strong>替代</strong>：DistributedDataParallel 分布式训练</li><li><strong>代价</strong>：单进程多卡，扩展性与显存效率受限</li><li><strong>证据</strong>：<code>train.py:265</code></li><li><strong>可复用规则</strong>：小规模多卡先用 DP 降低接入成本，规模上来再换 DDP</li><li><strong>边界/反模式</strong>：模型或批量大到单卡显存吃紧时不适用，DP 会成瓶颈</li></ul>
+<h3>ADR-2 · t2: 导出格式表保留 TensorFlow 行仅用于后缀识别</h3>
+<ul><li><strong>决策</strong>：导出格式表保留 TensorFlow 行仅用于后缀识别</li><li><strong>替代</strong>：直接删除不支持的 TF 导出项</li><li><strong>代价</strong>：格式表与真实导出能力不一致，需注释说明</li><li><strong>证据</strong>：<code>export.py:118</code></li><li><strong>可复用规则</strong>：兼容层保留外部产物识别项，但显式标注不支持导出</li><li><strong>边界/反模式</strong>：若用户按表误以为可导出 TF 则产生误导，需文档同步</li></ul>
+<h3>ADR-3 · t3: 推理网格按需重建并缓存到 buffer</h3>
+<ul><li><strong>决策</strong>：推理网格按需重建并缓存到 buffer</li><li><strong>替代</strong>：每次前向都重建网格</li><li><strong>代价</strong>：需判断 dynamic 与形状变化，逻辑分支增多</li><li><strong>证据</strong>：<code>models/yolo.py:88</code></li><li><strong>可复用规则</strong>：静态形状下缓存网格张量，形状变化时才重建</li><li><strong>边界/反模式</strong>：动态输入尺寸频繁变化时缓存失效，收益下降</li></ul>
+<h3>ADR-4 · t4: 推理输出按训练/导出模式返回不同结构</h3>
+<ul><li><strong>决策</strong>：推理输出按训练/导出模式返回不同结构</li><li><strong>替代</strong>：统一返回固定结构</li><li><strong>代价</strong>：调用方需按模式分支处理返回值</li><li><strong>证据</strong>：<code>models/yolo.py:96</code></li><li><strong>可复用规则</strong>：用模式开关裁剪推理输出，减少部署端后处理</li><li><strong>边界/反模式</strong>：多消费方共用同一接口时易踩返回值不一致的坑</li></ul>
+<h3>ADR-5 · t5: 卷积层内置 BN 与激活并支持融合前向</h3>
+<ul><li><strong>决策</strong>：卷积层内置 BN 与激活并支持融合前向</li><li><strong>替代</strong>：分离 conv/bn/act 三个模块</li><li><strong>代价</strong>：层封装变重，融合需额外 forward_fuse 路径</li><li><strong>证据</strong>：<code>models/common.py:60</code></li><li><strong>可复用规则</strong>：把 conv+bn+act 封装为单元，并提供融合推理路径</li><li><strong>边界/反模式</strong>：需要逐层替换或精细调试时封装反而碍事</li></ul>
+<h3>ADR-6 · t6: 日志器以插件目录形式接入多实验平台</h3>
+<ul><li><strong>决策</strong>：日志器以插件目录形式接入多实验平台</li><li><strong>替代</strong>：在训练脚本内硬编码单一平台</li><li><strong>代价</strong>：多一层间接与可选依赖，注册逻辑复杂</li><li><strong>证据</strong>：<code>train.py:157</code></li><li><strong>可复用规则</strong>：实验追踪用可插拔日志器，训练主流程只依赖抽象接口</li><li><strong>边界/反模式</strong>：只用一个平台的小项目引入插件层是过度设计</li></ul>
+<h2>5. 扩展与改造路径</h2>
+<p>[事实] 可扩展点候选（与第 3 章同源，已排除测试目录）：</p>
+<ul><li><code>detect.py:46</code> → backend</li><li><code>export.py:118</code> → backend</li><li><code>models/common.py:431</code> → backend</li><li><code>train.py:218</code> → hook</li><li><code>train.py:677</code> → backend</li><li><code>utils/dataloaders.py:343</code> → backend</li></ul>
+<p>[判断] 新增能力的静态路径（需按实际代码复核）：</p>
+<ol><li>在入口处接入参数/配置（入口候选：[未获得]）；</li><li>复用上表中的注册/分派结构，实现新的后端或适配器；</li><li>补对应测试与文档，再走发布流程。</li></ol>
+<ul><li>扩展文档：[未获得]</li><li>改造成本：[未获得] 需要先确认契约稳定性与测试覆盖，本报告不估算人日。</li></ul>
+<h2>6. 经验卡</h2>
+<h3>经验 1 · 小规模多卡先用 DP 降低接入成本，规模上来再换 DDP</h3>
+<ul><li><strong>证据</strong>：<code>train.py:265</code>（来自 ultralytics/yolov3）</li><li><strong>适用边界</strong>：模型或批量大到单卡显存吃紧时不适用，DP 会成瓶颈</li><li><strong>反模式</strong>：在边界之外照搬「用 DataParallel 做多卡训练」，代价会变成「单进程多卡，扩展性与显存效率受限」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「用 DataParallel 做多卡训练」而非「DistributedDataParallel 分布式训练」</li></ul>
+<h3>经验 2 · 兼容层保留外部产物识别项，但显式标注不支持导出</h3>
+<ul><li><strong>证据</strong>：<code>export.py:118</code>（来自 ultralytics/yolov3）</li><li><strong>适用边界</strong>：若用户按表误以为可导出 TF 则产生误导，需文档同步</li><li><strong>反模式</strong>：在边界之外照搬「导出格式表保留 TensorFlow 行仅用于后缀识别」，代价会变成「格式表与真实导出能力不一致，需注释说明」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「导出格式表保留 TensorFlow 行仅用于后缀识别」而非「直接删除不支持的 TF 导出项」</li></ul>
+<h3>经验 3 · 静态形状下缓存网格张量，形状变化时才重建</h3>
+<ul><li><strong>证据</strong>：<code>models/yolo.py:88</code>（来自 ultralytics/yolov3）</li><li><strong>适用边界</strong>：动态输入尺寸频繁变化时缓存失效，收益下降</li><li><strong>反模式</strong>：在边界之外照搬「推理网格按需重建并缓存到 buffer」，代价会变成「需判断 dynamic 与形状变化，逻辑分支增多」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「推理网格按需重建并缓存到 buffer」而非「每次前向都重建网格」</li></ul>
+<h3>经验 4 · 用模式开关裁剪推理输出，减少部署端后处理</h3>
+<ul><li><strong>证据</strong>：<code>models/yolo.py:96</code>（来自 ultralytics/yolov3）</li><li><strong>适用边界</strong>：多消费方共用同一接口时易踩返回值不一致的坑</li><li><strong>反模式</strong>：在边界之外照搬「推理输出按训练/导出模式返回不同结构」，代价会变成「调用方需按模式分支处理返回值」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「推理输出按训练/导出模式返回不同结构」而非「统一返回固定结构」</li></ul>
+<h3>经验 5 · 把 conv+bn+act 封装为单元，并提供融合推理路径</h3>
+<ul><li><strong>证据</strong>：<code>models/common.py:60</code>（来自 ultralytics/yolov3）</li><li><strong>适用边界</strong>：需要逐层替换或精细调试时封装反而碍事</li><li><strong>反模式</strong>：在边界之外照搬「卷积层内置 BN 与激活并支持融合前向」，代价会变成「层封装变重，融合需额外 forward_fuse 路径」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「卷积层内置 BN 与激活并支持融合前向」而非「分离 conv/bn/act 三个模块」</li></ul>
+<h2>附录 A 证据索引与未知项</h2>
+<h3>A1. 代码证据索引</h3>
+<table><thead><tr><th>id</th><th>决策</th><th>证据</th></tr></thead><tbody><tr><td>t1</td><td>用 DataParallel 做多卡训练</td><td><code>train.py:265</code></td></tr><tr><td>t2</td><td>导出格式表保留 TensorFlow 行仅用于后缀识别</td><td><code>export.py:118</code></td></tr><tr><td>t3</td><td>推理网格按需重建并缓存到 buffer</td><td><code>models/yolo.py:88</code></td></tr><tr><td>t4</td><td>推理输出按训练/导出模式返回不同结构</td><td><code>models/yolo.py:96</code></td></tr><tr><td>t5</td><td>卷积层内置 BN 与激活并支持融合前向</td><td><code>models/common.py:60</code></td></tr><tr><td>t6</td><td>日志器以插件目录形式接入多实验平台</td><td><code>train.py:157</code></td></tr></tbody></table>
+<ul><li>置信度：med</li><li>架构范式标签：专用优化、广适配、模块化</li><li>模式 <code>backend</code>：<code>detect.py:46</code></li><li>模式 <code>backend</code>：<code>export.py:118</code></li><li>模式 <code>backend</code>：<code>models/common.py:431</code></li><li>模式 <code>hook</code>：<code>train.py:218</code></li><li>模式 <code>backend</code>：<code>train.py:677</code></li><li>模式 <code>backend</code>：<code>utils/dataloaders.py:343</code></li><li>模式 <code>backend</code>：<code>utils/general.py:167</code></li><li>模式 <code>backend</code>：<code>utils/torch_utils.py:110</code></li><li>模式 <code>backend</code>：<code>val.py:39</code></li></ul>
+<h3>A2. 外部资料</h3>
+<ul><li>来源：deepwiki</li><li>url：https://deepwiki.com/ultralytics/yolov3</li><li>fetched_at：2026-12-11T04:18:03Z</li><li>sha256：<code>e624cdf6f7636cd2740d2c8f54dc02e044fc84990f1e139b963cc9164f01adc7</code></li><li>判定：hit — 正文含 16 个仓库内真实路径（阈值 3）</li><li>原文快照：<code>source.txt</code>（与判定元数据分文件存放）</li></ul>
+<h3>A3. 未获得项</h3>
+<ul><li>依赖链许可证、模型权重/数据许可、CLA —— 未采集；</li><li>issue/PR 响应质量、CI 运行结果 —— 未采集；</li><li>roadmap、竞品对比、用户画像 —— 未采集；</li></ul>
+<p><strong>未获得的指标</strong>：</p>
+<ul><li><code>used_by</code>：GitHub 无公开 API；L0 标注为未获得，不估算</li></ul>
+<h2>附录 B 许可证 / 维护 / 工程 / 成本</h2>
+<h3>B1. 许可证与合规风险</h3>
+<p>[事实] 主许可证 <strong>AGPL-3.0</strong>；组织类型 —；治理文档：有。</p>
+<p>[未获得] 依赖链是否存在 GPL/AGPL、模型权重与数据集许可、CLA 要求；这些必须人工或由后续数据源补齐，本报告不给出「可商用」结论。</p>
+<h3>B2. 维护状态与风险</h3>
+<p>[事实] 贡献者 50 人，Top1 占比 93.68%；近 90 天 / 365 天提交 22 / 94 次；最近提交距今 4 天，维护状态「active」。</p>
+<ul><li>Top1 贡献者占比 93.68%，决策集中度需关注</li></ul>
+<h3>B3. 运行与工程体系</h3>
+<p>[事实] 仓库约 86 个文件、1.3 MiB；本次采集 20 个源码切片（tarball <code>6c7d5325a22e2c81</code>）。 [事实] 语言构成：Dockerfile 0.53%、Jupyter Notebook 3.57%、Python 95.36%、Shell 0.54%；硬件 vendors=[nvidia]、kernel_langs=[cuda, triton]。</p>
+<p>[未获得] 构建脚本、依赖安装、测试体系、CI/CD、配置与 secret 管理未采集；本报告不能回答「能否在目标环境跑起来」。</p>
+<p><strong>特征卡已知限制</strong>：</p>
+<ul><li>证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入</li><li>issue_close_ratio_90d 需 search API，L0/L1 未调用</li><li>cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null</li></ul>
+<h3>B4. 运行元数据与成本</h3>
+<table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>仓库</td><td>ultralytics/yolov3</td></tr><tr><td>commit</td><td><code>29e48b34fce82df8e074d361cdc633c6e3ab288e</code></td></tr><tr><td>分析基准时间 (as-of)</td><td>2026-12-11T04:18:02Z</td></tr><tr><td>通道 / 领域</td><td>classic / 未指定</td></tr><tr><td>请求档位 (requested_depth)</td><td>fast</td></tr><tr><td><strong>实际档位</strong> (actual_depth)</td><td>fast</td></tr><tr><td>降级原因 (reason)</td><td>baseline — 按通道基线</td></tr><tr><td>配额状态 (quota_state)</td><td>strong 0/1、fast 2/5（周起点 2026-12-07）；tokens 周 28186/2000000、月 83582/6000000（月起点 2026-12-01）</td></tr><tr><td>快照 sha256</td><td><code>a741594e770ff73574cc4355f984a19712f2b2ba1695291abb75beac5a388b0b</code></td></tr><tr><td>成本说明</td><td>本次 ¥0.0400（模型调用 1 次）；输入 18,103 tok / 命中 256 tok / 输出 543 tok</td></tr><tr><td>累计</td><td>本周 ¥0.1013 / 46,832 tok；本月 ¥0.2303 / 102,228 tok</td></tr><tr><td>单价</td><td>deepseek-flash 输入未命中 ¥2/M · 缓存命中 ¥0.04/M · 输出 ¥8/M（官方中文页，核对 2026-11-03，取高峰价；低谷约为一半）</td></tr><tr><td>口径</td><td>本次分析的成本（不含开发期重复调用）；账户累计见 cost；成本说明同 as-of 重跑不变（幂等优先）；两者不一致是设计，不是 bug</td></tr></tbody></table>
+<p><strong>档位决策链路</strong>：</p>
+<ol><li>L1 通道基线：classic → strong；自动链按 auto_default=fast 取更省档位 → fast（非 L4 人工 override）</li><li>凭据：齐全</li><li>L2 周配额：fast 已用 2/5，未用满</li><li>L3 预算：估算 12565 × 安全系数 1.3 = 16334 tok（单选上限 120000），周 28186/2000000</li><li>结论：实际档位 fast（按通道基线）</li></ol>
+<p><strong>上下文组装</strong>（裁剪发生在调用之前）：</p>
+<table><thead><tr><th>块</th><th>优先级</th><th>估算 token</th></tr></thead><tbody><tr><td>featcard</td><td>1</td><td>2,520</td></tr><tr><td>readme</td><td>2</td><td>2,493</td></tr><tr><td>source_files:detect.py</td><td>4</td><td>1,505</td></tr><tr><td>source_files:export.py</td><td>4</td><td>1,505</td></tr><tr><td>source_files:models/__init__.py</td><td>4</td><td>24</td></tr><tr><td>source_files:models/common.py</td><td>4</td><td>1,507</td></tr><tr><td>source_files:models/yolo.py</td><td>4</td><td>1,506</td></tr><tr><td>source_files:train.py</td><td>4</td><td>1,505</td></tr></tbody></table>
+<ul><li>丢弃：—</li><li>合计 12,565 / 上限 120,000</li></ul>
+<h3>B5. 特征卡摘要</h3>
+<ul><li>卡文件：<code>data/featcards/ultralytics__yolov3__29e48b34fce82df8e074d361cdc633c6e3ab288e.json</code>（schema 1.0）</li><li>入口文件：—</li><li>最大目录深度：4；monorepo：否</li><li>源码切片：20 个文件（tarball <code>6c7d5325a22e2c81</code>）</li><li>依赖：直接 / 传递 = — / —（L1 未解析清单文件）</li></ul>
+<p><strong>并行轴</strong></p>
+<ul><li>并行 <code>CP</code> = false（无证据）</li><li>并行 <code>DP</code> = true（证据 3 条）</li><li><code>train.py:265</code> — <code>model = torch.nn.DataParallel(model)</code></li><li><code>utils/torch_utils.py:178</code> — <code>"""Checks if a model is using DataParallel (DP) or DistributedDataParallel (DDP)."""</code></li><li><code>utils/torch_utils.py:179</code> — <code>return type(model) in (nn.parallel.DataParallel, nn.parallel.DistributedDataParallel)</code></li><li>并行 <code>EP</code> = false（无证据）</li><li>并行 <code>PP</code> = false（无证据）</li><li>并行 <code>SP</code> = false（无证据）</li><li>并行 <code>TP</code> = false（无证据）</li></ul>
+<p><strong>缓存</strong></p>
+<ul><li>缓存 <code>kv_offload</code> = false（无证据）</li><li>缓存 <code>paged</code> = false（无证据）</li><li>缓存 <code>prefix_reuse</code> = false（无证据）</li><li>缓存 <code>radix</code> = false（无证据）</li></ul>
+<ul><li>硬件：vendors=[nvidia]、arch_gates=[]、kernel_langs=[cuda, triton]</li><li>治理文档：是</li></ul>
+<p><strong>依赖图</strong>（内部模块 import 边，节点/边排序后输出）</p>
+<pre><code class="language-mermaid">graph TD
+  detect --&gt; models_common
+  detect --&gt; utils_dataloaders
+  detect --&gt; utils_general
+  detect --&gt; utils_torch_utils
+  export --&gt; models
+  export --&gt; models_yolo
+  export --&gt; utils_dataloaders
+  export --&gt; utils_general
+  export --&gt; utils_torch_utils
+  models_common --&gt; export
+  models_common --&gt; models
+  models_common --&gt; utils
+  models_common --&gt; utils_dataloaders
+  models_common --&gt; utils_general
+  models_common --&gt; utils_torch_utils
+  models_yolo --&gt; models
+  models_yolo --&gt; models_common
+  models_yolo --&gt; utils
+  models_yolo --&gt; utils_general
+  models_yolo --&gt; utils_torch_utils
+  train --&gt; models
+  train --&gt; models_yolo
+  train --&gt; utils
+  train --&gt; utils_dataloaders
+  train --&gt; utils_general
+  train --&gt; utils_loggers
+  train --&gt; utils_loggers_comet
+  train --&gt; utils_torch_utils
+  train --&gt; val
+  utils --&gt; utils_general
+  utils --&gt; utils_torch_utils
+  utils_augmentations --&gt; utils_general
+  utils_dataloaders --&gt; utils_augmentations
+  utils_dataloaders --&gt; utils_general
+  utils_dataloaders --&gt; utils_torch_utils
+  utils_general --&gt; models_common
+  utils_general --&gt; utils
+  utils_loggers --&gt; utils
+  utils_loggers --&gt; utils_general
+  utils_loggers --&gt; utils_loggers_clearml
+  utils_loggers --&gt; utils_loggers_comet
+  utils_loggers --&gt; utils_loggers_wandb
+  utils_loggers --&gt; utils_torch_utils
+  utils_loggers_comet --&gt; utils
+  utils_loggers_comet --&gt; utils_dataloaders
+  utils_loggers_comet --&gt; utils_general
+  utils_torch_utils --&gt; utils_general
+  val --&gt; models_common
+  val --&gt; utils
+  val --&gt; utils_dataloaders
+  val --&gt; utils_general
+  val --&gt; utils_torch_utils</code></pre>
+<p><strong>已知限制</strong>：</p>
+<ul><li>证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入</li><li>issue_close_ratio_90d 需 search API，L0/L1 未调用</li><li>cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null</li></ul>
+<h3>B6. 体检事实（确定性，零 LLM）</h3>
+<table><thead><tr><th>指标</th><th>值</th></tr></thead><tbody><tr><td>Star / Fork</td><td>10,657 / 3,401</td></tr><tr><td>被依赖 (Used by)</td><td>—</td></tr><tr><td>贡献者 / Top1 占比</td><td>50 / 93.68%</td></tr><tr><td>Top10 贡献集中度</td><td>98.37%</td></tr><tr><td>90 天 / 365 天提交</td><td>22 / 94</td></tr><tr><td>最近提交 / 距今天数</td><td>2026-12-07T22:16:01Z / 4</td></tr><tr><td>维护状态</td><td>active</td></tr><tr><td>项目年龄 / 发布数(365d)</td><td>3,029 天 / 0</td></tr><tr><td>组织类型 / 许可证</td><td>— / AGPL-3.0</td></tr><tr><td>文件数 / 体积</td><td>86 / 1.3 MiB</td></tr><tr><td>内部模块依赖边</td><td>52</td></tr></tbody></table>
+<p><strong>语言构成</strong>：Dockerfile 0.53%、Jupyter Notebook 3.57%、Python 95.36%、Shell 0.54%</p>
+<p><strong>模块体量 Top10</strong></p>
+<table><thead><tr><th>模块</th><th>文件数</th><th>字节</th></tr></thead><tbody><tr><td>data</td><td>20</td><td>704,971</td></tr><tr><td>.</td><td>18</td><td>269,888</td></tr><tr><td>utils</td><td>29</td><td>263,431</td></tr><tr><td>models</td><td>7</td><td>78,254</td></tr><tr><td>.github</td><td>12</td><td>27,811</td></tr></tbody></table>
+<p><strong>未获得的指标</strong>：</p>
+<ul><li><code>used_by</code>：GitHub 无公开 API；L0 标注为未获得，不估算</li></ul>
+</main>
+<footer>osslens 静态只读站点 · 无后端 / 无外部 JS 与 CDN / 零 LLM / 零网络</footer>
+</body></html>
