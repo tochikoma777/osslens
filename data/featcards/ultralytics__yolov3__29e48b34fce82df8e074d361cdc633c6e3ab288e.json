@@ -1,0 +1,455 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [
+        [
+          "detect",
+          "models/common"
+        ],
+        [
+          "detect",
+          "utils/dataloaders"
+        ],
+        [
+          "detect",
+          "utils/general"
+        ],
+        [
+          "detect",
+          "utils/torch_utils"
+        ],
+        [
+          "export",
+          "models"
+        ],
+        [
+          "export",
+          "models/yolo"
+        ],
+        [
+          "export",
+          "utils/dataloaders"
+        ],
+        [
+          "export",
+          "utils/general"
+        ],
+        [
+          "export",
+          "utils/torch_utils"
+        ],
+        [
+          "models/common",
+          "export"
+        ],
+        [
+          "models/common",
+          "models"
+        ],
+        [
+          "models/common",
+          "utils"
+        ],
+        [
+          "models/common",
+          "utils/dataloaders"
+        ],
+        [
+          "models/common",
+          "utils/general"
+        ],
+        [
+          "models/common",
+          "utils/torch_utils"
+        ],
+        [
+          "models/yolo",
+          "models"
+        ],
+        [
+          "models/yolo",
+          "models/common"
+        ],
+        [
+          "models/yolo",
+          "utils"
+        ],
+        [
+          "models/yolo",
+          "utils/general"
+        ],
+        [
+          "models/yolo",
+          "utils/torch_utils"
+        ],
+        [
+          "train",
+          "models"
+        ],
+        [
+          "train",
+          "models/yolo"
+        ],
+        [
+          "train",
+          "utils"
+        ],
+        [
+          "train",
+          "utils/dataloaders"
+        ],
+        [
+          "train",
+          "utils/general"
+        ],
+        [
+          "train",
+          "utils/loggers"
+        ],
+        [
+          "train",
+          "utils/loggers/comet"
+        ],
+        [
+          "train",
+          "utils/torch_utils"
+        ],
+        [
+          "train",
+          "val"
+        ],
+        [
+          "utils",
+          "utils/general"
+        ],
+        [
+          "utils",
+          "utils/torch_utils"
+        ],
+        [
+          "utils/augmentations",
+          "utils/general"
+        ],
+        [
+          "utils/dataloaders",
+          "utils/augmentations"
+        ],
+        [
+          "utils/dataloaders",
+          "utils/general"
+        ],
+        [
+          "utils/dataloaders",
+          "utils/torch_utils"
+        ],
+        [
+          "utils/general",
+          "models/common"
+        ],
+        [
+          "utils/general",
+          "utils"
+        ],
+        [
+          "utils/loggers",
+          "utils"
+        ],
+        [
+          "utils/loggers",
+          "utils/general"
+        ],
+        [
+          "utils/loggers",
+          "utils/loggers/clearml"
+        ],
+        [
+          "utils/loggers",
+          "utils/loggers/comet"
+        ],
+        [
+          "utils/loggers",
+          "utils/loggers/wandb"
+        ],
+        [
+          "utils/loggers",
+          "utils/torch_utils"
+        ],
+        [
+          "utils/loggers/comet",
+          "utils"
+        ],
+        [
+          "utils/loggers/comet",
+          "utils/dataloaders"
+        ],
+        [
+          "utils/loggers/comet",
+          "utils/general"
+        ],
+        [
+          "utils/torch_utils",
+          "utils/general"
+        ],
+        [
+          "val",
+          "models/common"
+        ],
+        [
+          "val",
+          "utils"
+        ],
+        [
+          "val",
+          "utils/dataloaders"
+        ],
+        [
+          "val",
+          "utils/general"
+        ],
+        [
+          "val",
+          "utils/torch_utils"
+        ]
+      ],
+      "nodes": [
+        "detect",
+        "export",
+        "models",
+        "models/common",
+        "models/yolo",
+        "train",
+        "utils",
+        "utils/augmentations",
+        "utils/dataloaders",
+        "utils/general",
+        "utils/loggers",
+        "utils/loggers/clearml",
+        "utils/loggers/comet",
+        "utils/loggers/wandb",
+        "utils/torch_utils",
+        "val"
+      ],
+      "truncated": false
+    },
+    "internal_edge_count": 52,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "AGPL-3.0",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [
+      "cuda",
+      "triton"
+    ],
+    "lock_in_score": null,
+    "vendors": [
+      "nvidia"
+    ]
+  },
+  "identity": {
+    "age_days": 3029,
+    "analyzed_at": "2026-12-11T04:18:02Z",
+    "channel": "classic",
+    "commit": "29e48b34fce82df8e074d361cdc633c6e3ab288e",
+    "created_at": "2018-08-26T08:57:20Z",
+    "repo": "ultralytics/yolov3"
+  },
+  "lang": {
+    "shares": {
+      "Dockerfile": 0.0053,
+      "Jupyter Notebook": 0.0357,
+      "Python": 0.9536,
+      "Shell": 0.0054
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {
+      "DP": [
+        {
+          "file": "train.py",
+          "line": 265,
+          "snippet": "model = torch.nn.DataParallel(model)"
+        },
+        {
+          "file": "utils/torch_utils.py",
+          "line": 178,
+          "snippet": "\"\"\"Checks if a model is using DataParallel (DP) or DistributedDataParallel (DDP).\"\"\""
+        },
+        {
+          "file": "utils/torch_utils.py",
+          "line": 179,
+          "snippet": "return type(model) in (nn.parallel.DataParallel, nn.parallel.DistributedDataParallel)"
+        }
+      ]
+    },
+    "hits": {
+      "CP": false,
+      "DP": true,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 94,
+    "commits_90d": 22,
+    "contributors": 50,
+    "forks": 3401,
+    "last_commit": "2026-12-07T22:16:01Z",
+    "open_issues": 1,
+    "release_count_365d": 0,
+    "stars": 10657,
+    "top10_share": 0.9837,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.9368,
+    "days_since_commit": 4,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "29e48b34fce82df8e074d361cdc633c6e3ab288e",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "4f12d013c5474732e45bd156238d7743089d8078f08bdb90acecb8e10bad76a5"
+      },
+      {
+        "path": "README.zh-CN.md",
+        "sha256": "ba96135339347a4bb5754d234f91d17f33d6776babe3f618b8d12b1fbc1edc0f"
+      },
+      {
+        "path": "detect.py",
+        "sha256": "dbfdcc2792bbfa79c54241f8ed2e4b98bfba5d46e7d04331af21b5ef47dc2ac6"
+      },
+      {
+        "path": "export.py",
+        "sha256": "dc8a05d53b32ed790761a574c4b96de29eb28aafb25a7845fffd0393d9a9e353"
+      },
+      {
+        "path": "models/__init__.py",
+        "sha256": "966e8c72415808f4dba88a17ef0d2cfdd6b176335e05e296e835e9a6fd7e4143"
+      },
+      {
+        "path": "models/common.py",
+        "sha256": "55a32e40bf194e378903960a8d4f231fba9069fd4e2ac53e98133c11825a1533"
+      },
+      {
+        "path": "models/yolo.py",
+        "sha256": "205ac4f96ca0141e4be390b9ad0d0b801237ad1acbb873a551ded9064d5b4c01"
+      },
+      {
+        "path": "train.py",
+        "sha256": "e51d44e4d790c969b51674ec8287a2aaae48749e993eb9cee9c5c54e6445057a"
+      },
+      {
+        "path": "utils/__init__.py",
+        "sha256": "d2c87990bcb2dfbf4500a13bb5e75d775b1e94c375b957cba3d954e8e583afd0"
+      },
+      {
+        "path": "utils/augmentations.py",
+        "sha256": "e889cc0728227a968e5b10ad99427b63a997b443d39a72066b3f2add8d05a0f8"
+      },
+      {
+        "path": "utils/dataloaders.py",
+        "sha256": "2ac100f2aa56921b67435fb23733a5a8d2fa1600f7b782fd91ff3d417c31f4cb"
+      },
+      {
+        "path": "utils/general.py",
+        "sha256": "9b154d2b11d0cb731ca3c1edf884093fbe1bb8832d108e91628add714a25ab9d"
+      },
+      {
+        "path": "utils/loggers/__init__.py",
+        "sha256": "1e985048928713020e4087b1570bde56677dfdf01299134401d9b54487eaa893"
+      },
+      {
+        "path": "utils/loggers/clearml/README.md",
+        "sha256": "23d9dfa850c5d74b0953b65d1eff43fcfd66cf5daaa98ff87f9848132da8b81a"
+      },
+      {
+        "path": "utils/loggers/clearml/__init__.py",
+        "sha256": "966e8c72415808f4dba88a17ef0d2cfdd6b176335e05e296e835e9a6fd7e4143"
+      },
+      {
+        "path": "utils/loggers/comet/README.md",
+        "sha256": "e3afb033305ce535a2a3752b162f479a80d9a48244a237024fe44c88afb33d85"
+      },
+      {
+        "path": "utils/loggers/comet/__init__.py",
+        "sha256": "feb24f42e340122a2f2d5d495d7ed8134933e9f7862277e6dec66008958f7bd1"
+      },
+      {
+        "path": "utils/loggers/wandb/__init__.py",
+        "sha256": "966e8c72415808f4dba88a17ef0d2cfdd6b176335e05e296e835e9a6fd7e4143"
+      },
+      {
+        "path": "utils/torch_utils.py",
+        "sha256": "72e15f3d8669102166ba442e1febd1809fd5f3da3fc5bae4e5b19d8e2b91b36d"
+      },
+      {
+        "path": "val.py",
+        "sha256": "bfa05a5b630e56eb709a683420cad865b5581fadf3f019e8aacf574701f87b8b"
+      }
+    ],
+    "tarball_sha256": "6c7d5325a22e2c817fa7bf35e514b1dc4cf3a64e1eff93278f3d8303dd8343ff"
+  },
+  "structure": {
+    "bytes": 1344355,
+    "entrypoints": [],
+    "files": 86,
+    "loc_total": null,
+    "max_depth": 4,
+    "monorepo": false,
+    "top_modules": [
+      {
+        "bytes": 704971,
+        "files": 20,
+        "path": "data"
+      },
+      {
+        "bytes": 269888,
+        "files": 18,
+        "path": "."
+      },
+      {
+        "bytes": 263431,
+        "files": 29,
+        "path": "utils"
+      },
+      {
+        "bytes": 78254,
+        "files": 7,
+        "path": "models"
+      },
+      {
+        "bytes": 27811,
+        "files": 12,
+        "path": ".github"
+      }
+    ]
+  }
+}
