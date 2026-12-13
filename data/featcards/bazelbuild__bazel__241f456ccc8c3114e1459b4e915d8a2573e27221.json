@@ -1,0 +1,252 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "Apache-2.0",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 4567,
+    "analyzed_at": "2026-12-13T02:41:47Z",
+    "channel": "classic",
+    "commit": "241f456ccc8c3114e1459b4e915d8a2573e27221",
+    "created_at": "2014-06-12T16:00:38Z",
+    "repo": "bazelbuild/bazel"
+  },
+  "lang": {
+    "shares": {
+      "Batchfile": 0.0,
+      "C": 0.0003,
+      "C++": 0.0322,
+      "Go Template": 0.0,
+      "HTML": 0.0005,
+      "Java": 0.8317,
+      "Makefile": 0.0,
+      "Objective-C": 0.0002,
+      "Objective-C++": 0.0,
+      "PowerShell": 0.0003,
+      "Python": 0.0735,
+      "Rust": 0.0029,
+      "Shell": 0.0577,
+      "Starlark": 0.0004,
+      "jq": 0.0001
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 2000,
+    "commits_90d": 1613,
+    "contributors": 282,
+    "forks": 4752,
+    "last_commit": "2026-12-12T00:55:20Z",
+    "open_issues": 2186,
+    "release_count_365d": 68,
+    "stars": 26208,
+    "top10_share": 0.3197,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.0408,
+    "days_since_commit": 1,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "241f456ccc8c3114e1459b4e915d8a2573e27221",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "bbfd66fce8bd6de6861aba76277b4ab6877e146831d4752dfa3472644712d4ea"
+      },
+      {
+        "path": "examples/java-starlark/README.md",
+        "sha256": "29baa81fffa42cc53bad98303b1df19e06821f16e60231a639d42f4282427b7e"
+      },
+      {
+        "path": "examples/shell/README.md",
+        "sha256": "e730d6507f463a0b5a7c0d80aa14d830591ea3c3ebdfcb15a9a0d35f636133d4"
+      },
+      {
+        "path": "scripts/docs/README.md",
+        "sha256": "75e7009429ef1eb89c2b5fa884bbeab467287d99d285c5dba2cc72e8f171b160"
+      },
+      {
+        "path": "scripts/packages/chocolatey/ReadMe.md",
+        "sha256": "85bda24bcf62d6220ee2a95b5c20fc413159fbb5ac6824c88260bb662f647d34"
+      },
+      {
+        "path": "scripts/packages/msi/README.md",
+        "sha256": "871eefe8f3b36b008b32a0b7e003002ba4aed11b79db6cb58fca77e3aa7e4895"
+      },
+      {
+        "path": "src/main/java/com/google/devtools/build/lib/rules/objc/README.md",
+        "sha256": "c637ef50a6a5d200f05df08b592527638b3a108afc74dcb6d7196a34a610b5cc"
+      },
+      {
+        "path": "src/main/java/com/google/devtools/build/lib/skyframe/toolchains/README.md",
+        "sha256": "44722e4b1fd28206aadd6d1b5e12c6a02be1a53cf264ab1e7e98578b12ec31dc"
+      },
+      {
+        "path": "src/main/starlark/builtins_bzl/README.md",
+        "sha256": "25c648d412fdd80d3457f5f16875d3bc5d37ab46fb72d9b61de84f6706db390b"
+      },
+      {
+        "path": "src/test/py/bazel/testdata/bazel_external_repository_test/README.md",
+        "sha256": "c76ead4e5710b8d41913be3c19738d78650de98ec500f166b29d4997e04839b6"
+      },
+      {
+        "path": "src/test/shell/bazel/testdata/README.md",
+        "sha256": "cdd7281279cc9fdafba53f0519563c8b4eb741e54e6096dfed16b0eadc6deda3"
+      },
+      {
+        "path": "src/test/testdata/test_tls_certificate/README.md",
+        "sha256": "3ca5457930868aaa0d51f93b067af1e2863ab140bf04bd64dea6d9a43c97728d"
+      },
+      {
+        "path": "src/tools/diskcache/README.md",
+        "sha256": "8cdc60d01d1284e6ec77dacc3abb9a4b7f89502a0ebb4bb018917cadabe0320c"
+      },
+      {
+        "path": "src/tools/execlog/README.md",
+        "sha256": "600ddeddf4a7e8bef996f40576bfd41221b9d62e86ae6e7030a8689735131e1c"
+      },
+      {
+        "path": "src/tools/remote/README.md",
+        "sha256": "9245e8bceec594db12f58effad3aab4625aa56c425c2fe82f48c520996d6f5cd"
+      },
+      {
+        "path": "src/tools/workspacelog/README.md",
+        "sha256": "d35515db402b872ae89eb4f54209044b97a61592553bd5da06927fdef263dc56"
+      },
+      {
+        "path": "third_party/ijar/README.txt",
+        "sha256": "5621d2de04911f68426a00af56aad3ae26f2310afe382aa58630ed87f2ec0934"
+      },
+      {
+        "path": "third_party/java/jacoco/README.md",
+        "sha256": "9d2826c005cac05d27d070869528b1a15314ddc94f59d1cc4a703dee31c5f4e4"
+      },
+      {
+        "path": "third_party/java/proguard/README.bazel.md",
+        "sha256": "57ce7d0d96324da55ecb5cb8d19edb4be9d4b3f8f9795291c0b54244e0155875"
+      },
+      {
+        "path": "tools/cpp/modules_tools/README.md",
+        "sha256": "c1cd179553c4da24c39f8d88959bd22adac6e763b3a8c6320f3fd06a7755e885"
+      }
+    ],
+    "tarball_sha256": "155069dce0a078bad3563ac5ac9a3158a4188e7d88f97129b57eb934c0e21d05"
+  },
+  "structure": {
+    "bytes": 255044017,
+    "entrypoints": [
+      "src/main/cpp/main.cc",
+      "src/tools/remote/src/main/cpp/testonly_output_service/main.cc",
+      "tools/cpp/modules_tools/aggregate-ddi/main.cc",
+      "tools/cpp/modules_tools/generate-modmap/main.cc"
+    ],
+    "files": 14938,
+    "loc_total": null,
+    "max_depth": 18,
+    "monorepo": false,
+    "top_modules": [
+      {
+        "bytes": 172216713,
+        "files": 6973,
+        "path": "docs"
+      },
+      {
+        "bytes": 67039680,
+        "files": 6351,
+        "path": "src"
+      },
+      {
+        "bytes": 11262193,
+        "files": 1153,
+        "path": "third_party"
+      },
+      {
+        "bytes": 2167536,
+        "files": 31,
+        "path": "."
+      },
+      {
+        "bytes": 1209884,
+        "files": 111,
+        "path": "scripts"
+      },
+      {
+        "bytes": 782876,
+        "files": 212,
+        "path": "tools"
+      },
+      {
+        "bytes": 306440,
+        "files": 42,
+        "path": ".github"
+      },
+      {
+        "bytes": 32974,
+        "files": 59,
+        "path": "examples"
+      },
+      {
+        "bytes": 23429,
+        "files": 3,
+        "path": ".bazelci"
+      },
+      {
+        "bytes": 1168,
+        "files": 2,
+        "path": ".gemini"
+      },
+      {
+        "bytes": 1124,
+        "files": 1,
+        "path": ".devcontainer"
+      }
+    ]
+  }
+}
