@@ -129,4 +129,5 @@
 | c43d3a8ae4f71995 | cluster-abstraction | inference | completed | 1 |
 | c4b2b75475267dea | cluster-abstraction | inference | insufficient_samples | 0 |
 | e5a3e6834fe6a5a2 | cluster-abstraction | inference | insufficient_samples | 0 |
+| fb6f6b2e071b6800 | cluster-abstraction | inference | insufficient_samples | 0 |
 | fc75b5c9e4428a22 | cluster-abstraction | inference | insufficient_samples | 0 |
