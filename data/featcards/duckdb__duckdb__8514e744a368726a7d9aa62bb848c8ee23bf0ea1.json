@@ -1,0 +1,255 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "MIT",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 3094,
+    "analyzed_at": "2026-12-15T08:29:06Z",
+    "channel": "classic",
+    "commit": "8514e744a368726a7d9aa62bb848c8ee23bf0ea1",
+    "created_at": "2018-06-26T15:04:45Z",
+    "repo": "duckdb/duckdb"
+  },
+  "lang": {
+    "shares": {
+      "C": 0.036,
+      "C++": 0.9155,
+      "CMake": 0.0043,
+      "CSS": 0.0001,
+      "HTML": 0.001,
+      "Makefile": 0.0006,
+      "Python": 0.0369,
+      "Shell": 0.0006,
+      "Swift": 0.0047,
+      "TSQL": 0.0003
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 2000,
+    "commits_90d": 2000,
+    "contributors": 336,
+    "forks": 4321,
+    "last_commit": "2026-12-15T07:50:48Z",
+    "open_issues": 1137,
+    "release_count_365d": 11,
+    "stars": 43961,
+    "top10_share": 0.6805,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.3168,
+    "days_since_commit": 0,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "8514e744a368726a7d9aa62bb848c8ee23bf0ea1",
+    "files": [
+      {
+        "path": ".github/patches/extensions/README.md",
+        "sha256": "66a2fc0596e759cb7316cffa48829827513439d250bce663590cdace60863d9d"
+      },
+      {
+        "path": "README.md",
+        "sha256": "d9c2afdbd78821e5cd28731bdefa22760374c7670ef2100cd4c44e2d8ced8a8a"
+      },
+      {
+        "path": "api_spec/README.md",
+        "sha256": "4127f97aa7e0c44f8960da31ed7ba450067cb43c3454a605ec00f1e12ba5c9e1"
+      },
+      {
+        "path": "benchmark/README.md",
+        "sha256": "a853cc6a1ce5cfc78cbd1f9f33c997ae5da822c428c6fe00c4cb109b84bd7ea2"
+      },
+      {
+        "path": "benchmark/micro/parser/README.md",
+        "sha256": "08bf1ec2f6a4be52b6731c54076de8311e1336ce343f5f2005497fafae0d245a"
+      },
+      {
+        "path": "benchmark/recursive_cte/README.md",
+        "sha256": "7a96a21cb5d03abcc10a7ce3d5a2b228b07b1b1c7e6b90c9437f06499faa82bb"
+      },
+      {
+        "path": "extension/README.md",
+        "sha256": "e972e3443559a805602d043fe34cfb4cfbf250251a069a68259809bd00146e1d"
+      },
+      {
+        "path": "extension/core_functions/aggregate/README.md",
+        "sha256": "25437c97230aa772842b3033788375e6919ec84886f90167ce1ac9eefe3697fd"
+      },
+      {
+        "path": "extension/icu/README.md",
+        "sha256": "2932666e875bac33e78e11ef90b24c842cba0b21c34ca4734a1a417300ecc7c8"
+      },
+      {
+        "path": "extension/icu/scripts/README.md",
+        "sha256": "ac58876157577980880e41c043354ff30aef6ba3764e97608f9c2e9738b6bc33"
+      },
+      {
+        "path": "scripts/lldb/sqllogictest_breakpoints/README.md",
+        "sha256": "f1927d3aa5744493bdfb632d17c98a1ffda1a98d67117b08dba76a2a649c210f"
+      },
+      {
+        "path": "src/README.md",
+        "sha256": "b927898e742fa92f866a7a10e03f268d11fb1ab38e4365d911c187fec3a66820"
+      },
+      {
+        "path": "src/function/window/README.md",
+        "sha256": "7cf319add57469b093683846f2df71b94ddd47eec201c348a6d762bd09ec4d3d"
+      },
+      {
+        "path": "src/parser/peg/README.md",
+        "sha256": "036e5ffbd8ecf506602aa4a9493eff4ca89c08b2f9904086d394ad1c9e6962ae"
+      },
+      {
+        "path": "src/planner/sql_export/README.md",
+        "sha256": "7a53a81e1efa7dc3fff1b8087ecd1fa365ca9d87dc14b59ed7ef4624c92b3100"
+      },
+      {
+        "path": "test/README.md",
+        "sha256": "376f32abd46c92024b2ca976cbc3093b2a96bfe2ed0cc8ccdd5357256c2635c7"
+      },
+      {
+        "path": "test/io_metrics/README.md",
+        "sha256": "6d9214e6c9acccf06d6de93a0ab674fbc05a8ee7c6b428e83f4d631576ddc8b6"
+      },
+      {
+        "path": "third_party/fsst/README.md",
+        "sha256": "714c32636a58b9d50d02fad5baf8c6701175fa5c75bd24b44142318d82754412"
+      },
+      {
+        "path": "third_party/jemalloc/README.md",
+        "sha256": "2e53adb5e954cfe4f7768d71afe7fd3521f0676a2d95e0b288b92080c67fb560"
+      },
+      {
+        "path": "tools/swift/duckdb-swift/README.md",
+        "sha256": "fbb4a155b7efb9cae610f3bf67abea896f11d32e3e2fd1ddcc1dd77d2a568590"
+      }
+    ],
+    "tarball_sha256": "d0bceb94a7d6cac5a97fa9a5153b5681acc0118d9c39678868faf0809bf3b253"
+  },
+  "structure": {
+    "bytes": 296257481,
+    "entrypoints": [
+      "examples/embedded-c++/main.cpp",
+      "tools/cpp/example/main.cpp"
+    ],
+    "files": 19464,
+    "loc_total": null,
+    "max_depth": 13,
+    "monorepo": false,
+    "top_modules": [
+      {
+        "bytes": 142046254,
+        "files": 1913,
+        "path": "data"
+      },
+      {
+        "bytes": 53364808,
+        "files": 8991,
+        "path": "test"
+      },
+      {
+        "bytes": 40000036,
+        "files": 1266,
+        "path": "extension"
+      },
+      {
+        "bytes": 34808744,
+        "files": 3751,
+        "path": "src"
+      },
+      {
+        "bytes": 15530687,
+        "files": 657,
+        "path": "third_party"
+      },
+      {
+        "bytes": 3053434,
+        "files": 202,
+        "path": "tools"
+      },
+      {
+        "bytes": 2319167,
+        "files": 2076,
+        "path": "benchmark"
+      },
+      {
+        "bytes": 1807382,
+        "files": 175,
+        "path": "scripts"
+      },
+      {
+        "bytes": 1766126,
+        "files": 94,
+        "path": "api_spec"
+      },
+      {
+        "bytes": 1213895,
+        "files": 299,
+        "path": ".github"
+      },
+      {
+        "bytes": 264297,
+        "files": 23,
+        "path": "."
+      },
+      {
+        "bytes": 79477,
+        "files": 11,
+        "path": "logo"
+      },
+      {
+        "bytes": 3174,
+        "files": 6,
+        "path": "examples"
+      }
+    ]
+  }
+}
