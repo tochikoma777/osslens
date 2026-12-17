@@ -1,0 +1,173 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "AGPL-3.0",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 1250,
+    "analyzed_at": "2026-12-17T09:57:36Z",
+    "channel": "classic",
+    "commit": "19e1dc4fb8baf5972f5023f0f3b7f57a1b73d0f9",
+    "created_at": "2023-07-16T17:09:20Z",
+    "repo": "drawdb-io/drawdb"
+  },
+  "lang": {
+    "shares": {
+      "CSS": 0.0051,
+      "Dockerfile": 0.0004,
+      "HTML": 0.001,
+      "JavaScript": 0.9935
+    }
+  },
+  "limitations": [
+    "证据来自 10 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 185,
+    "commits_90d": 49,
+    "contributors": 162,
+    "forks": 3398,
+    "last_commit": "2026-12-12T19:00:23Z",
+    "open_issues": 264,
+    "release_count_365d": 1,
+    "stars": 40520,
+    "top10_share": 0.825,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.6936,
+    "days_since_commit": 5,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "19e1dc4fb8baf5972f5023f0f3b7f57a1b73d0f9",
+    "files": [
+      {
+        "path": ".github/FUNDING.yml",
+        "sha256": "da9bab9a65b896247b21b0431989e7d4aac6be8fed8afdde40376bf917ea2895"
+      },
+      {
+        "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+        "sha256": "1206f0d28d34b259cdc328225c714f9b780e0d40970f1926db1f4c014c2a4913"
+      },
+      {
+        "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+        "sha256": "6066ef05344d2a709bee8eda24706e52826421f06999f9fb2946495a87f0af7a"
+      },
+      {
+        "path": ".github/workflows/build.yml",
+        "sha256": "b6322de475b2eb7d6e94de9f17860aa35d419fbec5e48470effe832b2c2908db"
+      },
+      {
+        "path": ".github/workflows/docker.yml",
+        "sha256": "e486af55975899705b86f5d67eb220ab38a867f202e353c2a45c26a8ee6f0d2f"
+      },
+      {
+        "path": "CONTRIBUTING.md",
+        "sha256": "d98329302a335b0ab2260325cd2cb24bb635b09cf67e97884e833b8a4e6bc795"
+      },
+      {
+        "path": "Dockerfile",
+        "sha256": "70c58fceb208d3fd93b4d13577362fe84cf4b71ea66ad7bebc83dc248b238e58"
+      },
+      {
+        "path": "README.md",
+        "sha256": "bdcaa50bfdd827ca9cf0e935476018e377acaa9c771dff5073dc51c343a759e7"
+      },
+      {
+        "path": "compose.yml",
+        "sha256": "a7739fd80fc83b46e9a3d3dc81dbe0e9ed0660d5a43249df2178f8a6b4245d7a"
+      },
+      {
+        "path": "public/robots.txt",
+        "sha256": "d4f7433ec8480914aa388d566c624a71fdcb0335417338612331b391aa10445b"
+      }
+    ],
+    "tarball_sha256": "8944d6eb62bd78836235b9a9fb5e04095bc3d7ae17da5980376659107105d5e3"
+  },
+  "structure": {
+    "bytes": 3762432,
+    "entrypoints": [
+      "src/config/index.js",
+      "src/hooks/index.js",
+      "src/icons/index.js",
+      "src/utils/exportSQL/index.js",
+      "src/utils/importFrom/schemaQuery/index.js",
+      "src/utils/importSQL/index.js"
+    ],
+    "files": 309,
+    "loc_total": null,
+    "max_depth": 7,
+    "monorepo": false,
+    "top_modules": [
+      {
+        "bytes": 3106934,
+        "files": 281,
+        "path": "src"
+      },
+      {
+        "bytes": 539239,
+        "files": 18,
+        "path": "."
+      },
+      {
+        "bytes": 113664,
+        "files": 4,
+        "path": "public"
+      },
+      {
+        "bytes": 2579,
+        "files": 5,
+        "path": ".github"
+      },
+      {
+        "bytes": 16,
+        "files": 1,
+        "path": ".husky"
+      }
+    ]
+  }
+}
