@@ -1,6 +1,6 @@
 # osslens 静态站点索引
 
-- 基准时间 (as-of)：2026-12-16T14:30:49Z
+- 基准时间 (as-of)：2026-12-17T09:57:36Z
 - 产物：纯静态 HTML/MD；无后端、无外部 JS/CDN、零 LLM、零网络
 - 真源：`reports/*.md` · `data/featcards/` · `patterns/library.yaml` · `data/costs/costs.jsonl` · `data/abstract/runs.jsonl`（站点只读）
 
@@ -33,6 +33,7 @@
 | deepseek-ai/DeepEP | 2026-11-18T00:00:00Z | fast | [报告页](report-deepseek-ai__DeepEP__2026-11-18.html) · [源 MD](../reports/deepseek-ai__DeepEP__2026-11-18.md) |
 | deepseek-ai/FlashMLA | 2026-11-18T00:00:00Z | fast | [报告页](report-deepseek-ai__FlashMLA__2026-11-18.html) · [源 MD](../reports/deepseek-ai__FlashMLA__2026-11-18.md) |
 | deepspeedai/DeepSpeed | 2026-11-21T11:09:11Z | off（降级：本周配额已用满） | [报告页](report-deepspeedai__DeepSpeed__2026-11-21.html) · [源 MD](../reports/deepspeedai__DeepSpeed__2026-11-21.md) |
+| drawdb-io/drawdb | 2026-12-17T09:57:36Z | fast | [报告页](report-drawdb-io__drawdb__2026-12-17.html) · [源 MD](../reports/drawdb-io__drawdb__2026-12-17.md) |
 | duckdb/duckdb | 2026-12-15T08:29:06Z | fast | [报告页](report-duckdb__duckdb__2026-12-15.html) · [源 MD](../reports/duckdb__duckdb__2026-12-15.md) |
 | expo/expo | 2026-12-16T14:30:49Z | fast | [报告页](report-expo__expo__2026-12-16.html) · [源 MD](../reports/expo__expo__2026-12-16.md) |
 | gvergnaud/ts-pattern | 2026-11-23T12:52:56Z | fast | [报告页](report-gvergnaud__ts-pattern__2026-11-23.html) · [源 MD](../reports/gvergnaud__ts-pattern__2026-11-23.md) |
@@ -73,6 +74,7 @@
 | deepseek-ai/DeepEP | `f6aa38fe06cd` | classic | 4 |
 | deepseek-ai/FlashMLA | `395cb3afbb33` | hot | 0 |
 | deepspeedai/DeepSpeed | `7681845b3e20` | classic | 13 |
+| drawdb-io/drawdb | `19e1dc4fb8ba` | classic | 0 |
 | duckdb/duckdb | `8514e744a368` | classic | 0 |
 | expo/expo | `e742fc7bf8d1` | classic | 0 |
 | gvergnaud/ts-pattern | `05e20b669822` | classic | 0 |
