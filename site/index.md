@@ -1,6 +1,6 @@
 # osslens 静态站点索引
 
-- 基准时间 (as-of)：2026-12-18T09:43:02Z
+- 基准时间 (as-of)：2026-12-19T09:17:43Z
 - 产物：纯静态 HTML/MD；无后端、无外部 JS/CDN、零 LLM、零网络
 - 真源：`reports/*.md` · `data/featcards/` · `patterns/library.yaml` · `data/costs/costs.jsonl` · `data/abstract/runs.jsonl`（站点只读）
 
@@ -49,6 +49,7 @@
 | react/react | 2026-11-29T12:00:07Z | off（降级：本周配额已用满） | [报告页](report-react__react__2026-11-29.html) · [源 MD](../reports/react__react__2026-11-29.md) |
 | redis/redis | 2026-11-28T11:52:24Z | off（降级：本周配额已用满） | [报告页](report-redis__redis__2026-11-28.html) · [源 MD](../reports/redis__redis__2026-11-28.md) |
 | sgl-project/sglang | 2026-11-18T00:00:00Z | fast | [报告页](report-sgl-project__sglang__2026-11-18.html) · [源 MD](../reports/sgl-project__sglang__2026-11-18.md) |
+| sqlmapproject/sqlmap | 2026-12-19T09:17:43Z | fast | [报告页](report-sqlmapproject__sqlmap__2026-12-19.html) · [源 MD](../reports/sqlmapproject__sqlmap__2026-12-19.md) |
 | supabase/supabase | 2026-11-27T12:27:52Z | fast | [报告页](report-supabase__supabase__2026-11-27.html) · [源 MD](../reports/supabase__supabase__2026-11-27.md) |
 | tracel-ai/burn | 2026-11-30T13:49:43Z | fast | [报告页](report-tracel-ai__burn__2026-11-30.html) · [源 MD](../reports/tracel-ai__burn__2026-11-30.md) |
 | triton-inference-server/server | 2026-12-02T08:43:19Z | fast | [报告页](report-triton-inference-server__server__2026-12-02.html) · [源 MD](../reports/triton-inference-server__server__2026-12-02.md) |
@@ -93,6 +94,7 @@
 | redis/redis | `15d19442c4cd` | classic | 1 |
 | sgl-project/sglang | `—` | classic | 0 |
 | sgl-project/sglang | `e0decbc3388f` | classic | 19 |
+| sqlmapproject/sqlmap | `b505561c4069` | classic | 0 |
 | supabase/supabase | `d85e9b861619` | classic | 0 |
 | tracel-ai/burn | `0f6efbf167c1` | classic | 1 |
 | triton-inference-server/server | `96b25933c886` | classic | 3 |
