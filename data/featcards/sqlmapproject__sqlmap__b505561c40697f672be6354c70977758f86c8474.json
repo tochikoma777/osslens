@@ -1,0 +1,238 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": false,
+    "license": "NOASSERTION",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 5289,
+    "analyzed_at": "2026-12-19T09:17:43Z",
+    "channel": "classic",
+    "commit": "b505561c40697f672be6354c70977758f86c8474",
+    "created_at": "2012-06-26T09:52:15Z",
+    "repo": "sqlmapproject/sqlmap"
+  },
+  "lang": {
+    "shares": {
+      "C": 0.0022,
+      "C++": 0.0003,
+      "Dockerfile": 0.0,
+      "PLSQL": 0.0001,
+      "PLpgSQL": 0.0001,
+      "Perl": 0.0004,
+      "Python": 0.9945,
+      "Shell": 0.0024,
+      "TSQL": 0.0001
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 941,
+    "commits_90d": 201,
+    "contributors": 149,
+    "forks": 6487,
+    "last_commit": "2026-12-17T13:25:57Z",
+    "open_issues": 10,
+    "release_count_365d": 1,
+    "stars": 39272,
+    "top10_share": 0.9856,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.8109,
+    "days_since_commit": 2,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "b505561c40697f672be6354c70977758f86c8474",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "8a08fa07d955660a9feee7d8a4f439b32a589a3de77d006af993e36264c3de60"
+      },
+      {
+        "path": "doc/translations/README-ar-AR.md",
+        "sha256": "c81c70b24e91bccdeaa9a32ddabdf7a8b4f6e8e4c6f258992a398f5f6aa13092"
+      },
+      {
+        "path": "doc/translations/README-bg-BG.md",
+        "sha256": "a9817d45fd2cb3dd31487b341f05900fdbea6b1c1d4f98b0507500ec1009784b"
+      },
+      {
+        "path": "doc/translations/README-bn-BD.md",
+        "sha256": "20bd0a5558ec57ad434e99cc5013e431e49b7a0a408a9c481510e9451aa0d440"
+      },
+      {
+        "path": "doc/translations/README-ckb-KU.md",
+        "sha256": "43e8894f5b49f11b695fc5c86b254a988876dbfd356658abca66e9597cd7bd34"
+      },
+      {
+        "path": "doc/translations/README-es-MX.md",
+        "sha256": "89ccf05a628e5988f4ce7963f0e027ae9f12df5a5633ed67f147958a1d3d0f21"
+      },
+      {
+        "path": "doc/translations/README-fa-IR.md",
+        "sha256": "e0f2d960fce86271491093ed2aed8b2341959e78d1e43c2c4d0b3832ee35c661"
+      },
+      {
+        "path": "doc/translations/README-fr-FR.md",
+        "sha256": "b9ae5d543404ae85c6673102eaf767cf4036c1f44c775c6baa6351ffeaf91b22"
+      },
+      {
+        "path": "doc/translations/README-gr-GR.md",
+        "sha256": "50b7a8fa06dca4ec230e61029e04b9613239191b57f44a26d35bc4050c9931f6"
+      },
+      {
+        "path": "doc/translations/README-in-HI.md",
+        "sha256": "0b81fdbd3066f9313cb89d36c0b86adf8acbeb541e4b95aeb501564abac59bd6"
+      },
+      {
+        "path": "doc/translations/README-it-IT.md",
+        "sha256": "d2b0cf89c3e70baca25ef434bfba72115f7fd84c79b8fb831d4aa46f125b21ef"
+      },
+      {
+        "path": "doc/translations/README-ja-JP.md",
+        "sha256": "e86506a23aec31a8167a1ca16e441ed56eb2f203a7298a5acd0f18d0143eb179"
+      },
+      {
+        "path": "doc/translations/README-ka-GE.md",
+        "sha256": "5765c85036601de9be2af60396f5af0f0c14f6e2585d473f29fe957f4aafc6c2"
+      },
+      {
+        "path": "doc/translations/README-ko-KR.md",
+        "sha256": "502edd1a7bb36a04440b73eb1baa91e9dcdb919ab1dbff9e5a70e6a433207ad1"
+      },
+      {
+        "path": "doc/translations/README-ru-RU.md",
+        "sha256": "c2fea82cf24aaa5781fb8f7f08a7a8d7334e03d5a4ea736e527ef04a9c496512"
+      },
+      {
+        "path": "doc/translations/README-uk-UA.md",
+        "sha256": "9f1677da147ff3b1f84478b748f646a6e15ef4b77c5cd2bf12737f112e230770"
+      },
+      {
+        "path": "doc/translations/README-vi-VN.md",
+        "sha256": "fb432dd74af1a1821a869ef08d8cd44236195de13741114dc5b05aa6317f1b06"
+      },
+      {
+        "path": "extra/boundarycheck/README.md",
+        "sha256": "69cf88fe4a446344dac65d05ff4a1a61b417b7ac0534dcd36d9316d8a1513c56"
+      },
+      {
+        "path": "extra/dbwire/README.md",
+        "sha256": "870c339d8c42dd92cf0e9df4bb2278f14f61c0af4f55f94d2b394da0f97f6829"
+      },
+      {
+        "path": "extra/esperanto/README.md",
+        "sha256": "6bba718a29121b1f269b4f98f226d233b0cc441c3102cc149954584f88e74e7b"
+      }
+    ],
+    "tarball_sha256": "222cb5b37377c18b527387588d7af9a9591a1b8ccf168525f68bbdedab61857d"
+  },
+  "structure": {
+    "bytes": 15273754,
+    "entrypoints": [
+      "extra/esperanto/__main__.py"
+    ],
+    "files": 898,
+    "loc_total": null,
+    "max_depth": 7,
+    "monorepo": false,
+    "top_modules": [
+      {
+        "bytes": 7205224,
+        "files": 107,
+        "path": "data"
+      },
+      {
+        "bytes": 2850238,
+        "files": 150,
+        "path": "lib"
+      },
+      {
+        "bytes": 1730000,
+        "files": 125,
+        "path": "tests"
+      },
+      {
+        "bytes": 1589491,
+        "files": 70,
+        "path": "thirdparty"
+      },
+      {
+        "bytes": 768507,
+        "files": 79,
+        "path": "extra"
+      },
+      {
+        "bytes": 650886,
+        "files": 237,
+        "path": "plugins"
+      },
+      {
+        "bytes": 206386,
+        "files": 31,
+        "path": "doc"
+      },
+      {
+        "bytes": 144546,
+        "files": 85,
+        "path": "tamper"
+      },
+      {
+        "bytes": 117709,
+        "files": 8,
+        "path": "."
+      },
+      {
+        "bytes": 10767,
+        "files": 6,
+        "path": ".github"
+      }
+    ]
+  }
+}
