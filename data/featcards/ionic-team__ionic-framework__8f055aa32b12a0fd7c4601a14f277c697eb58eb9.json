@@ -1,0 +1,291 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "MIT",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 4871,
+    "analyzed_at": "2026-12-21T10:40:51Z",
+    "channel": "classic",
+    "commit": "8f055aa32b12a0fd7c4601a14f277c697eb58eb9",
+    "created_at": "2013-08-20T23:06:02Z",
+    "repo": "ionic-team/ionic-framework"
+  },
+  "lang": {
+    "shares": {
+      "CSS": 0.0029,
+      "Dockerfile": 0.0,
+      "HTML": 0.1986,
+      "Java": 0.0002,
+      "JavaScript": 0.0256,
+      "SCSS": 0.0779,
+      "Shell": 0.0098,
+      "TypeScript": 0.6757,
+      "Vue": 0.0094
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 610,
+    "commits_90d": 236,
+    "contributors": 392,
+    "forks": 13291,
+    "last_commit": "2026-12-18T19:41:58Z",
+    "open_issues": 443,
+    "release_count_365d": 45,
+    "stars": 52829,
+    "top10_share": 0.7984,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.172,
+    "days_since_commit": 3,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "8f055aa32b12a0fd7c4601a14f277c697eb58eb9",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "7f870261157f65cb4b8d3ea0752511ee1571e58c8e12f6b33270752424e2914d"
+      },
+      {
+        "path": "core/README.md",
+        "sha256": "00dff33438f0727575865a23a5f58b39a662e71bd757061a7c02653b0e28459a"
+      },
+      {
+        "path": "core/src/utils/test/playwright/docs/README.md",
+        "sha256": "a572c833d8bd358cc590151f38cb9772393f77511dc71db04df5526e48184b8d"
+      },
+      {
+        "path": "docs/README.md",
+        "sha256": "38e817337d0b5a0ca02c71981445627c17c0a011c7d632f4eca28009fd4f278b"
+      },
+      {
+        "path": "docs/angular/README.md",
+        "sha256": "8947b95c2283a46c648e28041328179e18a50007fec0c048f793120dc9683d81"
+      },
+      {
+        "path": "docs/core/README.md",
+        "sha256": "718779a03bcff18a1b2629f5cbf720f787497260da616282915c7bfc180a7b58"
+      },
+      {
+        "path": "docs/core/testing/README.md",
+        "sha256": "da73a3992112ad337cdb533f3771677226a72f3b91b937c45bf435905fefe078"
+      },
+      {
+        "path": "docs/react-router/README.md",
+        "sha256": "9a4a5710e8d84984d2f3fba23f052eba946ab9a7eee98a0f35f06f6caf3d0872"
+      },
+      {
+        "path": "docs/react/README.md",
+        "sha256": "7525f6cbb57bda5889e0e63cb4752970194ec78412876038a8f09d39e454bbf3"
+      },
+      {
+        "path": "docs/vue-router/README.md",
+        "sha256": "e5400842c3ff949d4d05a89edc5af5db7800a17782ec63a6a172063e6834b17d"
+      },
+      {
+        "path": "docs/vue/README.md",
+        "sha256": "cbee360145eb04f9304af93fed89bb40337577c3766e8060458a5bef6a0698aa"
+      },
+      {
+        "path": "packages/angular/README.md",
+        "sha256": "05c5a023f5bfce6456415b0e64d740a3d909edd0891527631218e4bed9acc6f8"
+      },
+      {
+        "path": "packages/angular/test/README.md",
+        "sha256": "a09f5b057ddd2154c25c6928960919f651c2caf3902353bc0e0b1e6a54cfd89c"
+      },
+      {
+        "path": "packages/docs/README.md",
+        "sha256": "4750dba1656d7537094fe44cf0c1f1931aea5178dfa3e478559faaeca8dd4786"
+      },
+      {
+        "path": "packages/migrate/README.md",
+        "sha256": "458a5642facb354865906c9183661b36d6bc2330ebdc8bc4ae8ee9ee1adf20f3"
+      },
+      {
+        "path": "packages/react-router/test/README.md",
+        "sha256": "2fc767fcca9a6bf44a18faec6d10837a375d8a091b224f7770109b2b4696a3aa"
+      },
+      {
+        "path": "packages/react/README.md",
+        "sha256": "66313f266aab90e26a924b7af1d390cf4d29dbbe116b0fa0c5e49881274dedda"
+      },
+      {
+        "path": "packages/react/test/README.md",
+        "sha256": "2386821d0c25248c3b557a1feedf900e40ad5f6c5c3dc15ed84671734d1ebea3"
+      },
+      {
+        "path": "packages/vue-router/README.md",
+        "sha256": "c1511d6610290a1ae5fb1a0253d7e0dc0ecfa9e462600ba95a78ce70f749756c"
+      },
+      {
+        "path": "packages/vue/README.md",
+        "sha256": "d022e90bbd8cb9c646212ade49ee3f81e745da1527ce5826f5186d9bec523a03"
+      }
+    ],
+    "tarball_sha256": "1db13fff8d1d1cacf1adc4efaca67c50ca31462c40a50815ecc42b8f5bb4aadd"
+  },
+  "structure": {
+    "bytes": 111747457,
+    "entrypoints": [
+      "core/custom-rules/index.js",
+      "core/src/index.ts",
+      "core/src/utils/browser/index.ts",
+      "core/src/utils/content/index.ts",
+      "core/src/utils/floating-point/index.ts",
+      "core/src/utils/focus-controller/index.ts",
+      "core/src/utils/forms/index.ts",
+      "core/src/utils/gesture/index.ts",
+      "core/src/utils/logging/index.ts",
+      "core/src/utils/menu-controller/index.ts",
+      "core/src/utils/rtl/index.ts",
+      "core/src/utils/sanitization/index.ts",
+      "core/src/utils/tap-click/index.ts",
+      "core/src/utils/test/playwright/index.ts",
+      "core/src/utils/test/playwright/matchers/index.ts",
+      "core/src/utils/test/playwright/page/utils/index.ts",
+      "core/src/utils/test/playwright/viewports/index.ts",
+      "core/src/utils/transition/index.ts",
+      "packages/angular/schematics/add/index.ts",
+      "packages/angular/src/common/directives/control-value-accessors/index.ts",
+      "packages/angular/src/common/index.ts",
+      "packages/angular/src/lazy/directives/control-value-accessors/index.ts",
+      "packages/angular/src/lazy/directives/validators/index.ts",
+      "packages/angular/src/lazy/index.ts",
+      "packages/angular/src/standalone/directives/index.ts",
+      "packages/angular/src/standalone/index.ts",
+      "packages/angular/test/base/src/app/lazy/keep-contents-mounted/index.ts",
+      "packages/angular/test/base/src/app/lazy/modal-dynamic-wrapper/index.ts",
+      "packages/angular/test/base/src/app/lazy/modal-inline/index.ts",
+      "packages/angular/test/base/src/app/lazy/modal-sheet-inline/index.ts",
+      "packages/angular/test/base/src/app/lazy/overlays-inline/index.ts",
+      "packages/angular/test/base/src/app/lazy/popover-inline/index.ts",
+      "packages/angular/test/base/src/app/lazy/version-test/index.ts",
+      "packages/migrate/src/migrations/index.ts",
+      "packages/react-router/src/index.ts",
+      "packages/react-router/test/base/src/utils/index.ts",
+      "packages/react-router/test/base/tests/e2e/plugins/index.js",
+      "packages/react-router/test/base/tests/e2e/support/index.js",
+      "packages/react/__mocks__/@ionic/core/loader/index.js",
+      "packages/react/__mocks__/ionicons/icons/index.js",
+      "packages/react/__mocks__/ionicons/index.js",
+      "packages/react/src/components/index.ts",
+      "packages/react/src/components/react-component-lib/index.ts",
+      "packages/react/src/index.ts",
+      "packages/react/src/lifecycle/index.ts",
+      "packages/react/src/models/index.ts",
+      "packages/react/src/routing/index.ts",
+      "packages/react/test/base/tests/e2e/plugins/index.js",
+      "packages/react/test/base/tests/e2e/support/index.js",
+      "packages/vue-router/src/index.ts",
+      "packages/vue/src/index.ts",
+      "packages/vue/test/base/src/router/index.ts",
+      "packages/vue/test/base/tests/e2e/plugins/index.js",
+      "packages/vue/test/base/tests/e2e/support/index.js"
+    ],
+    "files": 10692,
+    "loc_total": null,
+    "max_depth": 13,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 98879008,
+        "files": 9135,
+        "path": "core"
+      },
+      {
+        "bytes": 10952128,
+        "files": 1463,
+        "path": "packages"
+      },
+      {
+        "bytes": 1021929,
+        "files": 13,
+        "path": "."
+      },
+      {
+        "bytes": 384916,
+        "files": 2,
+        "path": "CHANGELOG_ARCHIVE"
+      },
+      {
+        "bytes": 210092,
+        "files": 25,
+        "path": "docs"
+      },
+      {
+        "bytes": 123057,
+        "files": 5,
+        "path": "BREAKING_ARCHIVE"
+      },
+      {
+        "bytes": 109813,
+        "files": 45,
+        "path": ".github"
+      },
+      {
+        "bytes": 66157,
+        "files": 2,
+        "path": "scripts"
+      },
+      {
+        "bytes": 241,
+        "files": 1,
+        "path": ".scripts"
+      },
+      {
+        "bytes": 116,
+        "files": 1,
+        "path": ".stackblitz"
+      }
+    ]
+  }
+}
