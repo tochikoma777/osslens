@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>报告 · ionic-team/ionic-framework</title>
+<style>:root{--bg:#f4f7fb;--surface:#fff;--ink:#14213d;--muted:#64748b;--line:#e2e8f0;--brand:#2563eb;--brand2:#06b6d4;--radius:16px;--shadow:0 10px 30px rgba(15,23,42,.07)}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.site-header{background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 55%,#0e7490 100%);color:#fff;padding:30px 24px 24px}
+.wrap{max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.brand-mark{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:800;background:linear-gradient(135deg,#38bdf8,#2563eb);box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.brand small{display:block;color:#bfdbfe;letter-spacing:.16em;font-size:.72em;text-transform:uppercase}
+header h1{font-size:1.9rem;margin:0 0 16px;letter-spacing:.01em}
+header nav{display:flex;flex-wrap:wrap;gap:8px}
+header nav a{color:#e0f2fe;text-decoration:none;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:.88em}
+header nav a:hover,header nav a.active{background:#fff;color:#1e3a8a;border-color:transparent}
+main{max-width:1120px;margin:26px auto 0;padding:0 24px}
+main>section,main>.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow);margin-bottom:20px}
+h1,h2,h3{line-height:1.25;color:#0f172a}
+.site-header h1,.site-header h2{color:#fff}
+h2{font-size:1.3rem;margin:0 0 12px}h3{font-size:1.06rem;margin:22px 0 8px}
+p{margin:8px 0}a{color:#1d4ed8}
+code{background:#eef2ff;color:#3730a3;padding:2px 6px;border-radius:6px;font-size:.9em}
+pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:12px;overflow:auto}
+pre code{background:none;color:inherit;padding:0}
+.hero{background:linear-gradient(135deg,#eff6ff,#f0fdfa);border-color:#bfdbfe}
+.hero h2{font-size:1.55rem;margin:4px 0 8px}
+.kicker{color:var(--brand);font-weight:700;letter-spacing:.14em;font-size:.72em;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:18px 0}
+.stat{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;transition:transform .18s,border-color .18s;box-shadow:0 4px 14px rgba(15,23,42,.04)}
+.stat:hover{transform:translateY(-2px);border-color:#93c5fd;box-shadow:0 12px 24px rgba(37,99,235,.12)}
+.stat-label{display:block;color:var(--muted);font-size:.82em}
+.stat strong{display:block;font-size:2rem;line-height:1.2;margin:6px 0;background:linear-gradient(90deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat-desc{color:var(--muted);font-size:.78em}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;margin:0;background:#fff;font-size:.92em}
+th,td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f8fafc;color:#334155;font-weight:600;white-space:nowrap;position:sticky;top:0}
+tbody tr:hover{background:#f8fbff}tbody tr:last-child td{border-bottom:0}
+.empty,.note{background:#fffbeb;border-left:4px solid #f59e0b;padding:12px 16px;margin:14px 0;border-radius:0 10px 10px 0;color:#78350f}
+.alert{background:#ffeef0;border-left:4px solid #d1242f;padding:12px 16px;margin:14px 0;border-radius:0 10px 10px 0;color:#7f1d1d}
+.badge-alert{display:inline-block;background:#d1242f;color:#fff;border-radius:999px;padding:2px 10px;font-size:.8em;font-weight:700}
+.pill{display:inline-block;background:#eff6ff;color:#1e40af;border:1px solid #dbeafe;border-radius:999px;padding:2px 10px;font-size:.78em;margin:2px}
+footer{max-width:1120px;margin:0 auto;padding:22px 24px 36px;color:var(--muted);font-size:.82em;text-align:center}
+@media(max-width:700px){header h1{font-size:1.45rem}main{padding:0 14px}main>section,main>.panel{padding:16px}.grid{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap"><div class="brand"><span class="brand-mark">O</span><div><small>osslens / static insights</small></div></div><h1>报告 · ionic-team/ionic-framework</h1><nav><a href="index.html">首页</a> · <a class="active" href="reports.html">报告</a> · <a href="timeline.html">时间线</a> · <a href="featcards.html">特征卡</a> · <a href="patterns.html">规律库</a> · <a href="costs.html">成本</a> · <a href="runs.html">抽象 run</a> · <a href="search.html">检索</a> · <a href="tags.html">范式标签</a> · <a href="compare.html">并排对比</a> · <a href="selection.html">技术选型</a></nav></div></header>
+<main class="wrap">
+<p class="note">源 MD：<code>../reports/ionic-team__ionic-framework__2026-12-21.md</code>；下方六个阅读模块 + 附录顺序固定不变。</p>
+<h1>ionic-team/ionic-framework 深度分析</h1>
+<p>&gt; 阅读档位：选型尽调（profile=adoption_due_diligence） &gt; 注意力预算：定位 15 / 架构 15 / 抽象 10 / ADR 10 / 扩展 5 / 经验卡 0 / 工程维护 45 &gt; 证据约定：[事实] 确定性提取 · [判断] 有 file:line 或文档锚点 · [未获得] 当前未采集</p>
+<h2>导读</h2>
+<p>&gt; <strong>是什么</strong>：A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript. &gt; <strong>架构一句话</strong>：[判断] 顶层以 <code>core</code>、<code>packages</code>、<code>.</code> 为主，入口为 <code>core/custom-rules/index.js</code>（静态结构判断，未做动态跟踪）。 &gt; <strong>最大风险</strong>：Top1 贡献者占比 17.20%，决策集中度需关注 &gt; <strong>不适合</strong>：需要稳定 API/长期支持承诺的场景，请先核对发布节奏与维护状态；依赖链许可证与权重许可能力当前未采集，不能据此做出商用结论。</p>
+<h2>1. 项目定位与目标</h2>
+<p>[事实] ionic-team/ionic-framework 属于 <code>未指定</code> 领域、<code>classic</code> 通道，主语言 TypeScript（68%），52,829 stars / 13,291 forks。</p>
+<p>[事实] 项目自述：A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript.。</p>
+<p>[事实] README 摘要：Ionic Framework integration for Vue 3 apps. 1. Install dependencies in <code>@ionic/core</code>: cd core &amp;&amp; npm install 2. Build <code>@ionic/core</code>. This will generate Vue component bindings in the <code>packages/vue</code> directory: npm run build 3. Install dependencies in <code>@ionic/vue</code>: cd packages/vue &amp;&amp; npm install 4. Build <code>@ionic/vue</code>: npm run build 5. Install dependencies in <code>@ionic/vue-router</code>: cd packages/vue-router &amp;&amp; npm install 6. Build <code>@ionic/vue-router</code>:。</p>
+<ul><li><strong>目标用户</strong>：[判断] 应用与平台开发者；终端用户与性能调优人员</li><li><strong>替代方案与差异</strong>：[未获得] 本次未采集竞品对比与 roadmap，不得据此推断「没有替代品」。</li><li><strong>不解决什么</strong>：[未获得] 没有路线图与 issue 语料，无法可靠界定能力边界。</li></ul>
+<p>[判断] 阶段信号：仓库已存在 4,871 天，近一年发布 45 个版本，最近提交距今 3 天，维护状态「active」。这只说明是否仍在维护，不等于成熟度结论。</p>
+<h2>2. 架构全景</h2>
+<h3>2.1 上下文边界</h3>
+<p>[判断] 架构说明文档：<code>README.md</code>, <code>core/README.md</code>, <code>core/src/utils/test/playwright/docs/README.md</code>, <code>docs/README.md</code>, <code>docs/angular/README.md</code>；边界结论来自文档与目录结构，未经运行验证。 [事实] 硬件/内核线索：vendors=[]、kernel_langs=[]。</p>
+<h3>2.2 模块职责</h3>
+<table><thead><tr><th>模块</th><th>文件数</th><th>职责（启发式）</th></tr></thead><tbody><tr><td><code>core</code></td><td>9,135</td><td>核心实现</td></tr><tr><td><code>packages</code></td><td>1,463</td><td>业务实现（职责需人工确认）</td></tr><tr><td><code>.</code></td><td>13</td><td>业务实现（职责需人工确认）</td></tr><tr><td><code>CHANGELOG_ARCHIVE</code></td><td>2</td><td>业务实现（职责需人工确认）</td></tr><tr><td><code>docs</code></td><td>25</td><td>文档</td></tr></tbody></table>
+<h3>2.3 一次调用的路径（运行时视图）</h3>
+<p>[判断] 静态推断：<code>core/custom-rules/index.js</code>, <code>core/src/index.ts</code>, <code>core/src/utils/browser/index.ts</code>, <code>core/src/utils/content/index.ts</code>, <code>core/src/utils/floating-point/index.ts</code>, <code>core/src/utils/focus-controller/index.ts</code>, <code>core/src/utils/forms/index.ts</code>, <code>core/src/utils/gesture/index.ts</code>, <code>core/src/utils/logging/index.ts</code>, <code>core/src/utils/menu-controller/index.ts</code>, <code>core/src/utils/rtl/index.ts</code>, <code>core/src/utils/sanitization/index.ts</code>, <code>core/src/utils/tap-click/index.ts</code>, <code>core/src/utils/test/playwright/index.ts</code>, <code>core/src/utils/test/playwright/matchers/index.ts</code>, <code>core/src/utils/test/playwright/page/utils/index.ts</code>, <code>core/src/utils/test/playwright/viewports/index.ts</code>, <code>core/src/utils/transition/index.ts</code>, <code>packages/angular/schematics/add/index.ts</code>, <code>packages/angular/src/common/directives/control-value-accessors/index.ts</code>, <code>packages/angular/src/common/index.ts</code>, <code>packages/angular/src/lazy/directives/control-value-accessors/index.ts</code>, <code>packages/angular/src/lazy/directives/validators/index.ts</code>, <code>packages/angular/src/lazy/index.ts</code>, <code>packages/angular/src/standalone/directives/index.ts</code>, <code>packages/angular/src/standalone/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/keep-contents-mounted/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/modal-dynamic-wrapper/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/modal-inline/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/modal-sheet-inline/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/overlays-inline/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/popover-inline/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/version-test/index.ts</code>, <code>packages/migrate/src/migrations/index.ts</code>, <code>packages/react-router/src/index.ts</code>, <code>packages/react-router/test/base/src/utils/index.ts</code>, <code>packages/react-router/test/base/tests/e2e/plugins/index.js</code>, <code>packages/react-router/test/base/tests/e2e/support/index.js</code>, <code>packages/react/__mocks__/@ionic/core/loader/index.js</code>, <code>packages/react/__mocks__/ionicons/icons/index.js</code>, <code>packages/react/__mocks__/ionicons/index.js</code>, <code>packages/react/src/components/index.ts</code>, <code>packages/react/src/components/react-component-lib/index.ts</code>, <code>packages/react/src/index.ts</code>, <code>packages/react/src/lifecycle/index.ts</code>, <code>packages/react/src/models/index.ts</code>, <code>packages/react/src/routing/index.ts</code>, <code>packages/react/test/base/tests/e2e/plugins/index.js</code>, <code>packages/react/test/base/tests/e2e/support/index.js</code>, <code>packages/vue-router/src/index.ts</code>, <code>packages/vue/src/index.ts</code>, <code>packages/vue/test/base/src/router/index.ts</code>, <code>packages/vue/test/base/tests/e2e/plugins/index.js</code>, <code>packages/vue/test/base/tests/e2e/support/index.js</code> → 输出。内部 import 边约 0 条，只用于判断调用方向；<strong>未做运行时跟踪</strong>，参数与分支需读源码确认。</p>
+<h3>2.4 数据与控制流</h3>
+<p>[未获得] 未检测到并行/缓存轴证据；不代表项目中不存在。</p>
+<pre><code class="language-mermaid">graph TD
+  A[无可提取的内部模块依赖边]</code></pre>
+<h2>3. 核心抽象与契约</h2>
+<p>[未获得] 本次源码切片未识别到显式接口/注册模式；这不等于项目没有抽象层，只说明当前采集粒度不足。</p>
+<p>入口候选（可作为契约阅读起点）：<code>core/custom-rules/index.js</code>、<code>core/src/index.ts</code>、<code>core/src/utils/browser/index.ts</code>、<code>core/src/utils/content/index.ts</code>、<code>core/src/utils/floating-point/index.ts</code>、<code>core/src/utils/focus-controller/index.ts</code>、<code>core/src/utils/forms/index.ts</code>、<code>core/src/utils/gesture/index.ts</code>、<code>core/src/utils/logging/index.ts</code>、<code>core/src/utils/menu-controller/index.ts</code>、<code>core/src/utils/rtl/index.ts</code>、<code>core/src/utils/sanitization/index.ts</code>、<code>core/src/utils/tap-click/index.ts</code>、<code>core/src/utils/test/playwright/index.ts</code>、<code>core/src/utils/test/playwright/matchers/index.ts</code>、<code>core/src/utils/test/playwright/page/utils/index.ts</code>、<code>core/src/utils/test/playwright/viewports/index.ts</code>、<code>core/src/utils/transition/index.ts</code>、<code>packages/angular/schematics/add/index.ts</code>、<code>packages/angular/src/common/directives/control-value-accessors/index.ts</code>、<code>packages/angular/src/common/index.ts</code>、<code>packages/angular/src/lazy/directives/control-value-accessors/index.ts</code>、<code>packages/angular/src/lazy/directives/validators/index.ts</code>、<code>packages/angular/src/lazy/index.ts</code>、<code>packages/angular/src/standalone/directives/index.ts</code>、<code>packages/angular/src/standalone/index.ts</code>、<code>packages/angular/test/base/src/app/lazy/keep-contents-mounted/index.ts</code>、<code>packages/angular/test/base/src/app/lazy/modal-dynamic-wrapper/index.ts</code>、<code>packages/angular/test/base/src/app/lazy/modal-inline/index.ts</code>、<code>packages/angular/test/base/src/app/lazy/modal-sheet-inline/index.ts</code>、<code>packages/angular/test/base/src/app/lazy/overlays-inline/index.ts</code>、<code>packages/angular/test/base/src/app/lazy/popover-inline/index.ts</code>、<code>packages/angular/test/base/src/app/lazy/version-test/index.ts</code>、<code>packages/migrate/src/migrations/index.ts</code>、<code>packages/react-router/src/index.ts</code>、<code>packages/react-router/test/base/src/utils/index.ts</code>、<code>packages/react-router/test/base/tests/e2e/plugins/index.js</code>、<code>packages/react-router/test/base/tests/e2e/support/index.js</code>、<code>packages/react/__mocks__/@ionic/core/loader/index.js</code>、<code>packages/react/__mocks__/ionicons/icons/index.js</code>、<code>packages/react/__mocks__/ionicons/index.js</code>、<code>packages/react/src/components/index.ts</code>、<code>packages/react/src/components/react-component-lib/index.ts</code>、<code>packages/react/src/index.ts</code>、<code>packages/react/src/lifecycle/index.ts</code>、<code>packages/react/src/models/index.ts</code>、<code>packages/react/src/routing/index.ts</code>、<code>packages/react/test/base/tests/e2e/plugins/index.js</code>、<code>packages/react/test/base/tests/e2e/support/index.js</code>、<code>packages/vue-router/src/index.ts</code>、<code>packages/vue/src/index.ts</code>、<code>packages/vue/test/base/src/router/index.ts</code>、<code>packages/vue/test/base/tests/e2e/plugins/index.js</code>、<code>packages/vue/test/base/tests/e2e/support/index.js</code></p>
+<h2>4. 关键设计决策（ADR）</h2>
+<p>每条固定六字段：决策 / 替代 / 代价 / 证据 / 可复用规则 / 边界·反模式。</p>
+<h3>ADR-1 · t1: 核心包构建时生成 Vue 组件绑定</h3>
+<ul><li><strong>决策</strong>：核心包构建时生成 Vue 组件绑定</li><li><strong>替代</strong>：在 Vue 包内手写组件封装</li><li><strong>代价</strong>：构建顺序耦合，需先构建 core</li><li><strong>证据</strong>：<code>packages/vue/README.md:9</code></li><li><strong>可复用规则</strong>：跨框架绑定由核心构建生成，避免手写重复封装</li><li><strong>边界/反模式</strong>：仅适合组件数量大且 API 稳定的库；小规模或强定制场景不适用</li></ul>
+<h3>ADR-2 · t2: 构建通过不代表类型干净，需单独 typecheck</h3>
+<ul><li><strong>决策</strong>：构建通过不代表类型干净，需单独 typecheck</li><li><strong>替代</strong>：依赖 rollup 构建报告类型错误</li><li><strong>代价</strong>：CI 需额外跑 typecheck 步骤</li><li><strong>证据</strong>：<code>packages/vue/README.md:33</code></li><li><strong>可复用规则</strong>：类型检查独立于构建，构建成功不等于类型正确</li><li><strong>边界/反模式</strong>：仅当构建工具把类型错误降级为警告时必要；严格构建可省略</li></ul>
+<h3>ADR-3 · t3: E2E 用 Cypress 在测试应用内跑</h3>
+<ul><li><strong>决策</strong>：E2E 用 Cypress 在测试应用内跑</li><li><strong>替代</strong>：仅做单元测试</li><li><strong>代价</strong>：需先构建并 sync 本地改动</li><li><strong>证据</strong>：<code>packages/vue/README.md:34</code></li><li><strong>可复用规则</strong>：跨框架集成用真实测试应用做 E2E 验证</li><li><strong>边界/反模式</strong>：适合组件交互与路由集成；纯逻辑工具函数用单测更划算</li></ul>
+<h3>ADR-4 · t4: PR 必须附带验证新功能的测试</h3>
+<ul><li><strong>决策</strong>：PR 必须附带验证新功能的测试</li><li><strong>替代</strong>：仅靠人工回归</li><li><strong>代价</strong>：贡献门槛提高，评审周期变长</li><li><strong>证据</strong>：<code>packages/vue/README.md:38</code></li><li><strong>可复用规则</strong>：缺陷修复与功能 PR 需带新测试</li><li><strong>边界/反模式</strong>：适合长期维护的公共库；一次性脚本或实验分支可放宽</li></ul>
+<h2>5. 扩展与改造路径</h2>
+<p>[未获得] 未识别到显式插件/注册点。</p>
+<p>[判断] 新增能力的静态路径（需按实际代码复核）：</p>
+<ol><li>在入口处接入参数/配置（入口候选：<code>core/custom-rules/index.js</code>, <code>core/src/index.ts</code>, <code>core/src/utils/browser/index.ts</code>, <code>core/src/utils/content/index.ts</code>, <code>core/src/utils/floating-point/index.ts</code>, <code>core/src/utils/focus-controller/index.ts</code>, <code>core/src/utils/forms/index.ts</code>, <code>core/src/utils/gesture/index.ts</code>, <code>core/src/utils/logging/index.ts</code>, <code>core/src/utils/menu-controller/index.ts</code>, <code>core/src/utils/rtl/index.ts</code>, <code>core/src/utils/sanitization/index.ts</code>, <code>core/src/utils/tap-click/index.ts</code>, <code>core/src/utils/test/playwright/index.ts</code>, <code>core/src/utils/test/playwright/matchers/index.ts</code>, <code>core/src/utils/test/playwright/page/utils/index.ts</code>, <code>core/src/utils/test/playwright/viewports/index.ts</code>, <code>core/src/utils/transition/index.ts</code>, <code>packages/angular/schematics/add/index.ts</code>, <code>packages/angular/src/common/directives/control-value-accessors/index.ts</code>, <code>packages/angular/src/common/index.ts</code>, <code>packages/angular/src/lazy/directives/control-value-accessors/index.ts</code>, <code>packages/angular/src/lazy/directives/validators/index.ts</code>, <code>packages/angular/src/lazy/index.ts</code>, <code>packages/angular/src/standalone/directives/index.ts</code>, <code>packages/angular/src/standalone/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/keep-contents-mounted/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/modal-dynamic-wrapper/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/modal-inline/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/modal-sheet-inline/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/overlays-inline/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/popover-inline/index.ts</code>, <code>packages/angular/test/base/src/app/lazy/version-test/index.ts</code>, <code>packages/migrate/src/migrations/index.ts</code>, <code>packages/react-router/src/index.ts</code>, <code>packages/react-router/test/base/src/utils/index.ts</code>, <code>packages/react-router/test/base/tests/e2e/plugins/index.js</code>, <code>packages/react-router/test/base/tests/e2e/support/index.js</code>, <code>packages/react/__mocks__/@ionic/core/loader/index.js</code>, <code>packages/react/__mocks__/ionicons/icons/index.js</code>, <code>packages/react/__mocks__/ionicons/index.js</code>, <code>packages/react/src/components/index.ts</code>, <code>packages/react/src/components/react-component-lib/index.ts</code>, <code>packages/react/src/index.ts</code>, <code>packages/react/src/lifecycle/index.ts</code>, <code>packages/react/src/models/index.ts</code>, <code>packages/react/src/routing/index.ts</code>, <code>packages/react/test/base/tests/e2e/plugins/index.js</code>, <code>packages/react/test/base/tests/e2e/support/index.js</code>, <code>packages/vue-router/src/index.ts</code>, <code>packages/vue/src/index.ts</code>, <code>packages/vue/test/base/src/router/index.ts</code>, <code>packages/vue/test/base/tests/e2e/plugins/index.js</code>, <code>packages/vue/test/base/tests/e2e/support/index.js</code>, <code>core</code>）；</li><li>复用上表中的注册/分派结构，实现新的后端或适配器；</li><li>补对应测试与文档，再走发布流程。</li></ol>
+<ul><li>扩展文档：[未获得]</li><li>改造成本：[未获得] 需要先确认契约稳定性与测试覆盖，本报告不估算人日。</li></ul>
+<h2>6. 经验卡</h2>
+<h3>经验 1 · 跨框架绑定由核心构建生成，避免手写重复封装</h3>
+<ul><li><strong>证据</strong>：<code>packages/vue/README.md:9</code>（来自 ionic-team/ionic-framework）</li><li><strong>适用边界</strong>：仅适合组件数量大且 API 稳定的库；小规模或强定制场景不适用</li><li><strong>反模式</strong>：在边界之外照搬「核心包构建时生成 Vue 组件绑定」，代价会变成「构建顺序耦合，需先构建 core」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「核心包构建时生成 Vue 组件绑定」而非「在 Vue 包内手写组件封装」</li></ul>
+<h3>经验 2 · 类型检查独立于构建，构建成功不等于类型正确</h3>
+<ul><li><strong>证据</strong>：<code>packages/vue/README.md:33</code>（来自 ionic-team/ionic-framework）</li><li><strong>适用边界</strong>：仅当构建工具把类型错误降级为警告时必要；严格构建可省略</li><li><strong>反模式</strong>：在边界之外照搬「构建通过不代表类型干净，需单独 typecheck」，代价会变成「CI 需额外跑 typecheck 步骤」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「构建通过不代表类型干净，需单独 typecheck」而非「依赖 rollup 构建报告类型错误」</li></ul>
+<h3>经验 3 · 跨框架集成用真实测试应用做 E2E 验证</h3>
+<ul><li><strong>证据</strong>：<code>packages/vue/README.md:34</code>（来自 ionic-team/ionic-framework）</li><li><strong>适用边界</strong>：适合组件交互与路由集成；纯逻辑工具函数用单测更划算</li><li><strong>反模式</strong>：在边界之外照搬「E2E 用 Cypress 在测试应用内跑」，代价会变成「需先构建并 sync 本地改动」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「E2E 用 Cypress 在测试应用内跑」而非「仅做单元测试」</li></ul>
+<h3>经验 4 · 缺陷修复与功能 PR 需带新测试</h3>
+<ul><li><strong>证据</strong>：<code>packages/vue/README.md:38</code>（来自 ionic-team/ionic-framework）</li><li><strong>适用边界</strong>：适合长期维护的公共库；一次性脚本或实验分支可放宽</li><li><strong>反模式</strong>：在边界之外照搬「PR 必须附带验证新功能的测试」，代价会变成「贡献门槛提高，评审周期变长」</li><li><strong>如果我来做</strong>：先确认边界成立，再选择「PR 必须附带验证新功能的测试」而非「仅靠人工回归」</li></ul>
+<h2>附录 A 证据索引与未知项</h2>
+<h3>A1. 代码证据索引</h3>
+<table><thead><tr><th>id</th><th>决策</th><th>证据</th></tr></thead><tbody><tr><td>t1</td><td>核心包构建时生成 Vue 组件绑定</td><td><code>packages/vue/README.md:9</code></td></tr><tr><td>t2</td><td>构建通过不代表类型干净，需单独 typecheck</td><td><code>packages/vue/README.md:33</code></td></tr><tr><td>t3</td><td>E2E 用 Cypress 在测试应用内跑</td><td><code>packages/vue/README.md:34</code></td></tr><tr><td>t4</td><td>PR 必须附带验证新功能的测试</td><td><code>packages/vue/README.md:38</code></td></tr></tbody></table>
+<ul><li>置信度：med</li><li>架构范式标签：广适配、模块化</li></ul>
+<h3>A2. 外部资料</h3>
+<ul><li>来源：deepwiki</li><li>url：https://deepwiki.com/ionic-team/ionic-framework</li><li>fetched_at：2026-12-21T20:09:41Z</li><li>sha256：<code>f0de9cd22c3b7d45bfdd250baca5e4ebcf9ada7c72617a0f328e334d37d50f16</code></li><li>判定：hit — 正文含 10 个仓库内真实路径（阈值 3）</li><li>原文快照：<code>source.txt</code>（与判定元数据分文件存放）</li></ul>
+<h3>A3. 未获得项</h3>
+<ul><li>依赖链许可证、模型权重/数据许可、CLA —— 未采集；</li><li>issue/PR 响应质量、CI 运行结果 —— 未采集；</li><li>roadmap、竞品对比、用户画像 —— 未采集；</li></ul>
+<p><strong>未获得的指标</strong>：</p>
+<ul><li><code>used_by</code>：GitHub 无公开 API；L0 标注为未获得，不估算</li></ul>
+<h2>附录 B 许可证 / 维护 / 工程 / 成本</h2>
+<h3>B1. 许可证与合规风险</h3>
+<p>[事实] 主许可证 <strong>MIT</strong>；组织类型 —；治理文档：有。</p>
+<p>[未获得] 依赖链是否存在 GPL/AGPL、模型权重与数据集许可、CLA 要求；这些必须人工或由后续数据源补齐，本报告不给出「可商用」结论。</p>
+<h3>B2. 维护状态与风险</h3>
+<p>[事实] 贡献者 392 人，Top1 占比 17.20%；近 90 天 / 365 天提交 236 / 610 次；最近提交距今 3 天，维护状态「active」。</p>
+<ul><li>Top1 贡献者占比 17.20%，决策集中度需关注</li></ul>
+<h3>B3. 运行与工程体系</h3>
+<p>[事实] 仓库约 10,692 个文件、106.6 MiB；本次采集 20 个源码切片（tarball <code>1db13fff8d1d1cac</code>）。 [事实] 语言构成：CSS 0.29%、Dockerfile 0.00%、HTML 19.86%、Java 0.02%、JavaScript 2.56%、SCSS 7.79%、Shell 0.98%、TypeScript 67.57%、Vue 0.94%；硬件 vendors=[]、kernel_langs=[]。</p>
+<p>[未获得] 构建脚本、依赖安装、测试体系、CI/CD、配置与 secret 管理未采集；本报告不能回答「能否在目标环境跑起来」。</p>
+<p><strong>特征卡已知限制</strong>：</p>
+<ul><li>证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入</li><li>issue_close_ratio_90d 需 search API，L0/L1 未调用</li><li>cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null</li></ul>
+<h3>B4. 运行元数据与成本</h3>
+<table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>仓库</td><td>ionic-team/ionic-framework</td></tr><tr><td>commit</td><td><code>8f055aa32b12a0fd7c4601a14f277c697eb58eb9</code></td></tr><tr><td>分析基准时间 (as-of)</td><td>2026-12-21T10:40:51Z</td></tr><tr><td>通道 / 领域</td><td>classic / 未指定</td></tr><tr><td>请求档位 (requested_depth)</td><td>fast</td></tr><tr><td><strong>实际档位</strong> (actual_depth)</td><td>fast</td></tr><tr><td>降级原因 (reason)</td><td>baseline — 按通道基线</td></tr><tr><td>配额状态 (quota_state)</td><td>strong 0/1、fast 0/5（周起点 2026-12-21）；tokens 周 0/2000000、月 161970/6000000（月起点 2026-12-01）</td></tr><tr><td>快照 sha256</td><td><code>4af2eb33992528f2a5e826593383b94213229765e92a034fdaba9c3f5b9ef0fe</code></td></tr><tr><td>成本说明</td><td>本次 ¥0.0173（模型调用 1 次）；输入 7,430 tok / 命中 256 tok / 输出 372 tok</td></tr><tr><td>累计</td><td>本周 ¥0.0173 / 7,802 tok；本月 ¥0.3840 / 169,772 tok</td></tr><tr><td>单价</td><td>deepseek-flash 输入未命中 ¥2/M · 缓存命中 ¥0.04/M · 输出 ¥8/M（官方中文页，核对 2026-11-03，取高峰价；低谷约为一半）</td></tr><tr><td>口径</td><td>本次分析的成本（不含开发期重复调用）；账户累计见 cost；成本说明同 as-of 重跑不变（幂等优先）；两者不一致是设计，不是 bug</td></tr></tbody></table>
+<p><strong>档位决策链路</strong>：</p>
+<ol><li>L1 通道基线：classic → strong；自动链按 auto_default=fast 取更省档位 → fast（非 L4 人工 override）</li><li>凭据：齐全</li><li>L2 周配额：fast 已用 0/5，未用满</li><li>L3 预算：估算 2693 × 安全系数 1.3 = 3500 tok（单选上限 120000），周 0/2000000</li><li>结论：实际档位 fast（按通道基线）</li></ol>
+<p><strong>上下文组装</strong>（裁剪发生在调用之前）：</p>
+<table><thead><tr><th>块</th><th>优先级</th><th>估算 token</th></tr></thead><tbody><tr><td>featcard</td><td>1</td><td>2,260</td></tr><tr><td>readme</td><td>2</td><td>433</td></tr></tbody></table>
+<ul><li>丢弃：—</li><li>合计 2,693 / 上限 120,000</li></ul>
+<h3>B5. 特征卡摘要</h3>
+<ul><li>卡文件：<code>data/featcards/ionic-team__ionic-framework__8f055aa32b12a0fd7c4601a14f277c697eb58eb9.json</code>（schema 1.0）</li><li>入口文件：core/custom-rules/index.js, core/src/index.ts, core/src/utils/browser/index.ts, core/src/utils/content/index.ts, core/src/utils/floating-point/index.ts, core/src/utils/focus-controller/index.ts, core/src/utils/forms/index.ts, core/src/utils/gesture/index.ts, core/src/utils/logging/index.ts, core/src/utils/menu-controller/index.ts, core/src/utils/rtl/index.ts, core/src/utils/sanitization/index.ts, core/src/utils/tap-click/index.ts, core/src/utils/test/playwright/index.ts, core/src/utils/test/playwright/matchers/index.ts, core/src/utils/test/playwright/page/utils/index.ts, core/src/utils/test/playwright/viewports/index.ts, core/src/utils/transition/index.ts, packages/angular/schematics/add/index.ts, packages/angular/src/common/directives/control-value-accessors/index.ts, packages/angular/src/common/index.ts, packages/angular/src/lazy/directives/control-value-accessors/index.ts, packages/angular/src/lazy/directives/validators/index.ts, packages/angular/src/lazy/index.ts, packages/angular/src/standalone/directives/index.ts, packages/angular/src/standalone/index.ts, packages/angular/test/base/src/app/lazy/keep-contents-mounted/index.ts, packages/angular/test/base/src/app/lazy/modal-dynamic-wrapper/index.ts, packages/angular/test/base/src/app/lazy/modal-inline/index.ts, packages/angular/test/base/src/app/lazy/modal-sheet-inline/index.ts, packages/angular/test/base/src/app/lazy/overlays-inline/index.ts, packages/angular/test/base/src/app/lazy/popover-inline/index.ts, packages/angular/test/base/src/app/lazy/version-test/index.ts, packages/migrate/src/migrations/index.ts, packages/react-router/src/index.ts, packages/react-router/test/base/src/utils/index.ts, packages/react-router/test/base/tests/e2e/plugins/index.js, packages/react-router/test/base/tests/e2e/support/index.js, packages/react/__mocks__/@ionic/core/loader/index.js, packages/react/__mocks__/ionicons/icons/index.js, packages/react/__mocks__/ionicons/index.js, packages/react/src/components/index.ts, packages/react/src/components/react-component-lib/index.ts, packages/react/src/index.ts, packages/react/src/lifecycle/index.ts, packages/react/src/models/index.ts, packages/react/src/routing/index.ts, packages/react/test/base/tests/e2e/plugins/index.js, packages/react/test/base/tests/e2e/support/index.js, packages/vue-router/src/index.ts, packages/vue/src/index.ts, packages/vue/test/base/src/router/index.ts, packages/vue/test/base/tests/e2e/plugins/index.js, packages/vue/test/base/tests/e2e/support/index.js</li><li>最大目录深度：13；monorepo：是</li><li>源码切片：20 个文件（tarball <code>1db13fff8d1d1cac</code>）</li><li>依赖：直接 / 传递 = — / —（L1 未解析清单文件）</li></ul>
+<p><strong>并行轴</strong></p>
+<ul><li>并行 <code>CP</code> = false（无证据）</li><li>并行 <code>DP</code> = false（无证据）</li><li>并行 <code>EP</code> = false（无证据）</li><li>并行 <code>PP</code> = false（无证据）</li><li>并行 <code>SP</code> = false（无证据）</li><li>并行 <code>TP</code> = false（无证据）</li></ul>
+<p><strong>缓存</strong></p>
+<ul><li>缓存 <code>kv_offload</code> = false（无证据）</li><li>缓存 <code>paged</code> = false（无证据）</li><li>缓存 <code>prefix_reuse</code> = false（无证据）</li><li>缓存 <code>radix</code> = false（无证据）</li></ul>
+<ul><li>硬件：vendors=[]、arch_gates=[]、kernel_langs=[]</li><li>治理文档：是</li></ul>
+<p><strong>依赖图</strong>（内部模块 import 边，节点/边排序后输出）</p>
+<pre><code class="language-mermaid">graph TD
+  A[无可提取的内部模块依赖边]</code></pre>
+<p><strong>已知限制</strong>：</p>
+<ul><li>证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入</li><li>issue_close_ratio_90d 需 search API，L0/L1 未调用</li><li>cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null</li></ul>
+<h3>B6. 体检事实（确定性，零 LLM）</h3>
+<table><thead><tr><th>指标</th><th>值</th></tr></thead><tbody><tr><td>Star / Fork</td><td>52,829 / 13,291</td></tr><tr><td>被依赖 (Used by)</td><td>—</td></tr><tr><td>贡献者 / Top1 占比</td><td>392 / 17.20%</td></tr><tr><td>Top10 贡献集中度</td><td>79.84%</td></tr><tr><td>90 天 / 365 天提交</td><td>236 / 610</td></tr><tr><td>最近提交 / 距今天数</td><td>2026-12-18T19:41:58Z / 3</td></tr><tr><td>维护状态</td><td>active</td></tr><tr><td>项目年龄 / 发布数(365d)</td><td>4,871 天 / 45</td></tr><tr><td>组织类型 / 许可证</td><td>— / MIT</td></tr><tr><td>文件数 / 体积</td><td>10,692 / 106.6 MiB</td></tr><tr><td>内部模块依赖边</td><td>0</td></tr></tbody></table>
+<p><strong>语言构成</strong>：CSS 0.29%、Dockerfile 0.00%、HTML 19.86%、Java 0.02%、JavaScript 2.56%、SCSS 7.79%、Shell 0.98%、TypeScript 67.57%、Vue 0.94%</p>
+<p><strong>模块体量 Top10</strong></p>
+<table><thead><tr><th>模块</th><th>文件数</th><th>字节</th></tr></thead><tbody><tr><td>core</td><td>9,135</td><td>98,879,008</td></tr><tr><td>packages</td><td>1,463</td><td>10,952,128</td></tr><tr><td>.</td><td>13</td><td>1,021,929</td></tr><tr><td>CHANGELOG_ARCHIVE</td><td>2</td><td>384,916</td></tr><tr><td>docs</td><td>25</td><td>210,092</td></tr><tr><td>BREAKING_ARCHIVE</td><td>5</td><td>123,057</td></tr><tr><td>.github</td><td>45</td><td>109,813</td></tr><tr><td>scripts</td><td>2</td><td>66,157</td></tr><tr><td>.scripts</td><td>1</td><td>241</td></tr><tr><td>.stackblitz</td><td>1</td><td>116</td></tr></tbody></table>
+<p><strong>未获得的指标</strong>：</p>
+<ul><li><code>used_by</code>：GitHub 无公开 API；L0 标注为未获得，不估算</li></ul>
+</main>
+<footer>osslens 静态只读站点 · 无后端 / 无外部 JS 与 CDN / 零 LLM / 零网络</footer>
+</body></html>

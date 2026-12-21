@@ -1,6 +1,6 @@
 # osslens 静态站点索引
 
-- 基准时间 (as-of)：2026-12-19T09:17:43Z
+- 基准时间 (as-of)：2026-12-21T10:40:51Z
 - 产物：纯静态 HTML/MD；无后端、无外部 JS/CDN、零 LLM、零网络
 - 真源：`reports/*.md` · `data/featcards/` · `patterns/library.yaml` · `data/costs/costs.jsonl` · `data/abstract/runs.jsonl`（站点只读）
 
@@ -40,6 +40,7 @@
 | gvergnaud/ts-pattern | 2026-11-23T12:52:56Z | fast | [报告页](report-gvergnaud__ts-pattern__2026-11-23.html) · [源 MD](../reports/gvergnaud__ts-pattern__2026-11-23.md) |
 | huggingface/text-generation-inference | 2026-11-18T00:00:00Z | fast | [报告页](report-huggingface__text-generation-inference__2026-11-18.html) · [源 MD](../reports/huggingface__text-generation-inference__2026-11-18.md) |
 | huggingface/transformers | 2026-11-19T15:09:20Z | fast | [报告页](report-huggingface__transformers__2026-11-19.html) · [源 MD](../reports/huggingface__transformers__2026-11-19.md) |
+| ionic-team/ionic-framework | 2026-12-21T10:40:51Z | fast | [报告页](report-ionic-team__ionic-framework__2026-12-21.html) · [源 MD](../reports/ionic-team__ionic-framework__2026-12-21.md) |
 | microsoft/onnxruntime | 2026-11-17T00:00:00Z | fast | [报告页](report-microsoft__onnxruntime__2026-11-17.html) · [源 MD](../reports/microsoft__onnxruntime__2026-11-17.md) |
 | nats-io/nats-server | 2026-12-04T04:23:19Z | fast | [报告页](report-nats-io__nats-server__2026-12-04.html) · [源 MD](../reports/nats-io__nats-server__2026-12-04.md) |
 | nrwl/nx | 2026-12-03T02:26:35Z | fast | [报告页](report-nrwl__nx__2026-12-03.html) · [源 MD](../reports/nrwl__nx__2026-12-03.md) |
@@ -83,6 +84,7 @@
 | gvergnaud/ts-pattern | `05e20b669822` | classic | 0 |
 | huggingface/text-generation-inference | `b4adbf2f6e2e` | classic | 8 |
 | huggingface/transformers | `c52179d2cfe2` | classic | 0 |
+| ionic-team/ionic-framework | `8f055aa32b12` | classic | 0 |
 | microsoft/onnxruntime | `5e289356eff2` | classic | 0 |
 | microsoft/onnxruntime | `fd249b559c48` | classic | 0 |
 | nats-io/nats-server | `6fd14f6d0dba` | classic | 0 |
