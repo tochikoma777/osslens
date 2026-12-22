@@ -1,0 +1,235 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": false,
+    "license": "AGPL-3.0",
+    "org_type": "personal"
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 2348,
+    "analyzed_at": "2026-12-22T10:19:09Z",
+    "channel": "classic",
+    "commit": "da3a60a350b5b09153df3ea0bce2d71e70157732",
+    "created_at": "2020-07-18T02:41:27Z",
+    "repo": "NaiboWang/EasySpider"
+  },
+  "lang": {
+    "shares": {
+      "Batchfile": 0.002,
+      "CSS": 0.0774,
+      "HTML": 0.0842,
+      "JavaScript": 0.6391,
+      "Python": 0.1812,
+      "Shell": 0.0035,
+      "TypeScript": 0.0008,
+      "Vue": 0.012
+    }
+  },
+  "limitations": [
+    "证据来自 19 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 77,
+    "commits_90d": 32,
+    "contributors": 16,
+    "forks": 5392,
+    "last_commit": "2026-12-21T16:38:58Z",
+    "open_issues": 266,
+    "release_count_365d": 1,
+    "stars": 44856,
+    "top10_share": 0.9761,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.6574,
+    "days_since_commit": 1,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "da3a60a350b5b09153df3ea0bce2d71e70157732",
+    "files": [
+      {
+        "path": ".github/FUNDING.yml",
+        "sha256": "354a1a7508395be9e0c418b4fae7f3aaa191079b0697d33c98b319e3bd7e16eb"
+      },
+      {
+        "path": ".temp_to_pub/EasySpider_Linux_x64/Code/easyspider_executestage.py",
+        "sha256": "9bd56542d51d95b859d92ba6b57d2a57ab00966bb26c512badb870b47c75f9e9"
+      },
+      {
+        "path": ".temp_to_pub/EasySpider_Linux_x64/readme.txt",
+        "sha256": "d3df7626fb2809c9810f0a44e9edbbb168064f3f2473aa35f85bdf92f792b22b"
+      },
+      {
+        "path": ".temp_to_pub/EasySpider_MacOS/readme.txt",
+        "sha256": "5728d4b42c814bf43320b9fb7caf9c23e9cb2dc16d5c3fd7ebc94070d8dc5def"
+      },
+      {
+        "path": ".temp_to_pub/EasySpider_windows_x32/readme.txt",
+        "sha256": "6a4f969b308e40b329ba97337ef08d9fb3286fc08c2690a7b1133758703c2414"
+      },
+      {
+        "path": ".temp_to_pub/EasySpider_windows_x64/Code/easyspider_executestage.py",
+        "sha256": "2023f2b12721efd2fd8a956cbf1238b736d158498a8893fb8ed9b776ae1d2212"
+      },
+      {
+        "path": ".temp_to_pub/EasySpider_windows_x64/Readme.txt",
+        "sha256": "3807bee4edcef0838fecb4c949ff0341e96a2bcbcc525045743ea11287203e44"
+      },
+      {
+        "path": ".temp_to_pub/Readme.md",
+        "sha256": "e304c7cd5bcf302cdd498ef27f0836d29ead13611e21e958d230fab47eb9519b"
+      },
+      {
+        "path": "ElectronJS/README.md",
+        "sha256": "fdb3dc7bf8e12de9974713097f23c6682487db90f17cb497b54c9299d8c95146"
+      },
+      {
+        "path": "Examples/Readme.md",
+        "sha256": "51f0375937d6247246a237616666f49bb9a56643665df7ea6a3f307bb94645ed"
+      },
+      {
+        "path": "Examples/Sample Tasks with Python/main.py",
+        "sha256": "e1c67203536c0105d1d30988291a454df049f9fd8b8f19ee11c8a10755c2aead"
+      },
+      {
+        "path": "ExecuteStage/Readme.md",
+        "sha256": "eaab18b95c55ac1f3b25d0d15db76d95f2dc1a2dbde1b5dc0149d23a60fe3294"
+      },
+      {
+        "path": "ExecuteStage/constants.py",
+        "sha256": "777c90b51859dd579d61362920b54fad587ce9f25e1334ab0771f0789de4429b"
+      },
+      {
+        "path": "ExecuteStage/easyspider_executestage.py",
+        "sha256": "343fd1d6574aaff532d6438ff468b24e429c81d9dd9377af0b3874af056994b3"
+      },
+      {
+        "path": "ExecuteStage/undetected_chromedriver_ES/__init__.py",
+        "sha256": "ab28f27794452eac45fe13a3f26721f37c542ca87a672627998b5a56c09290cd"
+      },
+      {
+        "path": "Extension/README.md",
+        "sha256": "1f99e56039b14b0aa6aca266573813b048291013170a3da6cee82ed653ed5be5"
+      },
+      {
+        "path": "Extension/manifest_v3/README.md",
+        "sha256": "edf19963394277804ee7a7fc20ade66a44734dfc1c91a6e2d551e438c4f45f56"
+      },
+      {
+        "path": "Readme.md",
+        "sha256": "a76da744e4d1c640aa00f8e0b6bce0e457b2b6faac9bc00b1002b86fc15ea756"
+      },
+      {
+        "path": "scripts/test_console_encoding.py",
+        "sha256": "eeb735487d7a55c9def788241665fb3c23b72f5eadaf6fce0ab8928d4d3dae63"
+      }
+    ],
+    "tarball_sha256": "dbea03518f72478783288d1b27a2addfa377de11b9658a8dadd70a2da075045e"
+  },
+  "structure": {
+    "bytes": 99821438,
+    "entrypoints": [
+      "ElectronJS/src/index.js",
+      "ElectronJS/src/taskGrid/element-ui/index.js",
+      "Examples/Sample Tasks with Python/main.py"
+    ],
+    "files": 1758,
+    "loc_total": null,
+    "max_depth": 6,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 40041710,
+        "files": 49,
+        "path": "media"
+      },
+      {
+        "bytes": 29469519,
+        "files": 492,
+        "path": "ElectronJS"
+      },
+      {
+        "bytes": 22410381,
+        "files": 1122,
+        "path": ".temp_to_pub"
+      },
+      {
+        "bytes": 6266116,
+        "files": 1,
+        "path": "Docs"
+      },
+      {
+        "bytes": 759123,
+        "files": 27,
+        "path": "Extension"
+      },
+      {
+        "bytes": 383852,
+        "files": 30,
+        "path": "ExecuteStage"
+      },
+      {
+        "bytes": 350513,
+        "files": 20,
+        "path": "Examples"
+      },
+      {
+        "bytes": 78520,
+        "files": 5,
+        "path": "."
+      },
+      {
+        "bytes": 60512,
+        "files": 10,
+        "path": "scripts"
+      },
+      {
+        "bytes": 1192,
+        "files": 2,
+        "path": ".github"
+      }
+    ]
+  }
+}
