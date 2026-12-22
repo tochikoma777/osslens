@@ -1,6 +1,6 @@
 # osslens 静态站点索引
 
-- 基准时间 (as-of)：2026-12-21T10:40:51Z
+- 基准时间 (as-of)：2026-12-22T10:19:09Z
 - 产物：纯静态 HTML/MD；无后端、无外部 JS/CDN、零 LLM、零网络
 - 真源：`reports/*.md` · `data/featcards/` · `patterns/library.yaml` · `data/costs/costs.jsonl` · `data/abstract/runs.jsonl`（站点只读）
 
@@ -28,6 +28,7 @@
 | InternLM/lmdeploy | 2026-11-18T00:00:00Z | fast | [报告页](report-InternLM__lmdeploy__2026-11-18.html) · [源 MD](../reports/InternLM__lmdeploy__2026-11-18.md) |
 | ModelTC/lightllm | 2026-11-18T00:00:00Z | fast | [报告页](report-ModelTC__lightllm__2026-11-18.html) · [源 MD](../reports/ModelTC__lightllm__2026-11-18.md) |
 | NVIDIA/TensorRT | 2026-11-25T13:00:34Z | fast | [报告页](report-NVIDIA__TensorRT__2026-11-25.html) · [源 MD](../reports/NVIDIA__TensorRT__2026-11-25.md) |
+| NaiboWang/EasySpider | 2026-12-22T10:19:09Z | fast | [报告页](report-NaiboWang__EasySpider__2026-12-22.html) · [源 MD](../reports/NaiboWang__EasySpider__2026-12-22.md) |
 | Tencent/ncnn | 2026-11-22T11:30:17Z | off（降级：本周配额已用满） | [报告页](report-Tencent__ncnn__2026-11-22.html) · [源 MD](../reports/Tencent__ncnn__2026-11-22.md) |
 | bazelbuild/bazel | 2026-12-13T02:41:47Z | fast | [报告页](report-bazelbuild__bazel__2026-12-13.html) · [源 MD](../reports/bazelbuild__bazel__2026-12-13.md) |
 | deepseek-ai/DeepEP | 2026-11-18T00:00:00Z | fast | [报告页](report-deepseek-ai__DeepEP__2026-11-18.html) · [源 MD](../reports/deepseek-ai__DeepEP__2026-11-18.md) |
@@ -72,6 +73,7 @@
 | ModelTC/lightllm | `aadae840d2ee` | classic | 0 |
 | ModelTC/lightllm | `fa852748dcc9` | classic | 7 |
 | NVIDIA/TensorRT | `7fe18f085276` | classic | 0 |
+| NaiboWang/EasySpider | `da3a60a350b5` | classic | 0 |
 | Tencent/ncnn | `eb8a50d2eddc` | classic | 0 |
 | bazelbuild/bazel | `241f456ccc8c` | classic | 0 |
 | deepseek-ai/DeepEP | `f6aa38fe06cd` | classic | 4 |
