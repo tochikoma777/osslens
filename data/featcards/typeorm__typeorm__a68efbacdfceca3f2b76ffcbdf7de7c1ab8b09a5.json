@@ -1,0 +1,248 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "MIT",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 3953,
+    "analyzed_at": "2026-12-26T10:11:17Z",
+    "channel": "classic",
+    "commit": "a68efbacdfceca3f2b76ffcbdf7de7c1ab8b09a5",
+    "created_at": "2016-02-29T07:41:14Z",
+    "repo": "typeorm/typeorm"
+  },
+  "lang": {
+    "shares": {
+      "CSS": 0.0025,
+      "JavaScript": 0.0021,
+      "MDX": 0.0018,
+      "Shell": 0.0005,
+      "TypeScript": 0.993
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 446,
+    "commits_90d": 47,
+    "contributors": 424,
+    "forks": 6749,
+    "last_commit": "2026-12-03T15:03:05Z",
+    "open_issues": 844,
+    "release_count_365d": 9,
+    "stars": 36730,
+    "top10_share": 0.5979,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.239,
+    "days_since_commit": 23,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "a68efbacdfceca3f2b76ffcbdf7de7c1ab8b09a5",
+    "files": [
+      {
+        "path": "DEVELOPER.md",
+        "sha256": "46270a2d8138b7b508b6c62340223f9ed1eea7728309458b12f2d60774c5faf0"
+      },
+      {
+        "path": "README.md",
+        "sha256": "864237c78d8dfd0bd3ba43452e51708c5c1c47eb816937e0eb42b4af192fdb90"
+      },
+      {
+        "path": "apps/playground/README.md",
+        "sha256": "0f33562f7728571194f4246b018bbed81aabb025cbf22570d88100093c50e16e"
+      },
+      {
+        "path": "apps/website/README.md",
+        "sha256": "a248970c5a3b49fa3ad92fa7f7fa21b6beb378635233bca002e4048b2ce91822"
+      },
+      {
+        "path": "apps/website/docs/data-source/3-multiple-data-sources.md",
+        "sha256": "93433101cd23e85d8432cea4547e1ff5e098ad2391564c6cfc20305a8c35c5f1"
+      },
+      {
+        "path": "apps/website/docs/data-source/5-null-and-undefined-handling.md",
+        "sha256": "a15ecd4141cc9af8fad7277a3310b5fe6c0b1fedb10f5d52ca9e050be3da99f6"
+      },
+      {
+        "path": "apps/website/docs/drivers/microsoft-sqlserver.md",
+        "sha256": "e49db40160713320e36665729b02b6b48e143709252ba93d4658d806bed03d69"
+      },
+      {
+        "path": "apps/website/docs/drivers/mongodb.md",
+        "sha256": "3879d5323793f92d7cad3df19f64d2adb5abf134928d3e364fbf8829cc43560f"
+      },
+      {
+        "path": "apps/website/docs/entity/1-entities.md",
+        "sha256": "47a914e6e362f7f11eef210d23d47bc947266f09dcb3e2560e581862f4655505"
+      },
+      {
+        "path": "apps/website/docs/getting-started.md",
+        "sha256": "17935bd5b4b2d3a1ad0f146775ba2b80f5f5bb1882f2b7297ace6c82ff941c34"
+      },
+      {
+        "path": "apps/website/docs/help/3-decorator-reference.md",
+        "sha256": "dcaa59694473f895169f9e0367024fe79f66bf14ae78b707a0116cd69aca7dfe"
+      },
+      {
+        "path": "apps/website/docs/migrations/09-api.md",
+        "sha256": "f58743008e45e6388b846e366fc82df8bdfa55507f9f07219f1636dbdb27b753"
+      },
+      {
+        "path": "apps/website/docs/query-builder/1-select-query-builder.md",
+        "sha256": "bb02c45f50e82ce04230623ab291ce9c0f6120dfb2f2909321d03ed132d41a9f"
+      },
+      {
+        "path": "apps/website/docs/releases/1.0/01-release-notes.md",
+        "sha256": "abb3f115bcbfb8f25b1244482970a7e528f307e79a5984bb72e18aa43564aa62"
+      },
+      {
+        "path": "apps/website/docs/releases/1.0/02-upgrading-from-0.3.md",
+        "sha256": "3e815bcc13a75cc28a7dbac8d9f1354d445cbcb719eab25c5fecbe01354b0fbe"
+      },
+      {
+        "path": "apps/website/docs/working-with-entity-manager/3-find-options.md",
+        "sha256": "f11b8682595b18cdfcee18eec48d4fc81b47ba58b1193e6588949a4394a0e889"
+      },
+      {
+        "path": "apps/website/docs/working-with-entity-manager/5-entity-manager-api.md",
+        "sha256": "4e51bc4976a8c9d3a42adb1602de780fed348915be3f972edb42155b4efa3f7d"
+      },
+      {
+        "path": "apps/website/docs/working-with-entity-manager/6-repository-api.md",
+        "sha256": "ac3eac0208ac583b7c4767a599609104ab7815b62e5eb6b6342302e4827d35f8"
+      },
+      {
+        "path": "packages/codemod/README.md",
+        "sha256": "e97409080ca45b1480b685a1eb3642f49f5bcd4249665162a8f56e840c0524ab"
+      },
+      {
+        "path": "packages/legacy-naming-strategies/README.md",
+        "sha256": "741f088c313cedd305c17d5659a46ffbc3b91570827b13e7ff456e8fbe1ca97e"
+      }
+    ],
+    "tarball_sha256": "c350222f20ac24e4c9fdec08f82a85773ca715158c8dbfd7d66c1a32b63f5589"
+  },
+  "structure": {
+    "bytes": 12891285,
+    "entrypoints": [
+      "apps/playground/src/index.ts",
+      "packages/codemod/src/dependencies/index.ts",
+      "packages/codemod/src/index.ts",
+      "packages/codemod/src/transforms/index.ts",
+      "packages/codemod/src/transforms/v1/index.ts",
+      "packages/legacy-naming-strategies/src/index.ts",
+      "packages/typeorm/src/data-source/index.ts",
+      "packages/typeorm/src/error/index.ts",
+      "packages/typeorm/src/index.ts",
+      "packages/typeorm/src/query-builder/index.ts",
+      "packages/typeorm/test/functional/migrations/generate-command/entity/index.ts",
+      "packages/typeorm/test/functional/table-inheritance/single-table/discriminator-index-with-embedded/entity/index.ts",
+      "packages/typeorm/test/github-issues/10431/entity/index.ts",
+      "packages/typeorm/test/github-issues/10494/entity/index.ts",
+      "packages/typeorm/test/github-issues/10494/schema/index.ts",
+      "packages/typeorm/test/github-issues/10496/entity/index.ts",
+      "packages/typeorm/test/github-issues/7041/entity/index.ts",
+      "packages/typeorm/test/github-issues/7065/entity/index.ts",
+      "packages/typeorm/test/github-issues/9833/entity/index.ts",
+      "packages/typeorm/test/github-issues/9833/schema/index.ts"
+    ],
+    "files": 3829,
+    "loc_total": null,
+    "max_depth": 11,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 10912636,
+        "files": 3656,
+        "path": "packages"
+      },
+      {
+        "bytes": 1073119,
+        "files": 17,
+        "path": "."
+      },
+      {
+        "bytes": 722336,
+        "files": 121,
+        "path": "apps"
+      },
+      {
+        "bytes": 99261,
+        "files": 5,
+        "path": "resources"
+      },
+      {
+        "bytes": 70546,
+        "files": 22,
+        "path": ".github"
+      },
+      {
+        "bytes": 12445,
+        "files": 3,
+        "path": "scripts"
+      },
+      {
+        "bytes": 473,
+        "files": 2,
+        "path": ".vscode"
+      },
+      {
+        "bytes": 393,
+        "files": 2,
+        "path": "docker"
+      },
+      {
+        "bytes": 76,
+        "files": 1,
+        "path": ".husky"
+      }
+    ]
+  }
+}
