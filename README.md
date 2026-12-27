@@ -176,7 +176,7 @@ sha256sum reports/deepseek-ai__DeepEP__2026-11-18.md
 
 ## 项目现状
 
-L0–L4 能力已全部交付；当前 **231 个测试**、站点 **25 个产物**，门禁全绿。仓库以 MIT 许可公开，手动触发与定时任务均在 GitHub Actions 上持续运行。
+L0–L4 能力已全部交付；当前 **231 个测试**，门禁全绿（站点产物数随报告增长，以 `python -m osslens site --check` / `ls site | wc -l` 实测为准）。仓库以 MIT 许可公开，手动触发与定时任务均在 GitHub Actions 上持续运行。
 
 | 阶段 | 状态 |
 |---|---|
