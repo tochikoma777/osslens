@@ -24,7 +24,8 @@ def _seed(root: Path) -> Layout:
     """构造含真源、缓存层、site/ 派生基线的最小工作区（真实字节，不伪造 fixtures）。"""
     layout = Layout(root)
     layout.ensure_skeleton()
-    write_config(root)
+    # 本用例验证缓存层保留策略的既有语义（快照保留另由 test_l2 覆盖），显式固定窗口避免依赖默认值
+    write_config(root, {"retention": {"snapshot_keep_days": 90}})
 
     ext = layout.snapshots_dir / "o__r" / "2026-10-01" / "external"
     ext.mkdir(parents=True, exist_ok=True)

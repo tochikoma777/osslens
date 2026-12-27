@@ -21,7 +21,9 @@ git config user.name "$bot_name"
 git config user.email "$bot_email"
 
 # 1) 真源先落本地提交（站点暂不提交，等 rebase 后重建）
-git add -- data/costs data/abstract patterns reports data/featcards
+#    data/snapshots 必须包含：auto-analyze 的 probe_external 会写 external/ 不可再生真源（红线 #13）；
+#    src/ 源码切片由 .gitignore 排除，不入库。
+git add -- data/costs data/abstract patterns reports data/featcards data/snapshots
 if git diff --cached --quiet; then
   echo "[skip] 无真源变更，不产生提交"
   exit 0

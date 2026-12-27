@@ -82,7 +82,8 @@ retention:
   enabled: true
   cache_keep_days: 30
   # 快照元数据保留窗口（天）：超期后原地 gzip（内容不变、可回放）；0 = 关闭
-  snapshot_keep_days: 90
+  # 2026-12-27：90 → 3（B1 压缩机制此前因期末到未生效；3 天明文足够日常分析，其余透明可读）
+  snapshot_keep_days: 3
   archive_dir: data/cache_archive
 
 pool:
@@ -132,6 +133,10 @@ pool:
     per_page: 20
     # 与每周分析配额（fast=5）匹配：每日最多新增 1 个，避免池子膨胀快于分析能力
     max_new_per_run: 1
+    # 每周新增仓库预算（个）：按 UTC 自然周（周一起）发放，未用完可累加；0 = 不限制。
+    # 起算日（UTC，YYYY-MM-DD）之前已入池的旧仓库不追缴；当前从 2026-12-28 起算。
+    weekly_new_repo_quota: 1
+    quota_start_date: "2026-12-28"
     min_stars: 5000
     max_pushed_age_days: 365
     # 相关性 / 噪音过滤：匹配 slug + description（小写子串）；为空则不启用该侧过滤

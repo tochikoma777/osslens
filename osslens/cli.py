@@ -68,6 +68,7 @@ from .pool import (
     CHANNELS,
     CLASSIC,
     WATCHLIST,
+    discovery_budget,
     evaluate_eligibility,
     load_series,
     observe,
@@ -375,6 +376,32 @@ def _cmd_pool_discover(args: argparse.Namespace) -> int:
     if not discovery.enabled or not discovery.queries:
         print("自动发现未启用（pool.discovery.enabled=false 或 queries 为空）。")
         return 0
+    budget = discovery_budget(config, as_of=as_of)
+    start = as_of.date().toordinal() % max(1, len(discovery.queries))
+    if budget.enabled and budget.available <= 0:
+        if args.json:
+            print(
+                stable_json(
+                    {
+                        "as_of": fmt_iso(as_of),
+                        "queries": [query.q for query in discovery.queries],
+                        "matched": 0,
+                        "per_query": [],
+                        "rotation_start": start,
+                        "candidates": [],
+                        "applied": [],
+                        "failures": [],
+                        "budget": budget.to_json(),
+                        "skipped": "weekly_new_repo_budget_exhausted",
+                    }
+                )
+            )
+        else:
+            print(
+                f"[skip] 每周新增仓库预算已用尽（起算 {budget.start_date}，"
+                f"已用 {budget.used}/{budget.credits}，剩余 {budget.available}）"
+            )
+        return 0
 
     existing = {item.repo.lower() for item in load_series(config.layout)}
     existing |= {slug.lower() for slug in config.watchlist}
@@ -415,8 +442,10 @@ def _cmd_pool_discover(args: argparse.Namespace) -> int:
         client.close()
 
     # 按 as_of 的主题轮转起点：同一 as_of 重跑结果一致（可复算、无状态）
-    start = as_of.date().toordinal() % max(1, len(discovery.queries))
-    picked = select_round_robin(per_query, max_new=discovery.max_new_per_run, start=start)
+    run_cap = discovery.max_new_per_run
+    if budget.enabled:
+        run_cap = min(run_cap, budget.available)
+    picked = select_round_robin(per_query, max_new=run_cap, start=start)
     candidates = picked
     for warning in failures:
         print(f"⚠ 搜索失败（不阻断）：{warning}")
@@ -450,6 +479,7 @@ def _cmd_pool_discover(args: argparse.Namespace) -> int:
                     ],
                     "applied": added,
                     "failures": failures,
+                    "budget": budget.to_json(),
                 }
             )
         )
@@ -462,6 +492,11 @@ def _cmd_pool_discover(args: argparse.Namespace) -> int:
         f"各主题候选 [{counts}]；今日轮转起点 #{start + 1}"
         f"（{discovery.queries[start].q}），入选 {len(candidates)} 个（{mode}）"
     )
+    if budget.enabled:
+        print(
+            f"  新增仓库预算：每周 {budget.weekly_quota} 个（起算 {budget.start_date}，"
+            f"累计 {budget.credits}，已用 {budget.used}，剩余 {budget.available}）"
+        )
     for item in candidates:
         desc = item.description[:48]
         print(f"  · {item.slug}  stars={item.stars:,}  pushed={item.pushed_at[:10]}  {desc}")

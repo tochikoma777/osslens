@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass
-from datetime import datetime, timedelta
+from datetime import UTC, datetime, timedelta
 from typing import Any
 
 from .collect import RepoSnapshot
@@ -24,6 +24,7 @@ from .util import (
     r4,
     read_jsonl,
     start_of_day,
+    start_of_week,
     zscore,
 )
 
@@ -117,6 +118,64 @@ class EligibilityRow:
     eligible: bool
     reason: str
     score: float
+
+
+@dataclass(frozen=True)
+class DiscoveryBudget:
+    """新增仓库周预算（可累积）的状态快照。"""
+
+    enabled: bool
+    weekly_quota: int
+    start_date: str
+    weeks: int
+    credits: int
+    used: int
+    available: int
+
+    def to_json(self) -> dict[str, Any]:
+        return {
+            "enabled": self.enabled,
+            "weekly_quota": self.weekly_quota,
+            "start_date": self.start_date,
+            "weeks": self.weeks,
+            "credits": self.credits,
+            "used": self.used,
+            "available": self.available,
+        }
+
+
+def discovery_budget(
+    config: Config, *, as_of: datetime, series: Sequence[RepoSeries] | None = None
+) -> DiscoveryBudget:
+    """按 UTC 自然周计算新增仓库预算：每周发放 quota 个，未用可累积。
+
+    - 预算起算日为 `quota_start_date`（UTC 日期）；之前的旧仓库不追缴；
+    - 已用 = 起算日至 as_of 之间首次观测的新增仓库数（区分大小写，按 repo 去重）；
+    - `weekly_new_repo_quota <= 0` 或未配置起算日 = 不限制（向后兼容）。
+    """
+    discovery = config.pool.discovery
+    quota = discovery.weekly_new_repo_quota
+    start_text = discovery.quota_start_date.strip()
+    if quota <= 0 or not start_text:
+        return DiscoveryBudget(False, quota, start_text, 0, 0, 0, 0)
+    start_day = datetime.strptime(start_text, "%Y-%m-%d").replace(tzinfo=UTC)
+    as_of_utc = as_of.astimezone(UTC)
+    if as_of_utc < start_day:
+        weeks = 0
+        credits = 0
+    else:
+        delta = (start_of_week(as_of_utc).date() - start_of_week(start_day).date()).days
+        weeks = delta // 7 + 1
+        credits = weeks * quota
+    rows = load_series(config.layout) if series is None else series
+    used = len(
+        {
+            item.repo
+            for item in rows
+            if start_day.date() <= item.first_observed_at.date() <= as_of_utc.date()
+        }
+    )
+    return DiscoveryBudget(True, quota, start_text, weeks, credits, used, max(0, credits - used))
 
 
 def observe(

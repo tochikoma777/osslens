@@ -13,6 +13,7 @@ import io
 import json
 import re
 import tarfile
+import time
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass
 from datetime import datetime, timedelta
@@ -47,6 +48,18 @@ CONTRIBUTOR_MAX_PAGES = 10
 STATUS_FAILED = "failed"
 STATUS_UNAVAILABLE = "unavailable"
 STATUS_TRUNCATED = "truncated"
+
+
+def _read_body_bounded(response: httpx.Response, *, deadline: float) -> bytes:
+    """流式读取响应体并施加总时限（httpx read timeout 只约束单次分块，慢速/SSE 流可绕过）。"""
+    if time.monotonic() > deadline:
+        raise httpx.ReadTimeout("响应总时限已到")
+    chunks: list[bytes] = []
+    for chunk in response.iter_bytes():
+        chunks.append(chunk)
+        if time.monotonic() > deadline:
+            raise httpx.ReadTimeout("响应总时限已到")
+    return b"".join(chunks)
 
 
 @dataclass(frozen=True)
@@ -474,11 +487,19 @@ def fetch_sources(
         return cached
 
     url = f"https://codeload.github.com/{owner}/{repo}/tar.gz/{commit}"
-    with httpx.Client(timeout=120.0, follow_redirects=True) as client:
-        response = client.get(url, headers={"User-Agent": "osslens/0.1"})
-    if response.status_code != 200:
-        raise HttpError(url, response.status_code, "源码包下载失败")
-    data = response.content
+    deadline = time.monotonic() + 120.0
+    try:
+        with (
+            httpx.Client(timeout=120.0, follow_redirects=True) as client,
+            client.stream("GET", url, headers={"User-Agent": "osslens/0.1"}) as response,
+        ):
+            if response.status_code != 200:
+                raise HttpError(url, response.status_code, "源码包下载失败")
+            data = _read_body_bounded(response, deadline=deadline)
+    except HttpError:
+        raise
+    except httpx.HTTPError as exc:
+        raise HttpError(url, 0, f"源码包下载失败：{type(exc).__name__}") from exc
 
     selected = _select_sources(data, config.sources)
     root = sources_root(layout, owner, repo, as_of)
@@ -654,17 +675,37 @@ def _fetch_external(config: Config, owner: str, repo: str) -> tuple[str, str, st
     return _fetch_deepwiki_html(config, owner, repo)
 
 
+def _mcp_post(
+    client: httpx.Client,
+    url: str,
+    *,
+    headers: dict[str, str],
+    body: dict[str, Any],
+    deadline: float,
+) -> tuple[int, httpx.Headers, str]:
+    """MCP HTTP 请求 + 总时限读取；SSE 长连接/保活帧不能绕过整体 deadline。"""
+    if time.monotonic() > deadline:
+        raise httpx.ReadTimeout("MCP 总时限已到")
+    with client.stream("POST", url, headers=headers, json=body) as response:
+        raw = _read_body_bounded(response, deadline=deadline)
+        return response.status_code, response.headers, raw.decode("utf-8", errors="replace")
+
+
 def _fetch_deepwiki_mcp(config: Config, owner: str, repo: str) -> tuple[str, str, str]:
     headers = {
         "Accept": "application/json, text/event-stream",
         "Content-Type": "application/json",
     }
+    deadline = time.monotonic() + config.external.timeout_seconds
+    status = 0
+    text = ""
     try:
         with httpx.Client(timeout=config.external.timeout_seconds) as client:
-            init = client.post(
+            status, init_headers, _ = _mcp_post(
+                client,
                 config.external.deepwiki_mcp_url,
                 headers=headers,
-                json={
+                body={
                     "jsonrpc": "2.0",
                     "id": 1,
                     "method": "initialize",
@@ -674,22 +715,26 @@ def _fetch_deepwiki_mcp(config: Config, owner: str, repo: str) -> tuple[str, str
                         "clientInfo": {"name": "osslens", "version": "0.1"},
                     },
                 },
+                deadline=deadline,
             )
-            if init.status_code != 200:
-                return "", STATUS_UNAVAILABLE, f"MCP 初始化 HTTP {init.status_code}"
-            session = init.headers.get("mcp-session-id")
+            if status != 200:
+                return "", STATUS_UNAVAILABLE, f"MCP 初始化 HTTP {status}"
+            session = init_headers.get("mcp-session-id")
             session_headers = dict(headers)
             if session:
                 session_headers["mcp-session-id"] = session
-            client.post(
+            _mcp_post(
+                client,
                 config.external.deepwiki_mcp_url,
                 headers=session_headers,
-                json={"jsonrpc": "2.0", "method": "notifications/initialized"},
+                body={"jsonrpc": "2.0", "method": "notifications/initialized"},
+                deadline=deadline,
             )
-            response = client.post(
+            status, _, text = _mcp_post(
+                client,
                 config.external.deepwiki_mcp_url,
                 headers=session_headers,
-                json={
+                body={
                     "jsonrpc": "2.0",
                     "id": 2,
                     "method": "tools/call",
@@ -698,13 +743,14 @@ def _fetch_deepwiki_mcp(config: Config, owner: str, repo: str) -> tuple[str, str
                         "arguments": {"repoName": f"{owner}/{repo}"},
                     },
                 },
+                deadline=deadline,
             )
     except httpx.HTTPError as exc:
         return "", STATUS_UNAVAILABLE, f"MCP 网络错误：{type(exc).__name__}"
 
-    payload = _rpc_payload(response.text)
+    payload = _rpc_payload(text)
     if payload is None:
-        return "", STATUS_UNAVAILABLE, f"MCP 响应不可解析（HTTP {response.status_code}）"
+        return "", STATUS_UNAVAILABLE, f"MCP 响应不可解析（HTTP {status}）"
     error = payload.get("error")
     if isinstance(error, dict):
         message = as_str(error.get("message"), "未知错误")

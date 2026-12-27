@@ -7,6 +7,8 @@ data/cache_objects/
 data/cache_archive/
 # LLM 响应缓存（付费响应，可再生；不入库）
 data/llm_cache/
+# 第三方源码切片（可再生缓存；2026-11-22 合规重构后不再入库，防止随 auto-persist 重新带入）
+data/snapshots/**/src/
 .coverage
 .pytest_cache/
 .mypy_cache/

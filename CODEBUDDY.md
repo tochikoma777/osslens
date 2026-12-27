@@ -7,7 +7,7 @@ This file provides guidance to CodeBuddy Code when working with code in this rep
 > **生成方**：项目负责人（一次性，Chat 只生成一次）；**维护方**：**Code Agent**（**自维护**：内容有变即直接改，不需逐次授权）。
 > **维护约束**：唯一约束 = `docs/经验库-冲突与覆盖清单.md` §8.2 **六锚点不得漂移**；改后 `git diff -- CODEBUDDY.md` 逐项核对，锚点丢失按该 §8.2 从 SSOT 回填。
 > **上游 SSOT**：`docs/设计方案.md`（what/why）· `docs/执行手册.md`（how）· `docs/文档维护日志.md`
-> **当前版本**：v1.25 · **对应 tag**：`l5` · **日期**：2026-12-27（v1.25：事实刷新——tag 哈希改为实测值且注明重构后以 `git rev-list -n1 <tag>` 自取为准 · 仓库已 MIT 公开（2026-11-22 合规重构）同步到 §7/§9 · 站点产物数不再硬编码（以 `site --check` / `ls site | wc -l` 实测为准）· §2.1 补 CI cron/secrets 口径 · §11 `docs/ref/` 只读范围精确为全部 6 文件 · §0 补最短路径；v1.24：事实刷新——231 tests / 26 产物（`site --check` 实测）· 经验固化补 E14 · 补不可逆操作红线与锚文件独立版本号说明 · README 快速开始指针 · 转 public 合规重构完成（MIT LICENSE / `src/` 切片历史剔除）；v1.23：技术选型视图 `selection.html` · discovery/domains 各 4→8 扩域 · 报告切「选型尽调」档位 · 231 tests / 23 产物；v1.22：发现主题 3→4（新增 ai-agent 基础设施型）· 每主题关键词 · 按日轮转每日 1 个 · 227 tests；v1.21：`pool.skip` 跳过已消失仓库（onnxruntime 404）· 225 tests；v1.20：每日 GitHub Search 自动发现建池 · 报告 v3 全量重建（归档 11 份旧报告 / 9 份 v3 / 21 产物）· 211 tests；v1.19：报告模板 v3 落地（导读 + 6 章 + 附录 A/B）· `report.profile` 白名单 · 架构模式扫描 · 212 tests；v1.18：DeepEP v2a 实例报告（24 产物）· domain 自动归类修复；v1.17：报告 v2a（导读 + 6 阅读模块 + 附录）· 200 tests；v1.16：分析/抽象周期独立配置（`analysis_interval_days` / `abstract_interval_days`）· 站点时间线归档（23 产物 / 199 tests）；v1.15：抽象 add-op 修复 + 证据格式重试真跑产出 3 条 L1 · 站点视觉升级 · 测试 197；v1.14：B1 快照 90 天 gzip 归档 · B2 `site --check --strict` 接入 auto-site · B4 追加 E13；v1.13：§2.1 补充 `.venv` 运行口径；v1.12：全仓挥发性事实刷新 157→186 / v1.6→v1.7 / 20→22 产物 / schedule 已获得、三套版本号口径说明；v1.11：新增 §0-A 治理决策）
+> **当前版本**：v1.27 · **对应 tag**：`l5` · **日期**：2026-12-27（v1.27：新增仓库周预算——`pool.discovery.weekly_new_repo_quota` 按 UTC 自然周发放、未用可累积，`pool discover` 预算耗尽即跳过；232 tests；v1.26：审查发现修复——auto-analyze 进度日志与总时限加固 · auto_persist 补提交 data/snapshots（external 真源不再丢失；src/ 加入 .gitignore）· 快照 gzip 窗口 90→3 天并应用 · 文档口径同步（功能总览产物数不硬编码 / 设计方案指针 v1.8 / 离线证据复核边界）；v1.25：事实刷新——tag 哈希改为实测值且注明重构后以 `git rev-list -n1 <tag>` 自取为准 · 仓库已 MIT 公开（2026-11-22 合规重构）同步到 §7/§9 · 站点产物数不再硬编码（以 `site --check` / `ls site | wc -l` 实测为准）· §2.1 补 CI cron/secrets 口径 · §11 `docs/ref/` 只读范围精确为全部 6 文件 · §0 补最短路径；v1.24：事实刷新——231 tests / 26 产物（`site --check` 实测）· 经验固化补 E14 · 补不可逆操作红线与锚文件独立版本号说明 · README 快速开始指针 · 转 public 合规重构完成（MIT LICENSE / `src/` 切片历史剔除）；v1.23：技术选型视图 `selection.html` · discovery/domains 各 4→8 扩域 · 报告切「选型尽调」档位 · 231 tests / 23 产物；v1.22：发现主题 3→4（新增 ai-agent 基础设施型）· 每主题关键词 · 按日轮转每日 1 个 · 227 tests；v1.21：`pool.skip` 跳过已消失仓库（onnxruntime 404）· 225 tests；v1.20：每日 GitHub Search 自动发现建池 · 报告 v3 全量重建（归档 11 份旧报告 / 9 份 v3 / 21 产物）· 211 tests；v1.19：报告模板 v3 落地（导读 + 6 章 + 附录 A/B）· `report.profile` 白名单 · 架构模式扫描 · 212 tests；v1.18：DeepEP v2a 实例报告（24 产物）· domain 自动归类修复；v1.17：报告 v2a（导读 + 6 阅读模块 + 附录）· 200 tests；v1.16：分析/抽象周期独立配置（`analysis_interval_days` / `abstract_interval_days`）· 站点时间线归档（23 产物 / 199 tests）；v1.15：抽象 add-op 修复 + 证据格式重试真跑产出 3 条 L1 · 站点视觉升级 · 测试 197；v1.14：B1 快照 90 天 gzip 归档 · B2 `site --check --strict` 接入 auto-site · B4 追加 E13；v1.13：§2.1 补充 `.venv` 运行口径；v1.12：全仓挥发性事实刷新 157→186 / v1.6→v1.7 / 20→22 产物 / schedule 已获得、三套版本号口径说明；v1.11：新增 §0-A 治理决策）
 
 ---
 
@@ -92,7 +92,8 @@ python -m osslens pool add <owner/repo> [--channel hot|classic|watchlist] [--as-
 python -m osslens pool list [--as-of ISO] [--json]          # 按通道分别打分排序
 python -m osslens pool eligible [--as-of ISO] [--json]      # 深挖候选（热点需过观察期）
 python -m osslens pool discover [--apply] [--as-of ISO] [--json]
-                                        # 4 主题（llm/inference/cuda/ai-agent）；每主题独立关键词；按日轮转每日 1 个；--apply 才入池
+                                        # 8 主题（llm/inference/cuda/ai-agent/database/frontend/build/message-queue）；按日轮转；--apply 才入池
+                                        # 受 pool.discovery.weekly_new_repo_quota 周预算限制（未用可累积；起算日期后新仓库计数）
                                         # pool.skip 中的仓库（已 404/改名）在 discover/eligible/观测中一律跳过
 python -m osslens analyze <owner/repo> [--depth auto|off|fast|strong] \
         [--channel ...] [--domain ...] [--as-of ISO] [--dry-run] [--no-ledger] [--no-sources]
@@ -114,7 +115,7 @@ python -m osslens site [--out DIR] [--as-of ISO] [--check] [--strict]
 pip install -e ".[dev]"        # 装含 pytest / ruff / mypy / respx 的开发依赖；setuptools 后端，无独立 build 步骤（`build` 未装）
 osslens --help                 # 或 python -m osslens；pyproject.toml [project.scripts] 入口
 
-pytest                         # 全量 231 例（实测 230 passed + 1 skipped；含 test_core 22、test_l3 43、test_report_v3 12）
+pytest                         # 全量 232 例（实测 231 passed + 1 skipped；含 test_core 22、test_l3 43、test_report_v3 12）
 pytest tests/test_core.py::test_report_is_byte_identical   # 单测（node id）
 pytest tests/test_l4.py -k "check or empty"               # 按关键字筛
 pytest -m "not network"        # 离线；pyproject.toml 定义 network marker，当前无用例带此标记
@@ -132,15 +133,15 @@ pytest && ruff check . && ruff format --check . && mypy    # §7 门禁四连（
 （或直接用 `.venv/bin/python -m pytest`），上面的 `pytest` / `ruff` / `mypy` / `python -m osslens` 全部在同一虚拟环境里执行；
 否则会出现「装了依赖却 import 失败」或 `site --check` 用到另一份旧包。
 
-★ **三套版本号互不相关，勿「对齐」**：`pyproject.toml` 的 `version = "0.5.0"` 是**包发布版本**；本文件头的 `v1.25` 是**文档版本**（随事实刷新递增）；README / CHANGELOG 里的「实现轮 v1.0」是**阶段轮次名**。三者命名空间不同，把包版本「对齐」成 1.0 或把文档版本当包版本都是误读。
-★ **锚文件另有独立版本号序列**：`docs/经验库-冲突与覆盖清单.md` 当前为 **v1.18**（与本文件文档版本 v1.25 不同源、勿对齐）；它才是挥发性事实（测试条数 / 产物数 / run 状态）的唯一权威，本文件仅速查，两者口径需一致。
+★ **三套版本号互不相关，勿「对齐」**：`pyproject.toml` 的 `version = "0.5.0"` 是**包发布版本**；本文件头的 `v1.27` 是**文档版本**（随事实刷新递增）；README / CHANGELOG 里的「实现轮 v1.0」是**阶段轮次名**。三者命名空间不同，把包版本「对齐」成 1.0 或把文档版本当包版本都是误读。
+★ **锚文件另有独立版本号序列**：`docs/经验库-冲突与覆盖清单.md` 当前为 **v1.20**（与本文件文档版本 v1.27 不同源、勿对齐）；它才是挥发性事实（测试条数 / 产物数 / run 状态）的唯一权威，本文件仅速查，两者口径需一致。
 
 `ruff` 的 `select` / `extend-exclude`、`mypy strict` 的口径都在 `pyproject.toml`，改配置先改那里；
 `tests/conftest.py` 默认清空凭据环境变量并以 `OFFLINE_OVERRIDES` 关闭外部探测（单测不发网络请求）。
 ★ `mypy` 的 `files = ["osslens"]`（`pyproject.toml:58`）不含 `scripts/`（也不含 `tests/`）；
 `ruff check .` / `ruff format --check .` 按路径发现文件（`extend-exclude` 仅排 `data/` `reports/` `site/`，`:47`），`scripts/` 在 lint 范围内，`src` 只影响 import 解析、不限制检查范围 → 改 `scripts/` 下脚本时门禁四连的 mypy 侧不覆盖。
 
-**测试分布（231 条）**：`test_core.py` 22（L0 幂等/契约）· `test_report_v3.py` 12（v3 结构/ADR/经验卡/档位/扫描过滤/响应解析）· `test_discovery.py` 13（每日 GitHub Search 发现 / 关键词过滤 / pool.skip / 主题轮转 / CLI 接线）· `test_l1.py` 25（探测/特征卡/Mermaid）·
+**测试分布（232 条）**：`test_core.py` 22（L0 幂等/契约）· `test_report_v3.py` 12（v3 结构/ADR/经验卡/档位/扫描过滤/响应解析）· `test_discovery.py` 14（每日 GitHub Search 发现 / 关键词过滤 / pool.skip / 主题轮转 / 新增仓库周预算 / CLI 接线）· `test_l1.py` 25（探测/特征卡/Mermaid）·
 `test_l2.py` 17（档位/预算/D10/保留/快照归档）· `test_collect.py` 7（快照/源码切片）· `test_pool.py` 7（打分/观察期）·
 `test_time.py` 4（跨周/跨月时序）· `test_l3.py` 43（召回/四层 schema/ops/编排/成本闸门/S4 add 准入）·
 `test_l4.py` 29（站点四块/空态/`--check`/`--strict`/幂等/零网络/成本红 badge/时间线/选型视图证据·门槛·空态）·
@@ -148,7 +149,7 @@ pytest && ruff check . && ruff format --check . && mypy    # §7 门禁四连（
 `test_workflow_pathspec.py` 3 · `test_retention_cli.py` 2（T1）· `test_cross_domain.py` 9（T2）·
 `test_paradigm_site.py` 10（T3）。
 按领域改代码时优先跑对应文件，收尾仍须门禁四连。
-★ 锚文件 §8.2 已同步为 **v1.18 / 全仓 231**（2026-12-27 事实刷新，依 §0-A 由本 Agent 维护升版；② 恰 2 条 L3、③ 全仓 231、④ 快照 `.json.gz` 归档、⑥ 产物数不硬编码 / 哈希不硬编码 / schedule 已获得 / 仓库已公开）。本文件与锚文件口径一致，**无待上报差异**。
+★ 锚文件 §8.2 已同步为 **v1.20 / 全仓 232**（2026-12-27 事实刷新，依 §0-A 由本 Agent 维护升版；② 恰 2 条 L3、③ 全仓 232、④ 快照 `.json.gz` 归档（保留窗口 3 天）、⑥ 产物数不硬编码 / 哈希不硬编码 / schedule 已获得 / 仓库已公开）。本文件与锚文件口径一致，**无待上报差异**。
 
 **环境变量**：`GITHUB_TOKEN` · `OSSLENS_LLM_API_KEY` · `OSSLENS_LLM_BASE_URL`
 （名称由 `config.yaml` 的 `github_token_env` / `llm.*_env` 指定，**代码不硬编码**）
@@ -267,10 +268,10 @@ site 链（L4）：cli._cmd_site → site.build_site（纯内存，只读真源�
 | `test_site_builds_full_static_site` · `test_empty_patterns_state_is_honest` · `test_site_check_reports_diff_without_writing` · `test_site_zero_network_transport_interception` | L4 | ✅ 已存在（`tests/test_l4.py`，含「故意让它失败」反向用例） |
 
 > ★ L3 两条目标清单已落地（`patterns.py` / `abstract.py` 建成）；L4 站点契约测试 20 条亦已落地。L1 的两条、L2 的 14 条亦已落地。
-> `tests/test_l1.py` 共 25 条、`tests/test_l2.py` 共 17 条、`tests/test_l3.py` 共 43 条、`tests/test_l4.py` 共 29 条、`tests/test_auto_chain.py` 共 28 条、`tests/test_report_v3.py` 共 12 条、`tests/test_discovery.py` 共 13 条，**全仓 231 条**（实现轮 157 + 路径 B 自动化 29 + 审查整改 6 + 抽象修复 5 + 独立周期/时间线 2 + 报告 v2a 1 + 报告 v3 12 + 自动发现 7 + 空证据守卫 2 + pool.skip 4 + 主题轮转 2 + 技术选型视图 4）。
+> `tests/test_l1.py` 共 25 条、`tests/test_l2.py` 共 17 条、`tests/test_l3.py` 共 43 条、`tests/test_l4.py` 共 29 条、`tests/test_auto_chain.py` 共 28 条、`tests/test_report_v3.py` 共 12 条、`tests/test_discovery.py` 共 14 条，**全仓 232 条**（实现轮 157 + 路径 B 自动化 29 + 审查整改 6 + 抽象修复 5 + 独立周期/时间线 2 + 报告 v2a 1 + 报告 v3 12 + 自动发现 7 + 空证据守卫 2 + pool.skip 4 + 主题轮转 2 + 技术选型视图 4 + 新增仓库周预算 1）。
 > 核对命令：`pytest --collect-only -q | grep -E "three_class|not_applicable"`（**应输出 2 条 L3**）；
 > `pytest --collect-only -q | grep -E "template_page|real_content"`（**应仅输出 2 条 L1**，不得为 0）。
-> ★ 锚文件 `docs/经验库-冲突与覆盖清单.md` 已同步为 **v1.18**（2026-12-27 事实刷新，依 §0-A 由本 Agent 维护升版）：§8.2 ②「恰 2 条 L3」、③「全仓 231」、④ 快照 `.json.gz` 归档、⑥ 产物数 / 哈希不硬编码 / `event=schedule` 已获得 / 仓库已公开。锚点 ③ 是**状态型**事实，随阶段推进刷新、**不得把已 ✅ 存在的测试重置为「⬜ 待建」**（第 4 类锚点语义不变）。
+> ★ 锚文件 `docs/经验库-冲突与覆盖清单.md` 已同步为 **v1.20**（2026-12-27 事实刷新，依 §0-A 由本 Agent 维护升版）：§8.2 ②「恰 2 条 L3」、③「全仓 232」、④ 快照 `.json.gz` 归档（窗口 3 天）、⑥ 产物数 / 哈希不硬编码 / `event=schedule` 已获得 / 仓库已公开。锚点 ③ 是**状态型**事实，随阶段推进刷新、**不得把已 ✅ 存在的测试重置为「⬜ 待建」**（第 4 类锚点语义不变）。
 > 若后续发现锚文件状态落后于仓库现实 → 依 §0-A 由本 Agent 直接同步升版，改后按 §8.2 核对六锚点（不再「停下上报等负责人」）。
 
 ---
@@ -399,7 +400,7 @@ data/
 ├── pool/pool.jsonl                                # ★ 真源 append-only + 观测序列
 ├── costs/costs.jsonl                              # ★ 真源 append-only：调用/降级/预算事件
 ├── abstract/runs.jsonl                            # ★ 真源 append-only：L3 run 记录（九字段）
-├── snapshots/<owner>__<repo>/<date>.json           # 采集快照元数据 + sha256（超 90 天 → .json.gz，内容不变）
+├── snapshots/<owner>__<repo>/<date>.json           # 采集快照元数据 + sha256（超 snapshot_keep_days 默认 3 天 → .json.gz，内容不变）
 │   ├── src/                                       # 源码切片 + manifest.json（可再生缓存）
 │   └── external/                                  # ★ deepwiki.json + source.txt + sha256（不可再生真源）
 ├── featcards/<owner>__<repo>__<commit>.json        # 可再生
@@ -410,20 +411,22 @@ reports/<owner>__<repo>__<date>.md                  # ★ 确定性 regenerate �
 site/                                              # L4 静态站（★ 可重建派生基线，入库；index.md / index.html / 四块 + report-*.html）
 ```
 
-**★ 按可再生性分层（D15，唯一权威 = `docs/设计方案.md` v1.5 §8.2）**：
+**★ 按可再生性分层（D15，唯一权威 = `docs/设计方案.md` v1.8 §8.2）**：
 
 | 路径 | 归类 | 规则 |
 |---|---|---|
 | `patterns/`（library.yaml / ops.jsonl）· `data/ledger` · `data/pool` · `data/costs` · `data/abstract/runs.jsonl` | **真源** | append-only；旧 ID 保留 alias；删除先列清单 + 停下等确认 |
-| `reports/` | ★ **确定性 regenerate 产物**（S2 / 设计方案 v1.5 §8.2 精确化，**非 append-only**） | 同一 `(repo, as-of)` 换档位重跑**允许覆盖**：内容由快照 + 特征卡确定性重建，历史由 git tag 兜底；文件名 / 幂等键 / render / cli 路径均不变 |
-| `site/`（13 固定页 + 报告页；总数随报告增长、不硬编码，以 `site --check` / `ls site \| wc -l` 实测为准） | ★ **可重建的派生基线**（v1.5 精确化，**入库**，非真源） | 由 5 类真源确定性渲染；`site --check` 需与**已提交**基线比对；真源变更后须重跑 `site` 并提交，`--check` 给差异清单；**不得手写编辑产物**（D32=A） |
+| `reports/` | ★ **确定性 regenerate 产物**（S2 / 设计方案 §8.2 精确化，**非 append-only**） | 同一 `(repo, as-of)` 换档位重跑**允许覆盖**：内容由快照 + 特征卡确定性重建，历史由 git tag 兜底；文件名 / 幂等键 / render / cli 路径均不变 |
+| `site/`（13 固定页 + 报告页；总数随报告增长、不硬编码，以 `site --check` / `ls site \| wc -l` 实测为准） | ★ **可重建的派生基线**（§8.2 精确化，**入库**，非真源） | 由 5 类真源确定性渲染；`site --check` 需与**已提交**基线比对；真源变更后须重跑 `site` 并提交，`--check` 给差异清单；**不得手写编辑产物**（D32=A） |
 | `data/snapshots/**/external/`（deepwiki.json / source.txt / sha256） | ★ **不可再生真源** | 外部索引状态错过不可复现，带来源四元组（红线 #13）→ **不删、不覆盖** |
 | `data/snapshots/**/src/`（源码切片 + manifest.json） | **可再生缓存** | 按 commit 从 codeload tarball 可重拉 → 可丢弃、可去重、可归档清理。★ **2026-11-22 起已从版本控制与全部历史剔除**（转 public 前用 `git filter-repo` 清除第三方源码切片，规避许可证/署名再分发义务）；本地可重拉，功能无损，见审查报告 §10 |
 | `data/featcards/` · `data/llm_cache/` · 任何 DB 索引 | **可再生缓存** | 可丢弃、可重建 |
 
-★ **快照元数据保留窗口**：超 `retention.snapshot_keep_days`（默认 90 天）在**原地** gzip 为 `<date>.json.gz`；内容与 `sha256` 字段不变、解压字节校验后才删源、重复执行幂等；`load_snapshot` 兼容 `.json.gz`；仍属真源，不删除、不移动目录。
+★ **快照元数据保留窗口**：超 `retention.snapshot_keep_days`（2026-12-27 起 **3 天**；原 90 天窗口导致 1.6 GB 未压缩工作树）在**原地** gzip 为 `<date>.json.gz`；内容与 `sha256` 字段不变、解压字节校验后才删源、重复执行幂等；`load_snapshot` 兼容 `.json.gz`；仍属真源，不删除、不移动目录。
+★ **离线证据复核边界**：`data/snapshots/**/src/` 为可再生缓存，2026-11-22 合规重构后不入库（`.gitignore` 已显式排除），报告中的 `file:line` 需按 commit 从 codeload 重拉后复核；`tests/test_l1.py` 的真实证据自检在无切片环境会显式 `pytest.skip("尚无真实源码切片")`。
+★ **auto_persist 真源回写范围**：`scripts/auto_persist.sh` 必须同时提交 `data/snapshots`（含 `external/` 不可再生真源；红线 #13）；`data/snapshots/**/src/` 由 `.gitignore` 排除，防止第三方源码切片回流。
 
-★ **实测形态（2026-11-07）**：`external/` 下为 `deepwiki.json`（`sha256` 是其内部字段，非独立文件）与 `source.txt`；探测未命中时不写 `source.txt`（6 个 external 目录仅 4 个有）。此处沿用 `docs/设计方案.md` v1.5 §8.2 的清单表述，`external/` **归类不变**。
+★ **实测形态（2026-11-07）**：`external/` 下为 `deepwiki.json`（`sha256` 是其内部字段，非独立文件）与 `source.txt`；探测未命中时不写 `source.txt`（6 个 external 目录仅 4 个有）。此处沿用 `docs/设计方案.md` v1.8 §8.2 的清单表述，`external/` **归类不变**。
 
 ★ **红线 #6 的 append-only 清单只含 3 个 jsonl + `patterns/` + `data/abstract/runs.jsonl`，从未含 `data/snapshots` 整块**
 → 清理 `src/` / `llm_cache/` **不违规**、覆盖 `reports/` **不违规**；`docs/成本预算.md` §4 作为证据层与本表不冲突（D15 已对齐）。
@@ -464,7 +467,7 @@ site/                                              # L4 静态站（★ 可重�
 | `docs/数据源手册.md` | L0 验收后（**归并已有实测文件，不新造**） | ✅ 已建成 |
 | `docs/成本预算.md` | **L1 首次真实调用后**（L0 期间无真实花费，不建） | ✅ 已建成 |
 | `docs/经验固化.md`（工程侧） | 攒够第一条工程教训 | ✅ 已建成（E1–E14；E11 = D28 三态口径、E12 = HTML 转义断言、E13 = 分段验收 ≠ 端到端闭合、E14 = 不可逆操作前区分可再生缓存/不可再生真源 + 副本演练 + 三道闸，对应红线 #29） |
-| `docs/经验库-冲突与覆盖清单.md` | 外部经验库裁决（项目负责人维护；旧归属表述依 §0-A 覆盖、原文保留） | ✅ 已建成（v1.18，2026-12-27 事实刷新：② 恰 2 条 L3 / ③ 全仓 231 / ④ 快照 gzip 归档 / ⑥ 产物数不硬编码 / 哈希不硬编码 / schedule 已获得 / 仓库已公开；与仓库现实一致） |
+| `docs/经验库-冲突与覆盖清单.md` | 外部经验库裁决（项目负责人维护；旧归属表述依 §0-A 覆盖、原文保留） | ✅ 已建成（v1.20，2026-12-27 事实刷新：② 恰 2 条 L3 / ③ 全仓 232 / ④ 快照 gzip 归档（窗口 3 天） / ⑥ 产物数不硬编码 / 哈希不硬编码 / schedule 已获得 / 仓库已公开；与仓库现实一致） |
 | `docs/总体架构设计.md` | 补充件（端到端流程 / 技术选型 / 路线图） | ✅ 已建成（v0.5） |
 | `docs/功能总览.md` | 收尾 | ✅ 已建成（2026-11-07，七部分全景定稿） |
 

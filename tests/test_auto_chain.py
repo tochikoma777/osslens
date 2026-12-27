@@ -476,6 +476,7 @@ def test_auto_workflow_wiring_and_credential_safety() -> None:
     assert "config.depth.auto_default" in raw
     assert '"--auto-chain"' in raw  # 1.2：不把 fast 当人工 override
     assert "OSSLENS_AUTO_RUN_ID" in raw and "github.run_id" in raw
+    assert "PYTHONUNBUFFERED" in raw, "analyze 进度日志须实时输出，避免超时后无现场"
     assert "python -m osslens abstract" in raw
     assert "python -m osslens site --check" in raw
     assert "secrets.OSSLENS_LLM_API_KEY" in raw
@@ -496,6 +497,20 @@ def test_auto_workflow_wiring_and_credential_safety() -> None:
     assert "git add --" in script
     assert "git add -A" not in script
     assert "git clean" not in script
+    add_line = next(
+        line.strip() for line in script.splitlines() if line.strip().startswith("git add --")
+    )
+    for path in (
+        "data/costs",
+        "data/abstract",
+        "patterns",
+        "reports",
+        "data/featcards",
+        "data/snapshots",
+    ):
+        assert path in add_line.split(), f"auto_persist 必须提交 {path}（含 external 真源）"
+    gitignore = (repo / ".gitignore").read_text(encoding="utf-8")
+    assert "data/snapshots/**/src/" in gitignore, "源码切片可再生，不得随 auto-persist 入库"
 
     attrs = (repo / ".gitattributes").read_text(encoding="utf-8")
     for path in (

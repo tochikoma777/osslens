@@ -465,7 +465,7 @@ def test_snapshot_archive_gzips_old_meta_and_stays_readable(tmp_path: Path) -> N
     plain = _seed_snapshot(root, old_date)
     raw_before = plain.read_bytes()
     config = Config.load(root)
-    as_of = datetime(2026, 11, 16, tzinfo=UTC)
+    as_of = datetime(2026, 11, 5, tzinfo=UTC)
 
     planned = plan_snapshot_archive(config.layout, config, as_of)
     assert [p.name for p in planned] == ["2026-08-01.json"]
@@ -490,13 +490,13 @@ def test_snapshot_archive_keeps_recent_and_external_and_can_be_disabled(tmp_path
     root = tmp_path / "ws"
     seed_workspace(root)
     layout = Layout(root)
-    recent = _seed_snapshot(root, datetime(2026, 11, 10, tzinfo=UTC))
+    recent = _seed_snapshot(root, datetime(2026, 11, 4, tzinfo=UTC))
     old = _seed_snapshot(root, datetime(2026, 8, 1, tzinfo=UTC))
     external = layout.snapshots_dir / "deepseek-ai__DeepEP" / "2026-08-01" / "external"
     external.mkdir(parents=True, exist_ok=True)
     (external / "deepwiki.json").write_text('{"status":"hit"}', encoding="utf-8")
     config = Config.load(root)
-    as_of = datetime(2026, 11, 16, tzinfo=UTC)
+    as_of = datetime(2026, 11, 5, tzinfo=UTC)
 
     done = archive_snapshots(config.layout, config, as_of, dry_run=False)
     assert len(done) == 1 and "2026-08-01.json.gz" in done[0]
@@ -514,7 +514,7 @@ def test_snapshot_archive_is_deterministic_and_idempotent(tmp_path: Path) -> Non
     for root in (root_a, root_b):
         seed_workspace(root)
         _seed_snapshot(root, datetime(2026, 8, 1, tzinfo=UTC))
-    as_of = datetime(2026, 11, 16, tzinfo=UTC)
+    as_of = datetime(2026, 11, 5, tzinfo=UTC)
     cfg_a, cfg_b = Config.load(root_a), Config.load(root_b)
     archive_snapshots(cfg_a.layout, cfg_a, as_of, dry_run=False)
     archive_snapshots(cfg_b.layout, cfg_b, as_of, dry_run=False)

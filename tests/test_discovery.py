@@ -109,6 +109,15 @@ def test_discovery_config_validation(tmp_path: Path) -> None:
     assert mixed.pool.discovery.queries[1].exclude == ()
     with pytest.raises(ConfigError):
         Config.from_mapping(root, {"pool": {"discovery": {"queries": [{"q": ""}]}}})
+    with pytest.raises(ConfigError):
+        Config.from_mapping(root, {"pool": {"discovery": {"weekly_new_repo_quota": -1}}})
+    with pytest.raises(ConfigError):
+        Config.from_mapping(root, {"pool": {"discovery": {"weekly_new_repo_quota": 1}}})
+    with pytest.raises(ConfigError):
+        Config.from_mapping(
+            root,
+            {"pool": {"discovery": {"weekly_new_repo_quota": 1, "quota_start_date": "2026/01/01"}}},
+        )
 
 
 class _StubClient:
@@ -311,3 +320,79 @@ def test_per_query_filters_override_global(tmp_path: Path) -> None:
         exclude_keywords=agent_query.exclude or (),
     )
     assert [item.slug for item in out] == ["x/agent-sandbox"]
+
+
+def test_weekly_new_repo_budget_accumulates_and_limits_apply(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    """每周新增仓库预算：未用可累积；预算用尽时 --apply 直接跳过且不发起搜索。"""
+    from osslens.config import Layout
+    from osslens.pool import discovery_budget, observe
+    from osslens.util import FixedClock
+
+    root = seed_workspace(
+        tmp_path / "ws",
+        overrides={
+            "pool": {
+                "discovery": {
+                    "weekly_new_repo_quota": 1,
+                    "quota_start_date": "2026-11-16",  # 周一
+                }
+            }
+        },
+    )
+    cfg = Config.load(root)
+    first_week = datetime(2026, 11, 19, tzinfo=UTC)  # 同一周
+    second_week = datetime(2026, 11, 26, tzinfo=UTC)  # 下一周
+    budget = discovery_budget(cfg, as_of=first_week)
+    assert (budget.enabled, budget.weeks, budget.credits, budget.used, budget.available) == (
+        True,
+        1,
+        1,
+        0,
+        1,
+    )
+    # 第一周没使用：第二周累积为 2 个额度
+    carry = discovery_budget(cfg, as_of=second_week)
+    assert (carry.weeks, carry.credits, carry.available) == (2, 2, 2)
+
+    observe(
+        Layout(root),
+        make_snapshot(owner="used", repo="repo", as_of=first_week),
+        channel="classic",
+        clock=FixedClock(first_week),
+    )
+    after_use = discovery_budget(cfg, as_of=first_week)
+    assert (after_use.used, after_use.available) == (1, 0)
+    # 下一周累积 2 - 已用 1 = 剩余 1
+    next_week = discovery_budget(cfg, as_of=second_week)
+    assert (next_week.credits, next_week.used, next_week.available) == (2, 1, 1)
+
+    calls: list[str] = []
+
+    def fake_search(_client: object, query: str, *, per_page: int = 20) -> tuple[Any, ...]:
+        calls.append(query)
+        return (_item("new/one", stars=20_000),)
+
+    def fake_add(config: Config, slug: str, *, as_of: datetime, clock: object, **_: object) -> None:
+        from osslens.util import FixedClock as FC
+
+        owner, _, repo = slug.partition("/")
+        snap = make_snapshot(owner=owner, repo=repo, as_of=as_of)
+        observe(config.layout, snap, channel="classic", clock=FC(as_of))
+
+    monkeypatch.setattr("osslens.cli.HttpClient", _StubClient)
+    monkeypatch.setattr("osslens.cli.search_repositories", fake_search)
+    monkeypatch.setattr("osslens.cli._pool_add_one", fake_add)
+    base = ["pool", "discover", "--root", str(root), "--apply"]
+    assert main([*base, "--as-of", "2026-11-19T00:00:00Z"]) == 0
+    assert calls == [], "同一周预算已用尽，应直接跳过且不发起搜索"
+    assert "[skip] 每周新增仓库预算已用尽" in capsys.readouterr().out
+
+    assert main([*base, "--as-of", "2026-11-26T00:00:00Z"]) == 0
+    assert len(calls) > 0, "下一周预算恢复后应执行搜索"
+    said = (root / "data" / "pool" / "pool.jsonl").read_text(encoding="utf-8")
+    assert "new/one" in said
+    searched = len(calls)
+    assert main([*base, "--as-of", "2026-11-26T00:00:00Z"]) == 0
+    assert len(calls) == searched, "第二周额度用尽后再次跳过"

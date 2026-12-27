@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import os
 from dataclasses import dataclass, field
+from datetime import datetime
 from pathlib import Path
 from typing import Any
 
@@ -72,7 +73,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
         "cache_keep_days": 30,
         # 快照元数据（data/snapshots/<repo>/<date>.json）原地 gzip 的保留窗口（天）；
         # 0 = 关闭。真源内容不变，只是压缩存放，分析按 --as-of 仍可读（.json.gz 回退）。
-        "snapshot_keep_days": 90,
+        "snapshot_keep_days": 3,
         "archive_dir": "data/cache_archive",
     },
     "pool": {
@@ -138,6 +139,10 @@ DEFAULT_CONFIG: dict[str, Any] = {
             ],
             "per_page": 20,
             "max_new_per_run": 5,
+            # 每周新增仓库预算（个）：按 UTC 自然周发放，未用可累积；0 = 关闭预算限制。
+            "weekly_new_repo_quota": 0,
+            # 预算起算日（YYYY-MM-DD，UTC）；起算日前已入池的仓库不追缴。
+            "quota_start_date": "",
             "min_stars": 5000,
             "max_pushed_age_days": 365,
             "require_keywords": [
@@ -288,7 +293,7 @@ retention:
   enabled: true
   cache_keep_days: 30
   # 快照元数据保留窗口（天）：超期后原地 gzip（内容不变、可回放）；0 = 关闭
-  snapshot_keep_days: 90
+  snapshot_keep_days: 3
   archive_dir: data/cache_archive
 
 pool:
@@ -323,6 +328,9 @@ pool:
     per_page: 20
     # 与每周分析配额（fast=5）匹配：每日最多新增 1 个，避免池子膨胀快于分析能力
     max_new_per_run: 1
+    # 每周新增仓库预算（个）：未用完可累加；0 = 不限制；起算日前旧仓库不追缴
+    weekly_new_repo_quota: 0
+    quota_start_date: ""
     min_stars: 5000
     max_pushed_age_days: 365
     # 相关性 / 噪音过滤：匹配 slug + description（小写子串）；为空则不启用该侧过滤
@@ -406,6 +414,9 @@ class DiscoveryConfig:
     queries: tuple[DiscoveryQuery, ...] = ()
     per_page: int = 20
     max_new_per_run: int = 5
+    # 每周新增仓库预算（个）；0 或 quota_start_date 为空 = 不限制（向后兼容）
+    weekly_new_repo_quota: int = 0
+    quota_start_date: str = ""
     min_stars: int = 5000
     max_pushed_age_days: int = 365
     # 相关性过滤（slug + description 子串，小写匹配）：命中任一即可入候选。
@@ -490,10 +501,25 @@ def _discovery_config(raw: dict[str, Any]) -> DiscoveryConfig:
     max_new = as_int(raw.get("max_new_per_run"), 5)
     min_stars = as_int(raw.get("min_stars"), 5000)
     max_age = as_int(raw.get("max_pushed_age_days"), 365)
+    weekly_quota = as_int(raw.get("weekly_new_repo_quota"), 0)
+    quota_start = as_str(raw.get("quota_start_date"), "").strip()
     if not 1 <= per_page <= 100:
         raise ConfigError(f"pool.discovery.per_page 必须在 1–100，实际 {per_page}")
     if not 0 <= max_new <= 50:
         raise ConfigError(f"pool.discovery.max_new_per_run 必须在 0–50，实际 {max_new}")
+    if weekly_quota < 0:
+        raise ConfigError(f"pool.discovery.weekly_new_repo_quota 必须 ≥ 0，实际 {weekly_quota}")
+    if quota_start:
+        try:
+            datetime.strptime(quota_start, "%Y-%m-%d")
+        except ValueError as exc:
+            raise ConfigError(
+                f"pool.discovery.quota_start_date 必须是 YYYY-MM-DD，实际 {quota_start!r}"
+            ) from exc
+    if weekly_quota > 0 and not quota_start:
+        raise ConfigError(
+            "pool.discovery.weekly_new_repo_quota > 0 时必须同时配置 quota_start_date"
+        )
     if min_stars < 0 or max_age < 1:
         raise ConfigError(
             f"pool.discovery 阈值非法：min_stars={min_stars}、max_pushed_age_days={max_age}"
@@ -510,6 +536,8 @@ def _discovery_config(raw: dict[str, Any]) -> DiscoveryConfig:
         queries=queries,
         per_page=per_page,
         max_new_per_run=max_new,
+        weekly_new_repo_quota=weekly_quota,
+        quota_start_date=quota_start,
         min_stars=min_stars,
         max_pushed_age_days=max_age,
         require_keywords=keywords("require_keywords"),
@@ -534,7 +562,7 @@ class RetentionConfig:
     cache_keep_days: int
     archive_dir: str
     # 快照元数据保留窗口（天）；0 = 不归档。与 cache_keep_days 分开，避免真源被缓存策略误伤。
-    snapshot_keep_days: int = 90
+    snapshot_keep_days: int = 3
 
 
 @dataclass(frozen=True)
@@ -982,7 +1010,7 @@ class Config:
                 enabled=as_bool(ret_raw.get("enabled"), True),
                 cache_keep_days=as_int(ret_raw.get("cache_keep_days"), 30),
                 archive_dir=as_str(ret_raw.get("archive_dir"), "data/cache_archive"),
-                snapshot_keep_days=as_int(ret_raw.get("snapshot_keep_days"), 90),
+                snapshot_keep_days=as_int(ret_raw.get("snapshot_keep_days"), 3),
             ),
             report=ReportConfig(profile=report_profile),
             auto_chain=auto_chain,

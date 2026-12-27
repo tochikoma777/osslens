@@ -85,7 +85,7 @@ python -m osslens analyze deepseek-ai/DeepEP --depth fast --as-of 2026-11-18T00:
 | `init` | 初始化工作区骨架与配置 | 否 |
 | `pool add` | 抓取快照并追加观测 | 否 |
 | `pool list` / `pool eligible` | 按通道排序 / 深挖候选 | 否 |
-| `pool discover` | GitHub Search 自动发现候选 | 否 |
+| `pool discover` | GitHub Search 自动发现候选（受每周新增仓库预算限制） | 否 |
 | `analyze <owner/repo>` | 产出报告与特征卡 | 取决于 `--depth` |
 | `abstract` | L3 规律抽象（簇内 / 跨域） | 可 `--off` 零 LLM 召回 |
 | `cost` | 查看本周 / 本月台账 | 否 |
@@ -107,6 +107,7 @@ python -m osslens analyze deepseek-ai/DeepEP --depth fast --as-of 2026-11-18T00:
 | `depth.budget.estimate_safety_factor` | `1.3` | 估算放大系数，防止低估导致漏拦 |
 | `auto_chain.analysis_interval_days` | `1` | 自动分析的最小真实调用间隔（天） |
 | `auto_chain.abstract_interval_days` | `7` | 自动抽象的最小真实调用间隔（天） |
+| `pool.discovery.weekly_new_repo_quota` | 本仓库 `1`（默认 `0` 关闭） | 每周新增仓库预算；未用完可累积，起算日前旧仓库不追缴 |
 | `report.profile` | `adoption_due_diligence` | 报告阅读档位（另有 `architecture_learning` / `contributor_onboarding`） |
 | `abstract.cluster_min_new_projects` | `6` | 同簇新增真实项目数触发阈值 |
 
@@ -126,7 +127,7 @@ config.yaml                                              # 唯一配置真源
 patterns/                                                # 规律库（L3 起）
 data/ledger/selected.jsonl                               # append-only
 data/pool/pool.jsonl                                     # append-only 观测序列
-data/snapshots/<owner>__<repo>/<date>.json               # 超 90 天 → .json.gz（内容不变）
+data/snapshots/<owner>__<repo>/<date>.json               # 超 3 天 → .json.gz（内容不变）
 data/snapshots/<owner>__<repo>/<date>/external/          # 不可再生真源
 data/featcards/                                          # 可丢弃、可重建
 data/costs/costs.jsonl                                   # append-only
@@ -141,7 +142,8 @@ site/                                                    # 派生基线，入库
 |派生基线（入库）| `site/` | 真源变更后重跑 `python -m osslens site` 并提交，不手写 |
 |可再生缓存（可丢弃）| `data/featcards/`、`data/llm_cache/`、`data/snapshots/**/src/`、任何索引 | 可重建；`src/` 已从版本控制剔除 |
 
-完整分层以 `CODEBUDDY.md` §8 / `docs/设计方案.md` v1.5 §8.2 为准（D15）。
+完整分层以 `CODEBUDDY.md` §8 / `docs/设计方案.md` v1.8 §8.2 为准（D15）。
+★ 离线证据复核边界：公开仓库不保留 `data/snapshots/**/src/`（第三方源码切片，可重生）；报告中的 `file:line` 需按 commit 从 codeload 重拉后复核，`tests/test_l1.py` 的真实证据自检在无切片环境会显式 skip。
 
 ## 设计保证
 
@@ -176,7 +178,7 @@ sha256sum reports/deepseek-ai__DeepEP__2026-11-18.md
 
 ## 项目现状
 
-L0–L4 能力已全部交付；当前 **231 个测试**，门禁全绿（站点产物数随报告增长，以 `python -m osslens site --check` / `ls site | wc -l` 实测为准）。仓库以 MIT 许可公开，手动触发与定时任务均在 GitHub Actions 上持续运行。
+L0–L4 能力已全部交付；当前 **232 个测试**，门禁全绿（站点产物数随报告增长，以 `python -m osslens site --check` / `ls site | wc -l` 实测为准）。仓库以 MIT 许可公开，手动触发与定时任务均在 GitHub Actions 上持续运行。
 
 | 阶段 | 状态 |
 |---|---|

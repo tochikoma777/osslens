@@ -40,7 +40,7 @@ mypy                     # strict，files = ["osslens"]
 
 `data/featcards/`、`data/snapshots/**/src/`、`data/llm_cache/` 可丢弃、可重建（可再生缓存）。
 `reports/` 是确定性 regenerate 产物，同 `(repo, as-of)` 换档重跑允许覆盖。
-`site/` 是**可重建的派生基线但入库**（设计方案 v1.5 §8.2 / D32=A）：真源变更后重跑 `site` 并提交，**不得手写编辑产物**。
+`site/` 是**可重建的派生基线但入库**（设计方案 v1.8 §8.2 / D32=A）：真源变更后重跑 `site` 并提交，**不得手写编辑产物**。
 
 ## 文档
 

@@ -99,6 +99,7 @@ jobs:
           OSSLENS_LLM_API_KEY: ${{ secrets.OSSLENS_LLM_API_KEY }}
           OSSLENS_LLM_BASE_URL: ${{ secrets.OSSLENS_LLM_BASE_URL }}
           OSSLENS_AUTO_RUN_ID: ${{ github.run_id }}
+          PYTHONUNBUFFERED: "1"
         shell: bash
         run: |
           python - <<'PY'
@@ -119,10 +120,11 @@ jobs:
           #   绝不进入 resolve_depth 的 L4 人工 override —— 通道基线、周次数配额、
           #   周/月/单次 token 预算、调用次数上限、安全系数全部照常生效。
           #   手动 --depth {auto,off,fast,strong} 四档与默认 auto 不受影响（无此标志）。
+          print(f"[analyze] start {slug}", flush=True)
           code = main(
               ["analyze", slug, "--depth", config.depth.auto_default, "--auto-chain"]
           )
-          print(f"analyze {slug} -> exit {code}")
+          print(f"analyze {slug} -> exit {code}", flush=True)
           raise SystemExit(code)
           PY
 
