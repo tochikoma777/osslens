@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-27T17:21:33Z",
+  "paths_found": 1919,
+  "raw_relpath": "source.txt",
+  "reason": "正文含 1919 个仓库内真实路径（阈值 3）",
+  "sha256": "d1ae1b96dd71c3e2a583d97eaffd4ce1cf70c4bbf394b5702a620c0dbcff9b96",
+  "source": "deepwiki",
+  "status": "hit",
+  "url": "https://deepwiki.com/NVIDIA/TensorRT-LLM"
+}

@@ -1,0 +1,227 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "NOASSERTION",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 1229,
+    "analyzed_at": "2026-12-27T10:22:55Z",
+    "channel": "classic",
+    "commit": "348fedc3f091ad004b9e9b7f5c2e0df1a3d25f6c",
+    "created_at": "2023-08-16T17:14:27Z",
+    "repo": "NVIDIA/TensorRT-LLM"
+  },
+  "lang": {
+    "shares": {
+      "C": 0.0203,
+      "C++": 0.1028,
+      "CMake": 0.0017,
+      "Cuda": 0.0535,
+      "Groovy": 0.0031,
+      "JavaScript": 0.0,
+      "Jinja": 0.0002,
+      "Linker Script": 0.0,
+      "Makefile": 0.0001,
+      "Python": 0.8168,
+      "Shell": 0.0014,
+      "Standard ML": 0.0
+    }
+  },
+  "limitations": [
+    "未取得源码切片：parallel/cache/hardware 全部 false、deps.graph 为空（红线 #5）",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 2000,
+    "commits_90d": 2000,
+    "contributors": 418,
+    "forks": 3090,
+    "last_commit": "2026-12-27T05:52:55Z",
+    "open_issues": 2281,
+    "release_count_365d": 51,
+    "stars": 15401,
+    "top10_share": 0.2514,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.0621,
+    "days_since_commit": 0,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "",
+    "files": [],
+    "tarball_sha256": ""
+  },
+  "structure": {
+    "bytes": 429994928,
+    "entrypoints": [
+      "agent-flow/agent_flow/workflows/agent_team/cli.py",
+      "agent-flow/agent_flow/workflows/modeling_bringup/cli.py",
+      "agent-flow/agent_flow/workflows/perf_analyze/cli.py",
+      "agent-flow/agent_flow/workflows/perf_optimize/cli.py",
+      "agent-flow/agent_flow/workflows/trtllm_modeling_v2/cli.py",
+      "examples/llm-api/out_of_tree_example/main.py",
+      "examples/scaffolding/benchmarks/__main__.py",
+      "examples/scaffolding/mcp/e2b/main.py",
+      "examples/scaffolding/mcp/wordllama/main.py",
+      "jenkins/scripts/cbts/cbts/command/__main__.py",
+      "jenkins/scripts/cbts/cbts/command/main.py",
+      "jenkins/scripts/pulse_in_pipeline_scanning/main.py",
+      "scripts/attribution/sbom/src/trtllm_sbom/cli.py",
+      "tensorrt_llm/serve/render/__main__.py",
+      "tensorrt_llm/serve/scripts/time_breakdown/__main__.py",
+      "tensorrt_llm/usage/schemas/__main__.py",
+      "tests/microbenchmarks/bench_moe/__main__.py",
+      "tests/microbenchmarks/bench_moe/cli.py"
+    ],
+    "files": 27909,
+    "loc_total": null,
+    "max_depth": 14,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 158110000,
+        "files": 7184,
+        "path": "tensorrt_llm"
+      },
+      {
+        "bytes": 97647653,
+        "files": 563,
+        "path": "docs"
+      },
+      {
+        "bytes": 92324630,
+        "files": 5471,
+        "path": "tests"
+      },
+      {
+        "bytes": 46312998,
+        "files": 12634,
+        "path": "cpp"
+      },
+      {
+        "bytes": 6541748,
+        "files": 340,
+        "path": "agent-flow"
+      },
+      {
+        "bytes": 6337861,
+        "files": 34,
+        "path": "."
+      },
+      {
+        "bytes": 4964649,
+        "files": 203,
+        "path": "scripts"
+      },
+      {
+        "bytes": 4324563,
+        "files": 697,
+        "path": "examples"
+      },
+      {
+        "bytes": 4287295,
+        "files": 29,
+        "path": "security_scanning"
+      },
+      {
+        "bytes": 3201447,
+        "files": 349,
+        "path": ".claude"
+      },
+      {
+        "bytes": 2611090,
+        "files": 142,
+        "path": "jenkins"
+      },
+      {
+        "bytes": 1286283,
+        "files": 30,
+        "path": "3rdparty"
+      },
+      {
+        "bytes": 669957,
+        "files": 29,
+        "path": "triton_backend"
+      },
+      {
+        "bytes": 544716,
+        "files": 61,
+        "path": "triton_kernels"
+      },
+      {
+        "bytes": 325716,
+        "files": 49,
+        "path": ".github"
+      },
+      {
+        "bytes": 168046,
+        "files": 8,
+        "path": "contracts"
+      },
+      {
+        "bytes": 124740,
+        "files": 20,
+        "path": ".agents"
+      },
+      {
+        "bytes": 121195,
+        "files": 30,
+        "path": "docker"
+      },
+      {
+        "bytes": 62651,
+        "files": 26,
+        "path": "skills"
+      },
+      {
+        "bytes": 13920,
+        "files": 4,
+        "path": ".codex"
+      }
+    ]
+  }
+}
