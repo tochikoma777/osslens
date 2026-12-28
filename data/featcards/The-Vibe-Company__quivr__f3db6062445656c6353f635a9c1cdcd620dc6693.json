@@ -1,0 +1,338 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": false,
+    "license": "MIT",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [
+      "cuda"
+    ],
+    "lock_in_score": null,
+    "vendors": [
+      "nvidia"
+    ]
+  },
+  "identity": {
+    "age_days": 1326,
+    "analyzed_at": "2026-12-28T11:38:28Z",
+    "channel": "classic",
+    "commit": "f3db6062445656c6353f635a9c1cdcd620dc6693",
+    "created_at": "2023-05-12T23:53:30Z",
+    "repo": "The-Vibe-Company/quivr"
+  },
+  "lang": {
+    "shares": {
+      "CSS": 0.0113,
+      "Dockerfile": 0.0015,
+      "Go": 0.5859,
+      "Go Template": 0.001,
+      "HTML": 0.0,
+      "JavaScript": 0.0691,
+      "MDX": 0.0241,
+      "Makefile": 0.0003,
+      "PLpgSQL": 0.0024,
+      "Python": 0.2292,
+      "Shell": 0.0038,
+      "TypeScript": 0.0714
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 1338,
+    "commits_90d": 1244,
+    "contributors": 117,
+    "forks": 3716,
+    "last_commit": "2026-12-12T20:49:09Z",
+    "open_issues": 27,
+    "release_count_365d": 74,
+    "stars": 39725,
+    "top10_share": 0.941,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.7178,
+    "days_since_commit": 16,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "f3db6062445656c6353f635a9c1cdcd620dc6693",
+    "files": [
+      {
+        "path": ".agents/skills/humanizer/README.md",
+        "sha256": "a07a054f230dca1e3d25e32ba6c808905b743cc6fa56bf8b6868cee0b12a0432"
+      },
+      {
+        "path": ".agents/skills/mermaid-diagrams/README.md",
+        "sha256": "e2f7f6e8d4415c57368cf0492eb98b12be18526f963383a9e64dcb741eb602de"
+      },
+      {
+        "path": "conformance/README.md",
+        "sha256": "eb74cee8abca9c746ccb5b0599f5f636f87c648028b31f2fb2784f959e549fb8"
+      },
+      {
+        "path": "contracts/http/v0/README.md",
+        "sha256": "75798c047e00e11e945149b9964c70c6c6d4dd7c0ee09be4119f3b1a554185d2"
+      },
+      {
+        "path": "contracts/plugins/v0/README.md",
+        "sha256": "28eee48fe80acabc4ed0b9697745fd83db73076818390d39f820a5c76117d5b6"
+      },
+      {
+        "path": "deploy/modal/README.md",
+        "sha256": "0d014079dcc13b7dbc0969d89573483e4714120ff4d568f656275bb38f040b23"
+      },
+      {
+        "path": "deploy/railway/README.md",
+        "sha256": "a0754457ffe1f534c22f32aac1b04f3cfc749dc7ba5df50649cf3ad76241681c"
+      },
+      {
+        "path": "deploy/railway/autoscaler/README.md",
+        "sha256": "4b4fcea9931fba8aa432f0fbf86cabba1ba9a16a7c51b4af9f7d2051416b42d3"
+      },
+      {
+        "path": "plugins/alerts/README.md",
+        "sha256": "c2c77314c510e39a6ccc21d3b82c017d766f68f69f4ff50ad5fd41b61f28aef8"
+      },
+      {
+        "path": "plugins/alerts/calibration/README.md",
+        "sha256": "cfc6fe915d8390bc30f81ab06aa48482d1357649b603ccf3e8988bc4be212a41"
+      },
+      {
+        "path": "plugins/image-metadata/README.md",
+        "sha256": "0dddc6cfaa0e86bb59764095393884379aa42d25ce2ed14a50e7d87d14d15b6d"
+      },
+      {
+        "path": "plugins/multimodal-embed/README.md",
+        "sha256": "21137a5f700aaf2a7a30154af1f63ff77766aadaccca7b6a33daab294fc028cb"
+      },
+      {
+        "path": "plugins/newsml-g2/README.md",
+        "sha256": "0ed0c06aa7f2f5ac9200a80f44834a18db433ef300499c664b39a3b0316efa5c"
+      },
+      {
+        "path": "plugins/object-storage-archive/README.md",
+        "sha256": "31d63845632479b92f2294cc02967f8720adcdc28f820d27e869ae45f84f6258"
+      },
+      {
+        "path": "plugins/object-storage-prefix/README.md",
+        "sha256": "8605be365bad6b74c8c8f257a0868a7a7f11d058892cf0ece37f11d4555360a6"
+      },
+      {
+        "path": "plugins/pdf-text/README.md",
+        "sha256": "bdcc8da177578ee4fee2547fe5bc3469212f044ae4d615b5ed744873a1a35919"
+      },
+      {
+        "path": "quivr-search/README.md",
+        "sha256": "06618bc664caa073a357301e69ecbaeea0fe8f73be6135e45336f642768eec30"
+      },
+      {
+        "path": "quivr-search/agent/README.md",
+        "sha256": "0c6c89253d2b0d4204e7cb7f5973a6feb79142e89fd2be0ccbeebbb8cda75721"
+      },
+      {
+        "path": "sdks/go/README.md",
+        "sha256": "8c93378f5ce7e077b34609d61d9421bcd6d299875d196ee5880b94efef9b2f63"
+      },
+      {
+        "path": "sdks/python/README.md",
+        "sha256": "a2982684fdd9e159b83aa3acf0fa16f1b486672ecf834fb0ae334992a3657872"
+      }
+    ],
+    "tarball_sha256": "a71e139975d0f63994160e7e76f36c9f7015ccc4ef6e67da75125769f953adaf"
+  },
+  "structure": {
+    "bytes": 48580464,
+    "entrypoints": [
+      "cmd/quivr-autoscaler/main.go",
+      "cmd/quivr-plugin-api/main.go",
+      "cmd/quivr-reference/main.go",
+      "cmd/quivr/main.go",
+      "deploy/plugins/cmd/quivr-plugins-api/main.go",
+      "deploy/plugins/cmd/quivr-plugins-worker/main.go",
+      "deploy/plugins/cmd/quivr-plugins/main.go",
+      "internal/plugins/scaffold/templates/connector/__PLUGIN_MODULE__/__main__.py",
+      "internal/plugins/scaffold/templates/normalizer/__PLUGIN_MODULE__/__main__.py",
+      "internal/plugins/scaffold/templates/push/__PLUGIN_MODULE__/__main__.py",
+      "internal/plugins/scaffold/templates/subscription/__PLUGIN_MODULE__/__main__.py",
+      "plugins/alerts/alerts/__main__.py",
+      "plugins/audio-transcribe/main.go",
+      "plugins/core-ingest/main.go",
+      "plugins/core-retrieve/main.go",
+      "plugins/crossmodal-image/main.go",
+      "plugins/http-rerank/main.go",
+      "plugins/image-metadata/main.go",
+      "plugins/jev-rerank/jev_rerank/__main__.py",
+      "plugins/m365-mail/main.go",
+      "plugins/multimodal-embed/main.go",
+      "plugins/newsml-g2/newsml_g2/__main__.py",
+      "plugins/newsroom-retrieve/main.go",
+      "plugins/object-storage-archive/main.go",
+      "plugins/object-storage-prefix/main.go",
+      "plugins/pdf-text/pdf_text/__main__.py",
+      "plugins/push-source/push_source/__main__.py",
+      "plugins/rss/main.go",
+      "plugins/x-list/main.go",
+      "quivr-search/agent/index.ts",
+      "sdks/go/examples/fusion-retriever/main.go",
+      "sdks/go/examples/hash-embedder/main.go",
+      "sdks/go/examples/static-source/main.go",
+      "sdks/go/quivrplugin/testdata/conformance/main.go",
+      "sdks/python/examples/static-source/static_source/__main__.py",
+      "tests/fakeplugin/main.go",
+      "tests/fakes/cmd/embedding/main.go",
+      "tests/fakes/cmd/graph/main.go",
+      "tests/fakes/cmd/otlp/main.go",
+      "tests/fakes/cmd/x/main.go",
+      "tests/fakes/load-plugin/main.go",
+      "tests/load/hydration-after-restart/main.go",
+      "tests/load/parallel-journal-acceptance/main.go",
+      "tests/load/routing-switch-under-import/main.go"
+    ],
+    "files": 3886,
+    "loc_total": null,
+    "max_depth": 9,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 13033140,
+        "files": 1201,
+        "path": "internal"
+      },
+      {
+        "bytes": 9191292,
+        "files": 168,
+        "path": "docs-site"
+      },
+      {
+        "bytes": 4856309,
+        "files": 219,
+        "path": "docs"
+      },
+      {
+        "bytes": 4270903,
+        "files": 332,
+        "path": "quivr-search"
+      },
+      {
+        "bytes": 4041713,
+        "files": 400,
+        "path": "plugins"
+      },
+      {
+        "bytes": 3867850,
+        "files": 284,
+        "path": "scripts"
+      },
+      {
+        "bytes": 1515132,
+        "files": 248,
+        "path": ".agents"
+      },
+      {
+        "bytes": 1419811,
+        "files": 93,
+        "path": "deploy"
+      },
+      {
+        "bytes": 1311785,
+        "files": 165,
+        "path": "sdks"
+      },
+      {
+        "bytes": 1257292,
+        "files": 3,
+        "path": "client"
+      },
+      {
+        "bytes": 1233407,
+        "files": 378,
+        "path": "contracts"
+      },
+      {
+        "bytes": 682475,
+        "files": 160,
+        "path": "tests"
+      },
+      {
+        "bytes": 579349,
+        "files": 20,
+        "path": "third_party"
+      },
+      {
+        "bytes": 546206,
+        "files": 15,
+        "path": ".github"
+      },
+      {
+        "bytes": 281563,
+        "files": 16,
+        "path": "."
+      },
+      {
+        "bytes": 245663,
+        "files": 7,
+        "path": "tools"
+      },
+      {
+        "bytes": 140687,
+        "files": 117,
+        "path": "migrations"
+      },
+      {
+        "bytes": 67820,
+        "files": 13,
+        "path": "conformance"
+      },
+      {
+        "bytes": 36145,
+        "files": 8,
+        "path": "cmd"
+      },
+      {
+        "bytes": 1746,
+        "files": 38,
+        "path": ".claude"
+      }
+    ]
+  }
+}

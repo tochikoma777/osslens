@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-28T21:26:10Z",
+  "paths_found": 11,
+  "raw_relpath": "source.txt",
+  "reason": "正文含 11 个仓库内真实路径（阈值 3）",
+  "sha256": "651d436ac48be06abc54050b534f9d013f48c377229f75957c95549a80623038",
+  "source": "deepwiki",
+  "status": "hit",
+  "url": "https://deepwiki.com/The-Vibe-Company/quivr"
+}
