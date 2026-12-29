@@ -1,0 +1,279 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [
+        [
+          "cupy",
+          "cupy/_core"
+        ],
+        [
+          "cupy/cuda",
+          "cupy"
+        ],
+        [
+          "cupy/random",
+          "cupy"
+        ],
+        [
+          "cupyx/scipy/special",
+          "cupy"
+        ]
+      ],
+      "nodes": [
+        "cupy",
+        "cupy/_core",
+        "cupy/cuda",
+        "cupy/random",
+        "cupyx/scipy/special"
+      ],
+      "truncated": false
+    },
+    "internal_edge_count": 4,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "MIT",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [
+      "cuda"
+    ],
+    "lock_in_score": null,
+    "vendors": [
+      "amd",
+      "nvidia"
+    ]
+  },
+  "identity": {
+    "age_days": 3710,
+    "analyzed_at": "2026-12-29T11:06:27Z",
+    "channel": "classic",
+    "commit": "d0db03431c5935a42244f83120ac90a5e45f7937",
+    "created_at": "2016-11-01T09:54:45Z",
+    "repo": "cupy/cupy"
+  },
+  "lang": {
+    "shares": {
+      "Batchfile": 0.0,
+      "C": 0.0091,
+      "C++": 0.0467,
+      "Cuda": 0.0143,
+      "Cython": 0.1827,
+      "Dockerfile": 0.0004,
+      "PowerShell": 0.0021,
+      "Python": 0.7402,
+      "Shell": 0.0045
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 2000,
+    "commits_90d": 821,
+    "contributors": 321,
+    "forks": 1202,
+    "last_commit": "2026-12-29T01:35:41Z",
+    "open_issues": 733,
+    "release_count_365d": 6,
+    "stars": 12480,
+    "top10_share": 0.6318,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.1116,
+    "days_since_commit": 0,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "d0db03431c5935a42244f83120ac90a5e45f7937",
+    "files": [
+      {
+        "path": ".pfnci/README.md",
+        "sha256": "f61855d705a02720d0656678d50f2ba83f2df7377237fe0f5a0c5819777e3423"
+      },
+      {
+        "path": ".pfnci/linux/README.md",
+        "sha256": "2f32c1e6c071a9b0164b8a540c3e494505ba1de83d48a2ccba30e1959dab9513"
+      },
+      {
+        "path": "README.md",
+        "sha256": "c5b65de37e0c88bc7453491922afc491e87c7bc77ccbe5dd92ef1b6726fd5f42"
+      },
+      {
+        "path": "cupy/__init__.py",
+        "sha256": "5f286f21387f56d286fe7e3fddcb76f4b7e74e57c7c3f308db5fa5bc3c527a18"
+      },
+      {
+        "path": "cupy/_core/__init__.py",
+        "sha256": "44668c664a5508899cc7c44bd584154b844f4c2f5b72dcabc669d47a5ed84bda"
+      },
+      {
+        "path": "cupy/_core/include/cupy/README.md",
+        "sha256": "0d4195551e3ff0f63f3aa33bff601a61d8f29086d1c1b3a9474eae1357e33d35"
+      },
+      {
+        "path": "cupy/_core/include/cupy/complex/README.md",
+        "sha256": "49e5e3f113df60f88db8e22e46d61aa30fd7d3034c181791527fca38f2a9c565"
+      },
+      {
+        "path": "cupy/cuda/__init__.py",
+        "sha256": "8c29e219b9d5a7628ee13a19052979a5b70026edb1c812f0b1b56da220c068b3"
+      },
+      {
+        "path": "cupy/random/__init__.py",
+        "sha256": "a3ccfe7d38136805c37c5dfe7ddea7b359b359ca50dc7ecdac805ef511add9be"
+      },
+      {
+        "path": "cupy/testing/__init__.py",
+        "sha256": "2802c93a36f3eacde4df8297e44a9a54bcf19962fc5066fc8b145a15b19ffcc7"
+      },
+      {
+        "path": "cupyx/scipy/ndimage/__init__.py",
+        "sha256": "5ac26d0e054a005720bad1bf37a5d0524f08cef1e5b0b08bc4cb22ad69c7fe94"
+      },
+      {
+        "path": "cupyx/scipy/signal/__init__.py",
+        "sha256": "40cbd2d1279575a68f66851ad393a03c8b2c936e883ce31e400ab08878fc7ac0"
+      },
+      {
+        "path": "cupyx/scipy/sparse/__init__.py",
+        "sha256": "50db756b58c55ecfeb7d9c237e57cd8640142cb60d6c2e432938e2fcdcf691af"
+      },
+      {
+        "path": "cupyx/scipy/special/__init__.py",
+        "sha256": "094c1be5699f38b589390bd3d982cec00ec931bd35a957021142973f89d62fe0"
+      },
+      {
+        "path": "docker/rocm/README.md",
+        "sha256": "f0d9860d86d3d49779ea98e18a6e348c1da5f37a123b7ab27c8a13c3380c5f03"
+      },
+      {
+        "path": "examples/custom_struct/README.md",
+        "sha256": "98152b8f6b760e1b631a0251080c99bccd65848971fde88b66f3cd62d55aad8f"
+      },
+      {
+        "path": "examples/gemm/README.md",
+        "sha256": "2d081c85f7748bbd2dec6659c5e2f95adfc47a0174e71a7e45832cd96e5c03d7"
+      },
+      {
+        "path": "examples/gmm/README.md",
+        "sha256": "4f1ae32ab02ce177acf9fd9a33183ce234fd33b3fd95c6edda26cd58f97192d4"
+      },
+      {
+        "path": "examples/kmeans/README.md",
+        "sha256": "bba845de031fe42687bde3056d7b7ad00c72a17b56326982a9d5e620b63638c3"
+      },
+      {
+        "path": "third_party/README.md",
+        "sha256": "d711dcb274335b3fa3c603f9e4fbee248a760fba16b0cc4921e35c6642d79ea6"
+      }
+    ],
+    "tarball_sha256": "711b9baa42fb78fa57028d1bb4f82b3263556f2b56a975cba6ce43bf46048f5b"
+  },
+  "structure": {
+    "bytes": 13236255,
+    "entrypoints": [],
+    "files": 1276,
+    "loc_total": null,
+    "max_depth": 7,
+    "monorepo": false,
+    "top_modules": [
+      {
+        "bytes": 4129359,
+        "files": 374,
+        "path": "tests"
+      },
+      {
+        "bytes": 3249342,
+        "files": 221,
+        "path": "cupyx"
+      },
+      {
+        "bytes": 2580492,
+        "files": 287,
+        "path": "cupy"
+      },
+      {
+        "bytes": 1285442,
+        "files": 79,
+        "path": "cupy_backends"
+      },
+      {
+        "bytes": 1185307,
+        "files": 82,
+        "path": "docs"
+      },
+      {
+        "bytes": 323382,
+        "files": 117,
+        "path": ".pfnci"
+      },
+      {
+        "bytes": 216754,
+        "files": 37,
+        "path": ".github"
+      },
+      {
+        "bytes": 104951,
+        "files": 11,
+        "path": "install"
+      },
+      {
+        "bytes": 74872,
+        "files": 40,
+        "path": "examples"
+      },
+      {
+        "bytes": 57593,
+        "files": 12,
+        "path": "ci"
+      },
+      {
+        "bytes": 24450,
+        "files": 12,
+        "path": "."
+      },
+      {
+        "bytes": 3527,
+        "files": 3,
+        "path": "docker"
+      },
+      {
+        "bytes": 784,
+        "files": 1,
+        "path": "third_party"
+      }
+    ]
+  }
+}

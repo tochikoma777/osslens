@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-29T18:41:43Z",
+  "paths_found": 14,
+  "raw_relpath": "source.txt",
+  "reason": "正文含 14 个仓库内真实路径（阈值 3）",
+  "sha256": "54319db14f78f7dcf474d4c9d01586c924e89d01bfd062b828421638146d90b0",
+  "source": "deepwiki",
+  "status": "hit",
+  "url": "https://deepwiki.com/cupy/cupy"
+}
