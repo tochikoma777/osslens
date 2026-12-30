@@ -140,6 +140,7 @@
 | 5ac7c5d7006d906a | cluster-abstraction | inference | insufficient_samples | 0 |
 | 5e1a6cd25e4ae82b | cluster-abstraction | inference | insufficient_samples | 0 |
 | 5ede4828ed5d5b65 | cluster-abstraction | inference | insufficient_samples | 0 |
+| 6b867777de031d5a | cluster-abstraction | inference | insufficient_samples | 0 |
 | 75164bbe007a777e | cluster-abstraction | inference | insufficient_samples | 0 |
 | 8833ac2cb03459e7 | cluster-abstraction | inference | insufficient_samples | 0 |
 | 89d40c488707e810 | cluster-abstraction | inference | insufficient_samples | 0 |
