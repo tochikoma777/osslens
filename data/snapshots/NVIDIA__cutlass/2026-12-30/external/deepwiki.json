@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-30T18:22:21Z",
+  "paths_found": 2,
+  "raw_relpath": "source.txt",
+  "reason": "正文仅含 2 个仓库内真实路径（阈值 3）→ 视为未索引/模板页",
+  "sha256": "b1833b136f7bb0ee855b0d8d5abe1e221fbb3f2ce075dde58d5608d90790b0f8",
+  "source": "deepwiki",
+  "status": "miss",
+  "url": "https://deepwiki.com/NVIDIA/cutlass"
+}

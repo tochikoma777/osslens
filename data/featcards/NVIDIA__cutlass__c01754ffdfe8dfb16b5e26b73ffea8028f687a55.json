@@ -1,0 +1,281 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": false,
+    "license": "NOASSERTION",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [
+      "ampere",
+      "blackwell",
+      "hopper"
+    ],
+    "kernel_langs": [
+      "cuda"
+    ],
+    "lock_in_score": null,
+    "vendors": [
+      "nvidia"
+    ]
+  },
+  "identity": {
+    "age_days": 3317,
+    "analyzed_at": "2026-12-30T10:50:40Z",
+    "channel": "classic",
+    "commit": "c01754ffdfe8dfb16b5e26b73ffea8028f687a55",
+    "created_at": "2017-11-30T00:11:24Z",
+    "repo": "NVIDIA/cutlass"
+  },
+  "lang": {
+    "shares": {
+      "Batchfile": 0.0,
+      "C": 0.0004,
+      "C++": 0.4855,
+      "CMake": 0.0059,
+      "Cuda": 0.2154,
+      "HTML": 0.0129,
+      "Jupyter Notebook": 0.0036,
+      "LLVM TableGen": 0.0047,
+      "MLIR": 0.0373,
+      "Makefile": 0.0,
+      "Python": 0.2339,
+      "Shell": 0.0003,
+      "Standard ML": 0.0001
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {
+      "DP": [
+        {
+          "file": "examples/README.md",
+          "line": 203,
+          "snippet": "\"classic data-parallel\" and \"Split-K\" decompositions."
+        }
+      ]
+    },
+    "hits": {
+      "CP": false,
+      "DP": true,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 223,
+    "commits_90d": 52,
+    "contributors": 301,
+    "forks": 2256,
+    "last_commit": "2026-12-30T01:17:58Z",
+    "open_issues": 1005,
+    "release_count_365d": 23,
+    "stars": 10883,
+    "top10_share": 0.3881,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.1363,
+    "days_since_commit": 0,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "c01754ffdfe8dfb16b5e26b73ffea8028f687a55",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "3a8febd77e6058ca90eb2a348568ff934b35fdec4b9c5c95151b37934a858d79"
+      },
+      {
+        "path": "cutlass_compiler/README.md",
+        "sha256": "56a6aed312db0a35d4ec4934ad6a5360db3a8e54dd959d0ce4d1407fb10c2eb9"
+      },
+      {
+        "path": "examples/13_two_tensor_op_fusion/README.md",
+        "sha256": "65b08c7c4b14f46bd78490af9c9e0554908483dd49ea57c1ff59e795366204bf"
+      },
+      {
+        "path": "examples/40_cutlass_py/customizable/README.md",
+        "sha256": "e5bc337f61177cffc4e620923d1d2a94e68a19bf1edf7184c5069b3ca26e5483"
+      },
+      {
+        "path": "examples/59_ampere_gather_scatter_conv/README.md",
+        "sha256": "3d085b5a0d50a4f303b66194a4750515df20d761cb54c89617708fe9782b3079"
+      },
+      {
+        "path": "examples/77_blackwell_fmha/README.md",
+        "sha256": "d6aad89d8346654b1f39bb01b83581734a24f419ca6119430018c98d471726fc"
+      },
+      {
+        "path": "examples/81_blackwell_gemm_blockwise/README.md",
+        "sha256": "9e0de269dc2f15ee2570469ce3ca2e6069c631ae77344a8d03db81650113a2fa"
+      },
+      {
+        "path": "examples/README.md",
+        "sha256": "96f374b0085402d4cb6db0ccb146beb6853b019b0a8fcc26b998126143aae043"
+      },
+      {
+        "path": "examples/python/CuTeDSL/cute/blackwell/kernel/distributed/README.md",
+        "sha256": "e5903bd3ea4e0e2b44e6e67d86a957b29755bbacd26e55d90e29ee84b3a00b8a"
+      },
+      {
+        "path": "examples/python/CuTeDSL/cute/blackwell/tutorial/tutorial_tma/README.md",
+        "sha256": "54de2b84cd55774145236d90e2fd0ca8c6f237c2df3841e73345a855567f3aa0"
+      },
+      {
+        "path": "examples/python/CuTeDSL/cute/rubin/kernel/dense_gemm/README_tma_report_valid.md",
+        "sha256": "fdf29b10b762336d4f35741843a09a0718ae3503918fdd83234e9bc92a5eff93"
+      },
+      {
+        "path": "examples/python/CuTeDSL/experimental/task_scheduling/blackwell/tutorial/01_copy_basics_ts/README.md",
+        "sha256": "b2ec2adbebc0eeade19631aa5fd3ea6e43365c69790bace1e0284fc6e0c9f483"
+      },
+      {
+        "path": "examples/python/CuTeDSL/experimental/task_scheduling/blackwell/tutorial/02_gemm_simple_ts/README.md",
+        "sha256": "82c6fc96045b57731baf1d1a3e27d815f9b6ae41215c90ff5fb1130aff0054e2"
+      },
+      {
+        "path": "examples/python/CuTeDSL/experimental/task_scheduling/blackwell/tutorial/03_persistent_scheduling_dynamic_domain_ts/README.md",
+        "sha256": "db0cd6069276f3ca6c0bdae4215a3559858c8c23f708281f88161b2084b083b7"
+      },
+      {
+        "path": "examples/python/CuTeDSL/experimental/task_scheduling/blackwell/tutorial/07_group_pipeline_ts/README.md",
+        "sha256": "42a7a83049911614590ba33cc48cbcfe660bae2e4ccb19d5f8b700fc6a93eae9"
+      },
+      {
+        "path": "examples/python/CuTeDSL/experimental/task_scheduling/blackwell/tutorial/README.md",
+        "sha256": "1331dcc1934be81ba4c3f347de8903e8a5dd815df8dbd6634a4fd59db508463b"
+      },
+      {
+        "path": "operators/README.md",
+        "sha256": "ff5f4783f199b0473ff221c95a1b3c61ac70769df5ed27b09732f5f4e0ac6c2c"
+      },
+      {
+        "path": "operators/cutlass/profiler/README.md",
+        "sha256": "7dd1648548ec9bf639bf845fdb04e67b68ea1b95b97bbf1577d5527745cbe003"
+      },
+      {
+        "path": "python/CuTeDSL/cutlass/utils/README.md",
+        "sha256": "c41159c8b191ce35d79219645c4d487be5f420eb7c89acc2cb190c438fa14224"
+      },
+      {
+        "path": "python/README.md",
+        "sha256": "36df0ef907dedb63764c2096fe59631314b13bdf3072d282fc5f8b8fdb227b5f"
+      }
+    ],
+    "tarball_sha256": "796a5826ca648087be69272f15677c98522c8ae3538912da7a390fd690dd8542"
+  },
+  "structure": {
+    "bytes": 190716911,
+    "entrypoints": [
+      "examples/60_cutlass_import/main.cpp",
+      "operators/cutlass/profiler/__main__.py",
+      "operators/cutlass/profiler/cli.py",
+      "tools/profiler/src/main.cpp"
+    ],
+    "files": 8268,
+    "loc_total": null,
+    "max_depth": 10,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 56499301,
+        "files": 3660,
+        "path": "docs"
+      },
+      {
+        "bytes": 30886767,
+        "files": 938,
+        "path": "examples"
+      },
+      {
+        "bytes": 28656194,
+        "files": 240,
+        "path": "media"
+      },
+      {
+        "bytes": 27516503,
+        "files": 845,
+        "path": "include"
+      },
+      {
+        "bytes": 16308759,
+        "files": 1121,
+        "path": "test"
+      },
+      {
+        "bytes": 11958867,
+        "files": 438,
+        "path": "python"
+      },
+      {
+        "bytes": 5823887,
+        "files": 14,
+        "path": "skills"
+      },
+      {
+        "bytes": 4815992,
+        "files": 463,
+        "path": "cutlass_compiler"
+      },
+      {
+        "bytes": 4695543,
+        "files": 283,
+        "path": "operators"
+      },
+      {
+        "bytes": 2885426,
+        "files": 191,
+        "path": "tools"
+      },
+      {
+        "bytes": 446160,
+        "files": 18,
+        "path": "."
+      },
+      {
+        "bytes": 195120,
+        "files": 40,
+        "path": "cutlass_cicd"
+      },
+      {
+        "bytes": 14715,
+        "files": 10,
+        "path": ".github"
+      },
+      {
+        "bytes": 13677,
+        "files": 7,
+        "path": "cmake"
+      }
+    ]
+  }
+}
