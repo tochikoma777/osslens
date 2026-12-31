@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2026-12-31T18:34:39Z",
+  "paths_found": 10,
+  "raw_relpath": "source.txt",
+  "reason": "正文含 10 个仓库内真实路径（阈值 3）",
+  "sha256": "96fab97e9498be9d9670a798d85cf232e3d7502232639f04cc02a7a069d93df5",
+  "source": "deepwiki",
+  "status": "hit",
+  "url": "https://deepwiki.com/OptimalBits/bull"
+}

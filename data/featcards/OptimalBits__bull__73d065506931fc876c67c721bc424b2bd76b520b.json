@@ -1,0 +1,204 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "NOASSERTION",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 4935,
+    "analyzed_at": "2026-12-31T11:02:35Z",
+    "channel": "classic",
+    "commit": "73d065506931fc876c67c721bc424b2bd76b520b",
+    "created_at": "2013-06-27T14:35:35Z",
+    "repo": "OptimalBits/bull"
+  },
+  "lang": {
+    "shares": {
+      "JavaScript": 0.8915,
+      "Lua": 0.1085
+    }
+  },
+  "limitations": [
+    "证据来自 18 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 7,
+    "commits_90d": 0,
+    "contributors": 213,
+    "forks": 1391,
+    "last_commit": "2026-05-10T14:20:12Z",
+    "open_issues": 153,
+    "release_count_365d": 0,
+    "stars": 16262,
+    "top10_share": 0.7964,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.6816,
+    "days_since_commit": 235,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "slowed"
+  },
+  "sources": {
+    "commit": "73d065506931fc876c67c721bc424b2bd76b520b",
+    "files": [
+      {
+        "path": ".eslintrc.yml",
+        "sha256": "75c111167052d9f00e4884fee678c8a8d56e762732dd5a4c53c8c6081c1eef0f"
+      },
+      {
+        "path": ".github/issue_template.md",
+        "sha256": "32a30803664eb8334e6764cdb1006939279ec73e3b70f7d25ce4b5446404998f"
+      },
+      {
+        "path": ".github/stale.yml",
+        "sha256": "af560ea0d48cc06ca815476d95ff0824844531353f9a108bb643ffd7b1ad44a3"
+      },
+      {
+        "path": ".github/workflows/codeql-analysis.yml",
+        "sha256": "9bfc6c6154eadc39756b86473b177f039fca6fd337b418bba0462a6d22c97e77"
+      },
+      {
+        "path": ".github/workflows/node.js.yml",
+        "sha256": "32b69ed8c9efd0aa2e60b60a5b5aa468de6bffe74074cd592f8aec03a0ba2511"
+      },
+      {
+        "path": ".github/workflows/release.yml",
+        "sha256": "3e83fb7881eee61f8646ec365bc524b10e7c292d2ba305639bd33ba42de2ef34"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "sha256": "50cae099cdb067818ec9c1db861b28d4fc5a8207d354cbfcd5258a0bbf67e3d1"
+      },
+      {
+        "path": "CODE_OF_CONDUCT.md",
+        "sha256": "5e0cceabd98875564c2d7abc7b8cdb59a80b1a69c6f0b24140821e58d2884b47"
+      },
+      {
+        "path": "CONTRIBUTING.md",
+        "sha256": "269ad42737737eed4b8d560b9f5069ec4b904654e0b33b8b2b372641c73bb794"
+      },
+      {
+        "path": "LICENSE.md",
+        "sha256": "02fda0eaff523b55e6f4ba3f209d1ace41ab35bdf71667f29518540788ca138e"
+      },
+      {
+        "path": "MIGRATION.md",
+        "sha256": "5a1e8576e7f4f1ebb3979d5a7b32b47077e87e4c4ce142995bae3818592fbac5"
+      },
+      {
+        "path": "PATTERNS.md",
+        "sha256": "0882856b79b33cddd0978aee7c22d51d5d83fff397855f8ccee63e30a7adc16f"
+      },
+      {
+        "path": "README.md",
+        "sha256": "2416092f6b415a5595d0f866df985c3488e5b21f8122cadfcf939de3287a9e57"
+      },
+      {
+        "path": "REFERENCE.md",
+        "sha256": "8905e547484336c1367e76fff16d0fe8e9fcac1b9d8ef1194e95ea8656181e87"
+      },
+      {
+        "path": "docker-compose.yml",
+        "sha256": "2a97445a94ca86dbde6c4392cad9a2989adb3916b198e01305497c5387e052f6"
+      },
+      {
+        "path": "docs/README.md",
+        "sha256": "0fdcf656ea28b38d7a5d073273937427cc998ef2d57aa7b21eac4bb98ca92c40"
+      },
+      {
+        "path": "docs/_config.yml",
+        "sha256": "4f2b5000e49cd1dc997be6ebf88b7c9711252264710ac5ef3e5006065b1bca8d"
+      },
+      {
+        "path": "test/.eslintrc.yml",
+        "sha256": "9ec5f66917d33e2455385d5535494f5969e6d070bf1135f57fcd748e37fe3d68"
+      }
+    ],
+    "tarball_sha256": "591161444a71f7b07fe498d0b95f28aa0b4f811eaf28560e1c557d207d74ed52"
+  },
+  "structure": {
+    "bytes": 995869,
+    "entrypoints": [
+      "index.js",
+      "lib/commands/index.js"
+    ],
+    "files": 113,
+    "loc_total": null,
+    "max_depth": 4,
+    "monorepo": false,
+    "top_modules": [
+      {
+        "bytes": 497137,
+        "files": 21,
+        "path": "."
+      },
+      {
+        "bytes": 238118,
+        "files": 29,
+        "path": "test"
+      },
+      {
+        "bytes": 164484,
+        "files": 51,
+        "path": "lib"
+      },
+      {
+        "bytes": 56782,
+        "files": 4,
+        "path": "support"
+      },
+      {
+        "bytes": 33768,
+        "files": 3,
+        "path": "docs"
+      },
+      {
+        "bytes": 5580,
+        "files": 5,
+        "path": ".github"
+      }
+    ]
+  }
+}
