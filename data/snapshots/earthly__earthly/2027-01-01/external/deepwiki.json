@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2027-01-01T18:47:53Z",
+  "paths_found": 2,
+  "raw_relpath": "source.txt",
+  "reason": "正文仅含 2 个仓库内真实路径（阈值 3）→ 视为未索引/模板页",
+  "sha256": "c0f91aca1c07a17074954f1dbb1cbf00d47baabbd4f698969ca8538413b755aa",
+  "source": "deepwiki",
+  "status": "miss",
+  "url": "https://deepwiki.com/earthly/earthly"
+}

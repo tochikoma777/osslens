@@ -1,0 +1,317 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "MPL-2.0",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 2486,
+    "analyzed_at": "2027-01-01T11:12:25Z",
+    "channel": "classic",
+    "commit": "996e152f54aed191800168b4db20c47f923b716d",
+    "created_at": "2020-03-12T18:24:04Z",
+    "repo": "earthly/earthly"
+  },
+  "lang": {
+    "shares": {
+      "ANTLR": 0.0075,
+      "Dockerfile": 0.0007,
+      "Earthly": 0.1799,
+      "Go": 0.7135,
+      "JavaScript": 0.0002,
+      "Python": 0.0109,
+      "Shell": 0.0874
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 1,
+    "commits_90d": 1,
+    "contributors": 105,
+    "forks": 464,
+    "last_commit": "2026-10-23T22:13:43Z",
+    "open_issues": 744,
+    "release_count_365d": 0,
+    "stars": 12058,
+    "top10_share": 0.8888,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.4056,
+    "days_since_commit": 70,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "996e152f54aed191800168b4db20c47f923b716d",
+    "files": [
+      {
+        "path": ".github/workflows/README.md",
+        "sha256": "975c293f149562a118b1da909a29daa874dfb1dd6e831e1ce67555aabcd44007"
+      },
+      {
+        "path": "README.md",
+        "sha256": "11d0863c70d96e69cbf0c5a05121a94fdb6367e1e24ce4f04bcebc64554108a9"
+      },
+      {
+        "path": "docs-internals/README.md",
+        "sha256": "5f1be5519dd3215a2cd7337851c286389542f585c82849352e8a5a01da0712f4"
+      },
+      {
+        "path": "docs/README.md",
+        "sha256": "c0e475dad12015d36b96779915a292612fbe09af8bce7ba2e26a761b1f5985f7"
+      },
+      {
+        "path": "examples/README.md",
+        "sha256": "4c29b07924e2edb343872ef584815c2c84e5453a617eb8bbb9e1d0a980a3ac16"
+      },
+      {
+        "path": "examples/aws-sso/README.md",
+        "sha256": "99b6fbb76d5e3479e33348edfc15137c571fd261bfcc2be224725752686af1ed"
+      },
+      {
+        "path": "examples/cache-command/README.md",
+        "sha256": "1643cbdf643f4735a7333b042917fcf0a0b9121d9d109d812593bdd6ca27b8e5"
+      },
+      {
+        "path": "examples/cpp/README.md",
+        "sha256": "1e3abc84fe1f99f019b525431fc80bd418506051ce2d6b8eac0dff64508e1d08"
+      },
+      {
+        "path": "examples/go-monorepo/README.md",
+        "sha256": "0bd7bf50344267055a41687fdc5dd7544a51f53e5054a0dd3dbaf03e53264704"
+      },
+      {
+        "path": "examples/go/README.md",
+        "sha256": "f5b53153853522102b2a309f43e3fc37de31b87ff9bc1264e88e072330f04bdf"
+      },
+      {
+        "path": "examples/import/README.md",
+        "sha256": "2b69a0f1e39aacad6752285c309ab525b401e6d79561b546b79a5246f1765551"
+      },
+      {
+        "path": "examples/mkdocs/README.md",
+        "sha256": "31095552e0f68ac89cc7af854e7608d6497e66417dea9cf72f7fdb3e2269f62a"
+      },
+      {
+        "path": "examples/monorepo/README.md",
+        "sha256": "bb03913aa4cd13ce15459d67027b07ced022b0d4c44642fd7d79f557a66dac88"
+      },
+      {
+        "path": "examples/multirepo/README.md",
+        "sha256": "54a9aa71c9a2828a94d30ad525df2c49a882218f896ca65a5949eadabd985713"
+      },
+      {
+        "path": "examples/next-js-netlify/README.md",
+        "sha256": "921f1eabc16bfe9d3eabf3368b82a2166cbc666ad679e80dd21005d04ebfc008"
+      },
+      {
+        "path": "examples/terraform/README.md",
+        "sha256": "70d08287220595bc72113dd7305b8599ec330ca8bea91f3e38c1ffb04a1f0bd6"
+      },
+      {
+        "path": "examples/tutorial/go/part1/README.md",
+        "sha256": "3eddc616ff0fa6b28fad3fcc35623f9c11a155b3e8d819770666e044e9370378"
+      },
+      {
+        "path": "release/README.md",
+        "sha256": "a8bf5174a1b4de55af3249fd873f035dd7184504c9e0afc2b4495163cef6c723"
+      },
+      {
+        "path": "release/apt-repo/README.md",
+        "sha256": "48f25d20dc00ec8bf15f8b5029ea9399333421b0d39898699cc2b8d8338d0942"
+      },
+      {
+        "path": "release/yum-repo/README.md",
+        "sha256": "6b0ded72af32d4827dc8b682184869be00541ec562f63914b709963be54cec90"
+      }
+    ],
+    "tarball_sha256": "d536a6ab8518907696debbe327aa8f525c971abf71b9e3862dcfe32b3d33e259"
+  },
+  "structure": {
+    "bytes": 13017824,
+    "entrypoints": [
+      "cmd/debugger/main.go",
+      "cmd/earthly/main.go",
+      "examples/cache-command/npm/index.js",
+      "examples/cpp/src/main.cpp",
+      "examples/cutoff-optimization/src/main.cpp",
+      "examples/go-monorepo/services/one/main.go",
+      "examples/go-monorepo/services/two/main.go",
+      "examples/go/main.go",
+      "examples/js/src/index.js",
+      "examples/monorepo/js/index.js",
+      "examples/multiplatform-cross-compile/main.go",
+      "examples/react/src/index.js",
+      "examples/readme/go1/main.go",
+      "examples/readme/go2/main.go",
+      "examples/readme/proto/main.go",
+      "examples/rust/src/main.rs",
+      "examples/tutorial/go/part1/main.go",
+      "examples/tutorial/go/part2/main.go",
+      "examples/tutorial/go/part3/main.go",
+      "examples/tutorial/go/part4/main.go",
+      "examples/tutorial/go/part5/main.go",
+      "examples/tutorial/go/part6/main.go",
+      "examples/tutorial/js/part1/src/index.js",
+      "examples/tutorial/js/part2/src/index.js",
+      "examples/tutorial/js/part3/src/index.js",
+      "examples/tutorial/js/part4/src/index.js",
+      "examples/tutorial/js/part5/src/index.js",
+      "examples/tutorial/js/part6/app/src/index.js",
+      "examples/typescript-node/src/index.ts",
+      "scripts/unit-test-parser/main.go",
+      "tests/go-project/main.go",
+      "tests/remote-cache/test2/src/index.js"
+    ],
+    "files": 1509,
+    "loc_total": null,
+    "max_depth": 10,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 3638635,
+        "files": 123,
+        "path": "docs"
+      },
+      {
+        "bytes": 3167510,
+        "files": 138,
+        "path": "util"
+      },
+      {
+        "bytes": 1949179,
+        "files": 413,
+        "path": "examples"
+      },
+      {
+        "bytes": 1340684,
+        "files": 4,
+        "path": "img"
+      },
+      {
+        "bytes": 727778,
+        "files": 86,
+        "path": "ast"
+      },
+      {
+        "bytes": 541513,
+        "files": 406,
+        "path": "tests"
+      },
+      {
+        "bytes": 337476,
+        "files": 18,
+        "path": "."
+      },
+      {
+        "bytes": 267728,
+        "files": 24,
+        "path": "earthfile2llb"
+      },
+      {
+        "bytes": 160743,
+        "files": 42,
+        "path": ".github"
+      },
+      {
+        "bytes": 151765,
+        "files": 27,
+        "path": "cmd"
+      },
+      {
+        "bytes": 90599,
+        "files": 16,
+        "path": "buildkitd"
+      },
+      {
+        "bytes": 77223,
+        "files": 11,
+        "path": "buildcontext"
+      },
+      {
+        "bytes": 74825,
+        "files": 30,
+        "path": "release"
+      },
+      {
+        "bytes": 63408,
+        "files": 14,
+        "path": "logbus"
+      },
+      {
+        "bytes": 55782,
+        "files": 31,
+        "path": "scripts"
+      },
+      {
+        "bytes": 50777,
+        "files": 16,
+        "path": "variables"
+      },
+      {
+        "bytes": 49959,
+        "files": 4,
+        "path": "builder"
+      },
+      {
+        "bytes": 41854,
+        "files": 11,
+        "path": "inputgraph"
+      },
+      {
+        "bytes": 40054,
+        "files": 9,
+        "path": "domain"
+      },
+      {
+        "bytes": 31331,
+        "files": 9,
+        "path": "states"
+      }
+    ]
+  }
+}
