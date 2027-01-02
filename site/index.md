@@ -1,6 +1,6 @@
 # osslens 静态站点索引
 
-- 基准时间 (as-of)：2027-01-01T11:12:25Z
+- 基准时间 (as-of)：2027-01-02T10:31:32Z
 - 产物：纯静态 HTML/MD；无后端、无外部 JS/CDN、零 LLM、零网络
 - 真源：`reports/*.md` · `data/featcards/` · `patterns/library.yaml` · `data/costs/costs.jsonl` · `data/abstract/runs.jsonl`（站点只读）
 
@@ -52,6 +52,7 @@
 | nats-io/nats-server | 2026-12-04T04:23:19Z | fast | [报告页](report-nats-io__nats-server__2026-12-04.html) · [源 MD](../reports/nats-io__nats-server__2026-12-04.md) |
 | nrwl/nx | 2026-12-03T02:26:35Z | fast | [报告页](report-nrwl__nx__2026-12-03.html) · [源 MD](../reports/nrwl__nx__2026-12-03.md) |
 | nsqio/nsq | 2026-11-24T13:49:15Z | fast | [报告页](report-nsqio__nsq__2026-11-24.html) · [源 MD](../reports/nsqio__nsq__2026-11-24.md) |
+| onlook-dev/onlook | 2027-01-02T10:31:32Z | off（降级：本周配额已用满） | [报告页](report-onlook-dev__onlook__2027-01-02.html) · [源 MD](../reports/onlook-dev__onlook__2027-01-02.md) |
 | openvinotoolkit/openvino | 2026-11-26T12:42:03Z | fast | [报告页](report-openvinotoolkit__openvino__2026-11-26.html) · [源 MD](../reports/openvinotoolkit__openvino__2026-11-26.md) |
 | prisma/orm | 2026-12-06T11:59:17Z | off（降级：本周配额已用满） | [报告页](report-prisma__orm__2026-12-06.html) · [源 MD](../reports/prisma__orm__2026-12-06.md) |
 | react/react | 2026-11-29T12:00:07Z | off（降级：本周配额已用满） | [报告页](report-react__react__2026-11-29.html) · [源 MD](../reports/react__react__2026-11-29.md) |
@@ -105,6 +106,7 @@
 | nats-io/nats-server | `6fd14f6d0dba` | classic | 0 |
 | nrwl/nx | `6e13f4153666` | classic | 0 |
 | nsqio/nsq | `85cf10c09c6c` | classic | 0 |
+| onlook-dev/onlook | `82402817babd` | classic | 0 |
 | openvinotoolkit/openvino | `2e7a29705be7` | classic | 0 |
 | prisma/orm | `a189b069ca35` | classic | 0 |
 | react/react | `edae846a9a17` | classic | 0 |
