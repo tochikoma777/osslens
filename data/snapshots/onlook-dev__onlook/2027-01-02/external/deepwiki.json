@@ -1,0 +1,10 @@
+{
+  "fetched_at": "2027-01-02T17:20:56Z",
+  "paths_found": 1,
+  "raw_relpath": "source.txt",
+  "reason": "正文仅含 1 个仓库内真实路径（阈值 3）→ 视为未索引/模板页",
+  "sha256": "649bf3a921ce2bd012763c310c70fa1225f955d0af259d1afdbd4c295671f8a3",
+  "source": "deepwiki",
+  "status": "miss",
+  "url": "https://deepwiki.com/onlook-dev/onlook"
+}

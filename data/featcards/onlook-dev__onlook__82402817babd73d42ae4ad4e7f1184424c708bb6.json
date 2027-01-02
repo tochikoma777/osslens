@@ -1,0 +1,289 @@
+{
+  "cache": {
+    "evidence": {},
+    "hits": {
+      "kv_offload": false,
+      "paged": false,
+      "prefix_reuse": false,
+      "radix": false
+    }
+  },
+  "deps": {
+    "direct": null,
+    "external_top": [],
+    "graph": {
+      "edges": [],
+      "nodes": [],
+      "truncated": false
+    },
+    "internal_edge_count": 0,
+    "transitive": null
+  },
+  "governance": {
+    "cncf_or_foundation": null,
+    "has_governance_docs": true,
+    "license": "Apache-2.0",
+    "org_type": null
+  },
+  "hardware": {
+    "arch_gates": [],
+    "kernel_langs": [],
+    "lock_in_score": null,
+    "vendors": []
+  },
+  "identity": {
+    "age_days": 921,
+    "analyzed_at": "2027-01-02T10:31:32Z",
+    "channel": "classic",
+    "commit": "82402817babd73d42ae4ad4e7f1184424c708bb6",
+    "created_at": "2024-06-25T19:16:02Z",
+    "repo": "onlook-dev/onlook"
+  },
+  "lang": {
+    "shares": {
+      "CSS": 0.007,
+      "HTML": 0.0003,
+      "JavaScript": 0.0019,
+      "Shell": 0.0,
+      "TypeScript": 0.9908
+    }
+  },
+  "limitations": [
+    "证据来自 20 个源码切片的逐行扫描，未覆盖文件不计入",
+    "issue_close_ratio_90d 需 search API，L0/L1 未调用",
+    "cncf_or_foundation 与 Organization 的 org_type 细分需人工判定，置 null"
+  ],
+  "parallel": {
+    "evidence": {},
+    "hits": {
+      "CP": false,
+      "DP": false,
+      "EP": false,
+      "PP": false,
+      "SP": false,
+      "TP": false
+    }
+  },
+  "scale": {
+    "commits_365d": 275,
+    "commits_90d": 269,
+    "contributors": 106,
+    "forks": 2283,
+    "last_commit": "2026-12-23T22:50:35Z",
+    "open_issues": 68,
+    "release_count_365d": 1,
+    "stars": 28860,
+    "top10_share": 0.8836,
+    "used_by": null
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "bus_factor_top1_share": 0.5502,
+    "days_since_commit": 10,
+    "issue_close_ratio_90d": null,
+    "maintenance_state": "active"
+  },
+  "sources": {
+    "commit": "82402817babd73d42ae4ad4e7f1184424c708bb6",
+    "files": [
+      {
+        "path": ".changeset/readme-build-security-links.md",
+        "sha256": "d487269d2de0655a9ed127c83b0d1006d724e600385b32f4f4b39893c1e0164b"
+      },
+      {
+        "path": ".changeset/readme-vendor-gate.md",
+        "sha256": "d487269d2de0655a9ed127c83b0d1006d724e600385b32f4f4b39893c1e0164b"
+      },
+      {
+        "path": ".changeset/readme-windows-download.md",
+        "sha256": "d487269d2de0655a9ed127c83b0d1006d724e600385b32f4f4b39893c1e0164b"
+      },
+      {
+        "path": "README.md",
+        "sha256": "df5e70651bd3f09d78100d57f58f9fbc1b8013130d5f600a7301405a9c0ea88b"
+      },
+      {
+        "path": "apps/studio/src/instructions/README.md",
+        "sha256": "2d10d25bca4a30abecf83a566fbce9adb9845d9ff2266bda251fa374620e9c1d"
+      },
+      {
+        "path": "apps/studio/src/main/artifacts/README.md",
+        "sha256": "df10f3e2fb386ef7dcf05a5d549f1ff5cb2bfcc9e3d3c34d30c4c7fba14d113e"
+      },
+      {
+        "path": "apps/studio/src/main/canvas/thumbnail/README.md",
+        "sha256": "3a09b2a5ef0cdaf162e19aae9766a1102a00d03cafa5194f6bca9c55e15bebc4"
+      },
+      {
+        "path": "apps/studio/src/main/cloud/README.md",
+        "sha256": "1cb0671428a60c90818a37659bff27dc17d9443b828faf744c105487df862da2"
+      },
+      {
+        "path": "apps/studio/src/main/errors/README.md",
+        "sha256": "6d1d8f204221e22c7acc4aac0d2671f79449b69cf42dc83c0ac0b7debd9b5ea2"
+      },
+      {
+        "path": "apps/studio/src/main/github-import/README.md",
+        "sha256": "6a58685f5afcf9322bbc432b441b1330c4137d53ab313419845cecdc1afd9d5f"
+      },
+      {
+        "path": "apps/studio/src/main/mcp/README.md",
+        "sha256": "6e95c447f26c68e386731bef6bfd91b9fa3944e6623d66bc018cc11bf08976f4"
+      },
+      {
+        "path": "apps/studio/src/main/telemetry/README.md",
+        "sha256": "0eeca20cdd279c6d9b88c8c920702e95803cd9f1f9225ad63ff7ceeff7a1ac74"
+      },
+      {
+        "path": "apps/studio/src/theme/REGISTER.md",
+        "sha256": "1c540129ae7d7058d78f012d31a7fd3ce5f0d1687def82bf4b037eab3a836d3a"
+      },
+      {
+        "path": "compliance/README.md",
+        "sha256": "0e083dab2491145852b6a36ebdff989d2e050e04f34e76d7c0b9e8c4dcb8a657"
+      },
+      {
+        "path": "packages/chat-ui/README.md",
+        "sha256": "eeb1c29decf512a1fff193a8a6acbd86863e18a3cb5111099298c2e50b3d8fba"
+      },
+      {
+        "path": "packages/git-ui/README.md",
+        "sha256": "0bd044f17e57cd629248fb6128fa93673c1045a62e6ed253cdd951d996b5aca5"
+      },
+      {
+        "path": "packages/onboarding-ui/README.md",
+        "sha256": "791a128970cf913a4d7ab68b851855a219a2e4ad1b296960869a47d8a3461d25"
+      },
+      {
+        "path": "patches/README.md",
+        "sha256": "08a1fcaa32f4839c4c57ded6392dd3acab6210201f5463ca0272307726391b8f"
+      },
+      {
+        "path": "scripts/README.md",
+        "sha256": "967bba86c0b09ceb220134eff1d5654c98a5dbbc45725a79fc105c067c643f04"
+      },
+      {
+        "path": "tests/live/recordings/codex/shapes.txt",
+        "sha256": "f4eb464ced4b36bd636ed908f28fa4d528585db72042b84819d85332867fad6e"
+      }
+    ],
+    "tarball_sha256": "67ff445e9d1411db4aa00284818b94979d88a78adc36881e6a9417e75eeda1c7"
+  },
+  "structure": {
+    "bytes": 31079520,
+    "entrypoints": [
+      "apps/studio/src/main/agent-host/appserver/index.ts",
+      "apps/studio/src/main/agent-host/index.ts",
+      "apps/studio/src/main/app-commands/index.ts",
+      "apps/studio/src/main/artifacts/index.ts",
+      "apps/studio/src/main/canvas/index.ts",
+      "apps/studio/src/main/canvas/thumbnail/index.ts",
+      "apps/studio/src/main/claude/index.ts",
+      "apps/studio/src/main/cloud/index.ts",
+      "apps/studio/src/main/code/index.ts",
+      "apps/studio/src/main/codex/index.ts",
+      "apps/studio/src/main/diagnostics/index.ts",
+      "apps/studio/src/main/drafts/index.ts",
+      "apps/studio/src/main/errors/index.ts",
+      "apps/studio/src/main/flags/index.ts",
+      "apps/studio/src/main/frames/index.ts",
+      "apps/studio/src/main/git-status/index.ts",
+      "apps/studio/src/main/github-import/index.ts",
+      "apps/studio/src/main/github-project/index.ts",
+      "apps/studio/src/main/images/index.ts",
+      "apps/studio/src/main/index.ts",
+      "apps/studio/src/main/install/index.ts",
+      "apps/studio/src/main/locale/index.ts",
+      "apps/studio/src/main/location/index.ts",
+      "apps/studio/src/main/log/index.ts",
+      "apps/studio/src/main/mcp/index.ts",
+      "apps/studio/src/main/menu/index.ts",
+      "apps/studio/src/main/notifications/index.ts",
+      "apps/studio/src/main/onboarding/index.ts",
+      "apps/studio/src/main/panels/index.ts",
+      "apps/studio/src/main/project-setup/index.ts",
+      "apps/studio/src/main/report/index.ts",
+      "apps/studio/src/main/reset/index.ts",
+      "apps/studio/src/main/server/index.ts",
+      "apps/studio/src/main/settings/index.ts",
+      "apps/studio/src/main/sidebar-layout/index.ts",
+      "apps/studio/src/main/starter/index.ts",
+      "apps/studio/src/main/telemetry/index.ts",
+      "apps/studio/src/main/updater/index.ts",
+      "apps/studio/src/main/workspace/index.ts",
+      "apps/studio/src/preload/index.ts",
+      "apps/studio/src/renderer/src/perf/index.ts",
+      "apps/studio/src/renderer/src/replay/index.ts",
+      "apps/studio/src/renderer/src/shortcuts/index.ts",
+      "packages/chat-ui/src/index.ts",
+      "packages/chat-ui/src/tool-rows/index.ts",
+      "packages/events/src/index.ts",
+      "packages/git-ui/src/index.ts",
+      "packages/i18n/src/index.ts",
+      "packages/onboarding-ui/src/index.ts",
+      "tests/apparatus/src/claude-shim/index.ts",
+      "tests/apparatus/src/index.ts"
+    ],
+    "files": 3766,
+    "loc_total": null,
+    "max_depth": 9,
+    "monorepo": true,
+    "top_modules": [
+      {
+        "bytes": 22856781,
+        "files": 2647,
+        "path": "apps"
+      },
+      {
+        "bytes": 2427165,
+        "files": 448,
+        "path": "packages"
+      },
+      {
+        "bytes": 2079078,
+        "files": 102,
+        "path": "tests"
+      },
+      {
+        "bytes": 1522611,
+        "files": 1,
+        "path": "assets"
+      },
+      {
+        "bytes": 941437,
+        "files": 28,
+        "path": "."
+      },
+      {
+        "bytes": 665245,
+        "files": 2,
+        "path": "compliance"
+      },
+      {
+        "bytes": 525445,
+        "files": 77,
+        "path": "scripts"
+      },
+      {
+        "bytes": 47211,
+        "files": 451,
+        "path": ".changeset"
+      },
+      {
+        "bytes": 7980,
+        "files": 5,
+        "path": ".github"
+      },
+      {
+        "bytes": 5945,
+        "files": 4,
+        "path": "patches"
+      },
+      {
+        "bytes": 622,
+        "files": 1,
+        "path": ".githooks"
+      }
+    ]
+  }
+}
